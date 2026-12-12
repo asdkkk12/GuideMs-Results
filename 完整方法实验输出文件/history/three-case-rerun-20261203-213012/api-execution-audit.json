@@ -1,0 +1,462 @@
+[
+  {
+    "case": "cocome",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 160,
+      "generations": 200,
+      "crossoverProbability": 0.9,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 519,
+      "generationAttempted": 519,
+      "generationSuccess": 395,
+      "generationFailed": 124,
+      "candidateSelectionRecords": 12,
+      "candidateSelectionFailed": 12
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 1,
+      "decisionCount": 190
+    },
+    "selected": 2,
+    "retained": 1,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 124
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 12
+      }
+    ]
+  },
+  {
+    "case": "loan",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 140,
+      "generations": 200,
+      "crossoverProbability": 0.9,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 499,
+      "generationAttempted": 499,
+      "generationFailed": 132,
+      "generationSuccess": 367,
+      "candidateSelectionRecords": 28,
+      "candidateSelectionFailed": 28
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 2,
+      "decisionCount": 190
+    },
+    "selected": 17,
+    "retained": 5,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 128
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 28
+      },
+      {
+        "module": "generation",
+        "httpStatus": "200",
+        "error": "IOException: invalid completion content",
+        "count": 3
+      },
+      {
+        "module": "generation",
+        "httpStatus": "None",
+        "error": "TimeoutException: null",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "case": "library",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 180,
+      "generations": 200,
+      "crossoverProbability": 0.9,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 487,
+      "generationAttempted": 487,
+      "generationSuccess": 362,
+      "generationFailed": 125,
+      "candidateSelectionRecords": 26,
+      "candidateSelectionFailed": 26
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 0,
+      "decisionCount": 190
+    },
+    "selected": 14,
+    "retained": 9,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 125
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 26
+      }
+    ]
+  },
+  {
+    "case": "trainticket",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 400,
+      "generations": 200,
+      "crossoverProbability": 0.9,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 458,
+      "generationAttempted": 458,
+      "generationSuccess": 311,
+      "generationFailed": 147,
+      "candidateSelectionRecords": 15,
+      "candidateSelectionFailed": 15
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 0,
+      "decisionCount": 190
+    },
+    "selected": 5,
+    "retained": 4,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 113
+      },
+      {
+        "module": "generation",
+        "httpStatus": "200",
+        "error": "IOException: invalid completion content",
+        "count": 32
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 15
+      },
+      {
+        "module": "generation",
+        "httpStatus": "None",
+        "error": "ExecutionException: java.net.SocketException: Unexpected end of file from server",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "case": "piggy",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 140,
+      "generations": 100,
+      "crossoverProbability": 0.5,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 90,
+    "calls": {
+      "generationRecords": 233,
+      "generationAttempted": 233,
+      "generationSuccess": 167,
+      "candidateSelectionRecords": 27,
+      "candidateSelectionFailed": 27,
+      "generationFailed": 66
+    },
+    "onlineControl": {
+      "requestCount": 90,
+      "fallbackCount": 0,
+      "decisionCount": 90
+    },
+    "selected": 16,
+    "retained": 9,
+    "failures": [
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 27
+      },
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 66
+      }
+    ]
+  },
+  {
+    "case": "spring",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 400,
+      "generations": 100,
+      "crossoverProbability": 0.5,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 90,
+    "calls": {
+      "generationRecords": 216,
+      "generationAttempted": 216,
+      "generationSuccess": 158,
+      "generationFailed": 58,
+      "candidateSelectionRecords": 19,
+      "candidateSelectionFailed": 19
+    },
+    "onlineControl": {
+      "requestCount": 90,
+      "fallbackCount": 2,
+      "decisionCount": 90
+    },
+    "selected": 6,
+    "retained": 6,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 56
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 19
+      },
+      {
+        "module": "generation",
+        "httpStatus": "200",
+        "error": "IOException: invalid completion content",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "case": "java-online-taxi",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 260,
+      "generations": 200,
+      "crossoverProbability": 0.9,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 432,
+      "generationAttempted": 432,
+      "generationFailed": 137,
+      "generationSuccess": 295,
+      "candidateSelectionRecords": 31,
+      "candidateSelectionFailed": 31
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 3,
+      "decisionCount": 190
+    },
+    "selected": 9,
+    "retained": 9,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 122
+      },
+      {
+        "module": "generation",
+        "httpStatus": "200",
+        "error": "IOException: invalid completion content",
+        "count": 15
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 31
+      }
+    ]
+  },
+  {
+    "case": "light-reading",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 160,
+      "generations": 200,
+      "crossoverProbability": 0.9,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 509,
+      "generationAttempted": 509,
+      "generationFailed": 106,
+      "generationSuccess": 403,
+      "candidateSelectionRecords": 43,
+      "candidateSelectionFailed": 43
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 6,
+      "decisionCount": 190
+    },
+    "selected": 26,
+    "retained": 23,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 106
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 43
+      }
+    ]
+  }
+]

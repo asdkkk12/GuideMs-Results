@@ -1,0 +1,53 @@
+{
+  "case": "piggy",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "sampleCount": 10,
+  "configuration": {
+    "populationSize": 140,
+    "generations": 100,
+    "crossoverProbability": 0.5,
+    "crossP": 0.25
+  },
+  "allSeedsSameParameters": true,
+  "guidanceWindows": 90,
+  "calls": {
+    "generationRecords": 233,
+    "generationAttempted": 233,
+    "generationSuccess": 167,
+    "candidateSelectionRecords": 27,
+    "candidateSelectionFailed": 27,
+    "generationFailed": 66
+  },
+  "onlineControl": {
+    "requestCount": 90,
+    "fallbackCount": 0,
+    "decisionCount": 90
+  },
+  "selected": 16,
+  "retained": 9,
+  "failures": [
+    {
+      "module": "candidateSelection",
+      "httpStatus": "None",
+      "error": "",
+      "count": 27
+    },
+    {
+      "module": "generation",
+      "httpStatus": "403",
+      "error": "IOException: HTTP 403",
+      "count": 66
+    }
+  ]
+}

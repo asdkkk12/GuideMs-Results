@@ -1,0 +1,180 @@
+{
+  "method": "servicecutter",
+  "run_id": "saved",
+  "service_count": 5,
+  "owners": {
+    "entities": {
+      "ApprovalLetter": [
+        0
+      ],
+      "Loan": [
+        0
+      ],
+      "LoanAgreement": [
+        0
+      ],
+      "LoanRequest": [
+        0
+      ],
+      "LoanTerm": [
+        2
+      ],
+      "LoanAccount": [
+        3
+      ],
+      "CheckingAccount": [
+        4
+      ],
+      "CreditHistory": [
+        4
+      ]
+    },
+    "use_cases": {
+      "evaluateLoanRequest": [
+        0
+      ],
+      "manageLoanTerm": [
+        0
+      ],
+      "enterValidatedCreditReferences": [
+        0
+      ],
+      "generateLoanLetterAndAgreement": [
+        0
+      ],
+      "bookNewLoan": [
+        0
+      ],
+      "loanPayment": [
+        0
+      ],
+      "closeOutLoan": [
+        0
+      ],
+      "generateStandardPaymentNotice": [
+        0
+      ],
+      "generateLateNotice": [
+        0
+      ],
+      "submitLoanRequest": [
+        0
+      ]
+    },
+    "operations": {
+      "EnterValidatedCreditReferences::chooseLoanRequest": [
+        0
+      ],
+      "EnterValidatedCreditReferences::listSubmitedLoanRequest": [
+        0
+      ],
+      "EnterValidatedCreditReferences::markRequestValid": [
+        0
+      ],
+      "EvaluateLoanRequest::addLoanTerm": [
+        0
+      ],
+      "EvaluateLoanRequest::approveLoanRequest": [
+        0
+      ],
+      "EvaluateLoanRequest::checkCreditHistory": [
+        0
+      ],
+      "EvaluateLoanRequest::chooseOneForReview": [
+        0
+      ],
+      "EvaluateLoanRequest::listAvaiableLoanTerm": [
+        0
+      ],
+      "EvaluateLoanRequest::listTenLoanRequest": [
+        0
+      ],
+      "EvaluateLoanRequest::reviewCheckingAccount": [
+        0
+      ],
+      "GenerateLoanLetterAndAgreement::emailToAppliant": [
+        0
+      ],
+      "GenerateLoanLetterAndAgreement::generateLoanAgreement": [
+        0
+      ],
+      "GenerateLoanLetterAndAgreement::genereateApprovalLetter": [
+        0
+      ],
+      "GenerateLoanLetterAndAgreement::listApprovalRequest": [
+        0
+      ],
+      "GenerateLoanLetterAndAgreement::printLoanAgreement": [
+        0
+      ],
+      "LoanProcessingSystemSystem::bookNewLoan": [
+        0
+      ],
+      "LoanProcessingSystemSystem::closeOutLoan": [
+        0
+      ],
+      "LoanProcessingSystemSystem::generateLateNotice": [
+        0
+      ],
+      "LoanProcessingSystemSystem::generateStandardPaymentNotice": [
+        0
+      ],
+      "LoanProcessingSystemSystem::listBookedLoans": [
+        0
+      ],
+      "LoanProcessingSystemSystem::loanPayment": [
+        0
+      ],
+      "ManageLoanTermCRUDService::createLoanTerm": [
+        0
+      ],
+      "ManageLoanTermCRUDService::deleteLoanTerm": [
+        0
+      ],
+      "ManageLoanTermCRUDService::modifyLoanTerm": [
+        0
+      ],
+      "ManageLoanTermCRUDService::queryLoanTerm": [
+        0
+      ],
+      "SubmitLoanRequest::accountStatusRequest": [
+        0
+      ],
+      "SubmitLoanRequest::calculateScore": [
+        0
+      ],
+      "SubmitLoanRequest::creditRequest": [
+        0
+      ],
+      "SubmitLoanRequest::enterLoanInformation": [
+        0
+      ],
+      "ThirdPartyServices::createLoanAccount": [
+        0
+      ],
+      "ThirdPartyServices::getCheckingAccountStatus": [
+        0
+      ],
+      "ThirdPartyServices::getCreditHistory": [
+        0
+      ],
+      "ThirdPartyServices::print": [
+        0
+      ],
+      "ThirdPartyServices::sendEmail": [
+        0
+      ],
+      "ThirdPartyServices::transferFunds": [
+        0
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Loan/servicecutter/decomposition.json",
+    "sha256": "ef18c62e2c328c20eeb2009560ba6783d79cac90937ffbe6cea1b54ccc223a85",
+    "saved_partition_retained": true,
+    "no_entity_hardening_or_completion": true,
+    "operation_ownership": "explicit operation partition if present; otherwise saved source-service ownership",
+    "uc_ownership": "saved UC owner > explicit relatedService > unanimous observed operation ownership; no voting or fallback"
+  }
+}

@@ -1,0 +1,830 @@
+{
+  "entities": {
+    "AccountServiceAccount": {
+      "class": "account-service|io.spring2go.piggymetrics.account.domain.Account",
+      "attributes": [
+        "expenses",
+        "incomes",
+        "lastSeen",
+        "name",
+        "note",
+        "saving"
+      ],
+      "source": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Account.java",
+      "fields": [
+        {
+          "name": "name",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "lastSeen",
+          "java_type": "Date",
+          "java_type_arguments": [
+            "java.util.Date"
+          ],
+          "model_type": "Date",
+          "entity_references": []
+        },
+        {
+          "name": "incomes",
+          "java_type": "List",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.account.domain.Item",
+            "java.util.List"
+          ],
+          "model_type": "AccountServiceItem",
+          "entity_references": [
+            "AccountServiceItem"
+          ]
+        },
+        {
+          "name": "expenses",
+          "java_type": "List",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.account.domain.Item",
+            "java.util.List"
+          ],
+          "model_type": "AccountServiceItem",
+          "entity_references": [
+            "AccountServiceItem"
+          ]
+        },
+        {
+          "name": "saving",
+          "java_type": "Saving",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.account.domain.Saving"
+          ],
+          "model_type": "AccountServiceSaving",
+          "entity_references": [
+            "AccountServiceSaving"
+          ]
+        },
+        {
+          "name": "note",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        }
+      ]
+    },
+    "AccountServiceItem": {
+      "class": "account-service|io.spring2go.piggymetrics.account.domain.Item",
+      "attributes": [
+        "amount",
+        "currency",
+        "icon",
+        "period",
+        "title"
+      ],
+      "source": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Item.java",
+      "fields": [
+        {
+          "name": "title",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "amount",
+          "java_type": "BigDecimal",
+          "java_type_arguments": [
+            "java.math.BigDecimal"
+          ],
+          "model_type": "Real",
+          "entity_references": []
+        },
+        {
+          "name": "currency",
+          "java_type": "Currency",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.account.domain.Currency"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "period",
+          "java_type": "TimePeriod",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.account.domain.TimePeriod"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "icon",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        }
+      ]
+    },
+    "AccountServiceSaving": {
+      "class": "account-service|io.spring2go.piggymetrics.account.domain.Saving",
+      "attributes": [
+        "amount",
+        "capitalization",
+        "currency",
+        "deposit",
+        "interest"
+      ],
+      "source": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Saving.java",
+      "fields": [
+        {
+          "name": "amount",
+          "java_type": "BigDecimal",
+          "java_type_arguments": [
+            "java.math.BigDecimal"
+          ],
+          "model_type": "Real",
+          "entity_references": []
+        },
+        {
+          "name": "currency",
+          "java_type": "Currency",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.account.domain.Currency"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "interest",
+          "java_type": "BigDecimal",
+          "java_type_arguments": [
+            "java.math.BigDecimal"
+          ],
+          "model_type": "Real",
+          "entity_references": []
+        },
+        {
+          "name": "deposit",
+          "java_type": "Boolean",
+          "java_type_arguments": [
+            "Boolean"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "capitalization",
+          "java_type": "Boolean",
+          "java_type_arguments": [
+            "Boolean"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        }
+      ]
+    },
+    "AccountServiceUser": {
+      "class": "account-service|io.spring2go.piggymetrics.account.domain.User",
+      "attributes": [
+        "password",
+        "username"
+      ],
+      "source": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/User.java",
+      "fields": [
+        {
+          "name": "username",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "password",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        }
+      ]
+    },
+    "NotificationServiceNotificationSettings": {
+      "class": "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationSettings",
+      "attributes": [
+        "active",
+        "frequency",
+        "lastNotified"
+      ],
+      "source": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/NotificationSettings.java",
+      "fields": [
+        {
+          "name": "active",
+          "java_type": "Boolean",
+          "java_type_arguments": [
+            "Boolean"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "frequency",
+          "java_type": "Frequency",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.notification.domain.Frequency"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "lastNotified",
+          "java_type": "Date",
+          "java_type_arguments": [
+            "java.util.Date"
+          ],
+          "model_type": "Date",
+          "entity_references": []
+        }
+      ]
+    },
+    "NotificationServiceRecipient": {
+      "class": "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient",
+      "attributes": [
+        "accountName",
+        "email",
+        "scheduledNotifications"
+      ],
+      "source": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/Recipient.java",
+      "fields": [
+        {
+          "name": "accountName",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "email",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "scheduledNotifications",
+          "java_type": "Map",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.notification.domain.NotificationSettings",
+            "io.spring2go.piggymetrics.notification.domain.NotificationType",
+            "java.util.Map"
+          ],
+          "model_type": "NotificationServiceNotificationSettings",
+          "entity_references": [
+            "NotificationServiceNotificationSettings"
+          ]
+        }
+      ]
+    },
+    "StatisticsServiceAccount": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.domain.Account",
+      "attributes": [
+        "expenses",
+        "incomes",
+        "saving"
+      ],
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Account.java",
+      "fields": [
+        {
+          "name": "incomes",
+          "java_type": "List",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.Item",
+            "java.util.List"
+          ],
+          "model_type": "StatisticsServiceItem",
+          "entity_references": [
+            "StatisticsServiceItem"
+          ]
+        },
+        {
+          "name": "expenses",
+          "java_type": "List",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.Item",
+            "java.util.List"
+          ],
+          "model_type": "StatisticsServiceItem",
+          "entity_references": [
+            "StatisticsServiceItem"
+          ]
+        },
+        {
+          "name": "saving",
+          "java_type": "Saving",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.Saving"
+          ],
+          "model_type": "StatisticsServiceSaving",
+          "entity_references": [
+            "StatisticsServiceSaving"
+          ]
+        }
+      ]
+    },
+    "StatisticsServiceExchangeRatesContainer": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.domain.ExchangeRatesContainer",
+      "attributes": [
+        "base",
+        "date",
+        "rates"
+      ],
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/ExchangeRatesContainer.java",
+      "fields": [
+        {
+          "name": "date",
+          "java_type": "LocalDate",
+          "java_type_arguments": [
+            "java.time.LocalDate"
+          ],
+          "model_type": "Date",
+          "entity_references": []
+        },
+        {
+          "name": "base",
+          "java_type": "Currency",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.Currency"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "rates",
+          "java_type": "Map",
+          "java_type_arguments": [
+            "String",
+            "java.math.BigDecimal",
+            "java.util.Map"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        }
+      ]
+    },
+    "StatisticsServiceItem": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.domain.Item",
+      "attributes": [
+        "amount",
+        "currency",
+        "period",
+        "title"
+      ],
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Item.java",
+      "fields": [
+        {
+          "name": "title",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "amount",
+          "java_type": "BigDecimal",
+          "java_type_arguments": [
+            "java.math.BigDecimal"
+          ],
+          "model_type": "Real",
+          "entity_references": []
+        },
+        {
+          "name": "currency",
+          "java_type": "Currency",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.Currency"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "period",
+          "java_type": "TimePeriod",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.TimePeriod"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        }
+      ]
+    },
+    "StatisticsServiceSaving": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.domain.Saving",
+      "attributes": [
+        "amount",
+        "capitalization",
+        "currency",
+        "deposit",
+        "interest"
+      ],
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Saving.java",
+      "fields": [
+        {
+          "name": "amount",
+          "java_type": "BigDecimal",
+          "java_type_arguments": [
+            "java.math.BigDecimal"
+          ],
+          "model_type": "Real",
+          "entity_references": []
+        },
+        {
+          "name": "currency",
+          "java_type": "Currency",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.Currency"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "interest",
+          "java_type": "BigDecimal",
+          "java_type_arguments": [
+            "java.math.BigDecimal"
+          ],
+          "model_type": "Real",
+          "entity_references": []
+        },
+        {
+          "name": "deposit",
+          "java_type": "Boolean",
+          "java_type_arguments": [
+            "Boolean"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "capitalization",
+          "java_type": "Boolean",
+          "java_type_arguments": [
+            "Boolean"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        }
+      ]
+    },
+    "StatisticsServiceDataPoint": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPoint",
+      "attributes": [
+        "expenses",
+        "id",
+        "incomes",
+        "rates",
+        "statistics"
+      ],
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/DataPoint.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "DataPointId",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.timeseries.DataPointId"
+          ],
+          "model_type": "StatisticsServiceDataPointId",
+          "entity_references": [
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "name": "incomes",
+          "java_type": "Set",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.timeseries.ItemMetric",
+            "java.util.Set"
+          ],
+          "model_type": "StatisticsServiceItemMetric",
+          "entity_references": [
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "name": "expenses",
+          "java_type": "Set",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.timeseries.ItemMetric",
+            "java.util.Set"
+          ],
+          "model_type": "StatisticsServiceItemMetric",
+          "entity_references": [
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "name": "statistics",
+          "java_type": "Map",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.timeseries.StatisticMetric",
+            "java.math.BigDecimal",
+            "java.util.Map"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "rates",
+          "java_type": "Map",
+          "java_type_arguments": [
+            "io.spring2go.piggymetrics.statistics.domain.Currency",
+            "java.math.BigDecimal",
+            "java.util.Map"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        }
+      ]
+    },
+    "StatisticsServiceDataPointId": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPointId",
+      "attributes": [
+        "account",
+        "date"
+      ],
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/DataPointId.java",
+      "fields": [
+        {
+          "name": "account",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "date",
+          "java_type": "Date",
+          "java_type_arguments": [
+            "java.util.Date"
+          ],
+          "model_type": "Date",
+          "entity_references": []
+        }
+      ]
+    },
+    "StatisticsServiceItemMetric": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.ItemMetric",
+      "attributes": [
+        "amount",
+        "title"
+      ],
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/ItemMetric.java",
+      "fields": [
+        {
+          "name": "title",
+          "java_type": "String",
+          "java_type_arguments": [
+            "String"
+          ],
+          "model_type": "String",
+          "entity_references": []
+        },
+        {
+          "name": "amount",
+          "java_type": "BigDecimal",
+          "java_type_arguments": [
+            "java.math.BigDecimal"
+          ],
+          "model_type": "Real",
+          "entity_references": []
+        }
+      ]
+    }
+  },
+  "operations": {
+    "AccountServiceAccountServiceImplFindByName": {
+      "class": "account-service|io.spring2go.piggymetrics.account.service.AccountServiceImpl",
+      "entities": [
+        "AccountServiceAccount"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#findByName/1@39",
+      "useCase": "AccountServiceAccountServiceImpl",
+      "source": "account-service/src/main/java/io/spring2go/piggymetrics/account/service/AccountServiceImpl.java",
+      "inherited": false
+    },
+    "AccountServiceAccountServiceImplCreate": {
+      "class": "account-service|io.spring2go.piggymetrics.account.service.AccountServiceImpl",
+      "entities": [
+        "AccountServiceAccount",
+        "AccountServiceSaving",
+        "AccountServiceUser"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+      "useCase": "AccountServiceAccountServiceImpl",
+      "source": "account-service/src/main/java/io/spring2go/piggymetrics/account/service/AccountServiceImpl.java",
+      "inherited": false
+    },
+    "AccountServiceAccountServiceImplSaveChanges": {
+      "class": "account-service|io.spring2go.piggymetrics.account.service.AccountServiceImpl",
+      "entities": [
+        "AccountServiceAccount",
+        "AccountServiceItem",
+        "AccountServiceSaving",
+        "StatisticsServiceAccount",
+        "StatisticsServiceDataPoint",
+        "StatisticsServiceDataPointId",
+        "StatisticsServiceExchangeRatesContainer",
+        "StatisticsServiceItem",
+        "StatisticsServiceItemMetric",
+        "StatisticsServiceSaving"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+      "useCase": "AccountServiceAccountServiceImpl",
+      "source": "account-service/src/main/java/io/spring2go/piggymetrics/account/service/AccountServiceImpl.java",
+      "inherited": false
+    },
+    "NotificationServiceEmailServiceImplSend": {
+      "class": "notification-service|io.spring2go.piggymetrics.notification.service.EmailServiceImpl",
+      "entities": [
+        "NotificationServiceRecipient"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.notification.service.EmailServiceImpl#send/3@38",
+      "useCase": "NotificationServiceEmailServiceImpl",
+      "source": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/EmailServiceImpl.java",
+      "inherited": false
+    },
+    "NotificationServiceNotificationServiceImplSendBackupNotifications": {
+      "class": "notification-service|io.spring2go.piggymetrics.notification.service.NotificationServiceImpl",
+      "entities": [
+        "AccountServiceAccount",
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+      "useCase": "NotificationServiceNotificationServiceImpl",
+      "source": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/NotificationServiceImpl.java",
+      "inherited": false
+    },
+    "NotificationServiceNotificationServiceImplSendRemindNotifications": {
+      "class": "notification-service|io.spring2go.piggymetrics.notification.service.NotificationServiceImpl",
+      "entities": [
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+      "useCase": "NotificationServiceNotificationServiceImpl",
+      "source": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/NotificationServiceImpl.java",
+      "inherited": false
+    },
+    "NotificationServiceRecipientServiceImplFindByAccountName": {
+      "class": "notification-service|io.spring2go.piggymetrics.notification.service.RecipientServiceImpl",
+      "entities": [
+        "NotificationServiceRecipient"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#findByAccountName/1@26",
+      "useCase": "NotificationServiceRecipientServiceImpl",
+      "source": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/RecipientServiceImpl.java",
+      "inherited": false
+    },
+    "NotificationServiceRecipientServiceImplSave": {
+      "class": "notification-service|io.spring2go.piggymetrics.notification.service.RecipientServiceImpl",
+      "entities": [
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#save/2@37",
+      "useCase": "NotificationServiceRecipientServiceImpl",
+      "source": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/RecipientServiceImpl.java",
+      "inherited": false
+    },
+    "NotificationServiceRecipientServiceImplFindReadyToNotify": {
+      "class": "notification-service|io.spring2go.piggymetrics.notification.service.RecipientServiceImpl",
+      "entities": [
+        "NotificationServiceRecipient"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#findReadyToNotify/1@59",
+      "useCase": "NotificationServiceRecipientServiceImpl",
+      "source": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/RecipientServiceImpl.java",
+      "inherited": false
+    },
+    "NotificationServiceRecipientServiceImplMarkNotified": {
+      "class": "notification-service|io.spring2go.piggymetrics.notification.service.RecipientServiceImpl",
+      "entities": [
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#markNotified/2@79",
+      "useCase": "NotificationServiceRecipientServiceImpl",
+      "source": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/RecipientServiceImpl.java",
+      "inherited": false
+    },
+    "StatisticsServiceExchangeRatesServiceImplGetCurrentRates": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl",
+      "entities": [
+        "StatisticsServiceExchangeRatesContainer"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl#getCurrentRates/0@38",
+      "useCase": "StatisticsServiceExchangeRatesServiceImpl",
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/ExchangeRatesServiceImpl.java",
+      "inherited": false
+    },
+    "StatisticsServiceExchangeRatesServiceImplConvert": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl",
+      "entities": [
+        "StatisticsServiceExchangeRatesContainer"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl#convert/3@69",
+      "useCase": "StatisticsServiceExchangeRatesServiceImpl",
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/ExchangeRatesServiceImpl.java",
+      "inherited": false
+    },
+    "StatisticsServiceStatisticsServiceImplFindByAccountName": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl",
+      "entities": [
+        "StatisticsServiceDataPoint",
+        "StatisticsServiceDataPointId"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#findByAccountName/1@45",
+      "useCase": "StatisticsServiceStatisticsServiceImpl",
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/StatisticsServiceImpl.java",
+      "inherited": false
+    },
+    "StatisticsServiceStatisticsServiceImplSave": {
+      "class": "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl",
+      "entities": [
+        "StatisticsServiceAccount",
+        "StatisticsServiceDataPoint",
+        "StatisticsServiceDataPointId",
+        "StatisticsServiceExchangeRatesContainer",
+        "StatisticsServiceItem",
+        "StatisticsServiceItemMetric",
+        "StatisticsServiceSaving"
+      ],
+      "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+      "useCase": "StatisticsServiceStatisticsServiceImpl",
+      "source": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/StatisticsServiceImpl.java",
+      "inherited": false
+    }
+  },
+  "useCases": {
+    "AccountServiceAccountServiceImpl": "account-service|io.spring2go.piggymetrics.account.service.AccountServiceImpl",
+    "NotificationServiceEmailServiceImpl": "notification-service|io.spring2go.piggymetrics.notification.service.EmailServiceImpl",
+    "NotificationServiceNotificationServiceImpl": "notification-service|io.spring2go.piggymetrics.notification.service.NotificationServiceImpl",
+    "NotificationServiceRecipientServiceImpl": "notification-service|io.spring2go.piggymetrics.notification.service.RecipientServiceImpl",
+    "StatisticsServiceExchangeRatesServiceImpl": "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl",
+    "StatisticsServiceStatisticsServiceImpl": "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl"
+  },
+  "entityRelations": [
+    [
+      "AccountServiceAccount",
+      "AccountServiceItem"
+    ],
+    [
+      "AccountServiceAccount",
+      "AccountServiceSaving"
+    ],
+    [
+      "NotificationServiceRecipient",
+      "NotificationServiceNotificationSettings"
+    ],
+    [
+      "StatisticsServiceAccount",
+      "StatisticsServiceItem"
+    ],
+    [
+      "StatisticsServiceAccount",
+      "StatisticsServiceSaving"
+    ],
+    [
+      "StatisticsServiceDataPoint",
+      "StatisticsServiceDataPointId"
+    ],
+    [
+      "StatisticsServiceDataPoint",
+      "StatisticsServiceItemMetric"
+    ]
+  ],
+  "analysisPolicies": {
+    "entity_relationship_policy": "Module-qualified non-enum domain classes. Direct and generic entity-typed fields are represented as associations; scalar IDs are not inferred as foreign keys. Enums remain scalar attributes. Duplicate document DTOs across modules remain separate Java input units.",
+    "usecase_policy": "One Spring @Service class is one use-case proxy; all its public non-static methods are operations. Existing module boundary is not a clustering constraint. Module roles are actor proxies.",
+    "method_graph_policy": "Declared receiver types, this.field selectors, interface-to-implementation expansion, method name/arity; Feign app name/HTTP method/path to Controller route; Mongo/domain types, CrudRepository generic types, and monotonic entity reachability. Method calls inside lambdas are included statically; runtime scheduling and chained return type inference are incomplete. No reflection/runtime dispatch/library implementation modeling."
+  }
+}

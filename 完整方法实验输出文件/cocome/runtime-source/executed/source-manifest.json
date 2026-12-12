@@ -1,0 +1,8 @@
+{
+  "purpose": "Exact trace-related source used by this measured batch; later fixes are not substituted into the executed-source evidence.",
+  "sha256": {
+    "RuntimeTrace.java": "cd962baaaff4c06734d6d96d63489dcea53a8778f5f9109d0317e82c253f20a4",
+    "OnlineControlSession.java": "119542286497e726ae5b543a60e694d1cbc00ad8f9e02799e3202daa2a5d7232",
+    "SearchRunner.java": "5d018f9f3e029e9a4bf9bb89bde114958e79db61453ae465ad7fa1bf82544250"
+  }
+}

@@ -1,0 +1,1389 @@
+{
+  "entities": {
+    "Car": {
+      "class": "com.jayden.internalcommon.dto.Car",
+      "attributes": [
+        "address",
+        "brand",
+        "certifyDateA",
+        "certifyDateB",
+        "checkState",
+        "commercialType",
+        "engineDisplace",
+        "engineId",
+        "fareType",
+        "feePrintId",
+        "fixState",
+        "fueType",
+        "gmtCreate",
+        "gmtModified",
+        "gpsBrand",
+        "gpsInstallDate",
+        "gpsModel",
+        "id",
+        "model",
+        "nextFixDate",
+        "ownerName",
+        "plateColor",
+        "registerDate",
+        "seats",
+        "state",
+        "tid",
+        "transAgency",
+        "transArea",
+        "transDateEnd",
+        "transDateStart",
+        "trid",
+        "trname",
+        "vehicleColor",
+        "vehicleNo",
+        "vehicleType",
+        "vin"
+      ],
+      "source": "internal-common/src/main/java/com/jayden/internalcommon/dto/Car.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "address",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "vehicleNo",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "plateColor",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "seats",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "brand",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "model",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "vehicleType",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "ownerName",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "vehicleColor",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "engineId",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "vin",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "certifyDateA",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "fueType",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "engineDisplace",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "transAgency",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "transArea",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "transDateStart",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "transDateEnd",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "certifyDateB",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "fixState",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "nextFixDate",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "checkState",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "feePrintId",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "gpsBrand",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "gpsModel",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "gpsInstallDate",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "registerDate",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "commercialType",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "fareType",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "state",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "tid",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "trid",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "trname",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "gmtCreate",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "gmtModified",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        }
+      ]
+    },
+    "DicDistrict": {
+      "class": "com.jayden.internalcommon.dto.DicDistrict",
+      "attributes": [
+        "addressCode",
+        "addressName",
+        "level",
+        "parentAddressCode"
+      ],
+      "source": "internal-common/src/main/java/com/jayden/internalcommon/dto/DicDistrict.java",
+      "fields": [
+        {
+          "name": "addressCode",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "addressName",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "parentAddressCode",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "level",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        }
+      ]
+    },
+    "DriverCarBindingRelationship": {
+      "class": "com.jayden.internalcommon.dto.DriverCarBindingRelationship",
+      "attributes": [
+        "bindState",
+        "bindingTime",
+        "carId",
+        "driverId",
+        "id",
+        "unBindingTime"
+      ],
+      "source": "internal-common/src/main/java/com/jayden/internalcommon/dto/DriverCarBindingRelationship.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "driverId",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "carId",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "bindState",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "bindingTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "unBindingTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        }
+      ]
+    },
+    "DriverUser": {
+      "class": "com.jayden.internalcommon.dto.DriverUser",
+      "attributes": [
+        "address",
+        "certificateNo",
+        "commercialType",
+        "contractCompany",
+        "contractOff",
+        "contractOn",
+        "driverBirthday",
+        "driverContactAddress",
+        "driverGender",
+        "driverLicenseOff",
+        "driverLicenseOn",
+        "driverName",
+        "driverNation",
+        "driverPhone",
+        "getDriverLicenseDate",
+        "getNetworkCarProofDate",
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "licenseId",
+        "networkCarIssueDate",
+        "networkCarIssueOrganization",
+        "networkCarProofOff",
+        "networkCarProofOn",
+        "registerDate",
+        "state",
+        "taxiDriver"
+      ],
+      "source": "internal-common/src/main/java/com/jayden/internalcommon/dto/DriverUser.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "address",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "driverName",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "driverPhone",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "driverGender",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "driverBirthday",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "driverNation",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "driverContactAddress",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "licenseId",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "getDriverLicenseDate",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "driverLicenseOn",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "driverLicenseOff",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "taxiDriver",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "certificateNo",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "networkCarIssueOrganization",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "networkCarIssueDate",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "getNetworkCarProofDate",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "networkCarProofOn",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "networkCarProofOff",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "registerDate",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "commercialType",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "contractCompany",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "contractOn",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "contractOff",
+          "java_type": "LocalDate",
+          "model_type": "Date"
+        },
+        {
+          "name": "state",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "gmtCreate",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "gmtModified",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        }
+      ]
+    },
+    "DriverUserWorkStatus": {
+      "class": "com.jayden.internalcommon.dto.DriverUserWorkStatus",
+      "attributes": [
+        "driverId",
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "workStatus"
+      ],
+      "source": "internal-common/src/main/java/com/jayden/internalcommon/dto/DriverUserWorkStatus.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "driverId",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "workStatus",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "gmtCreate",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "gmtModified",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        }
+      ]
+    },
+    "PassengerUser": {
+      "class": "com.jayden.internalcommon.dto.PassengerUser",
+      "attributes": [
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "passengerGender",
+        "passengerName",
+        "passengerPhone",
+        "profilePhoto",
+        "state"
+      ],
+      "source": "internal-common/src/main/java/com/jayden/internalcommon/dto/PassengerUser.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "gmtCreate",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "gmtModified",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "passengerPhone",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "passengerName",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "passengerGender",
+          "java_type": "byte",
+          "model_type": "Integer"
+        },
+        {
+          "name": "state",
+          "java_type": "byte",
+          "model_type": "Integer"
+        },
+        {
+          "name": "profilePhoto",
+          "java_type": "String",
+          "model_type": "String"
+        }
+      ]
+    },
+    "PriceRule": {
+      "class": "com.jayden.internalcommon.dto.PriceRule",
+      "attributes": [
+        "cityCode",
+        "fareType",
+        "fareVersion",
+        "startFare",
+        "startMile",
+        "unitPricePerMile",
+        "unitPricePerMinute",
+        "vehicleType"
+      ],
+      "source": "internal-common/src/main/java/com/jayden/internalcommon/dto/PriceRule.java",
+      "fields": [
+        {
+          "name": "cityCode",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "vehicleType",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "startFare",
+          "java_type": "Double",
+          "model_type": "Real"
+        },
+        {
+          "name": "startMile",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "unitPricePerMile",
+          "java_type": "Double",
+          "model_type": "Real"
+        },
+        {
+          "name": "unitPricePerMinute",
+          "java_type": "Double",
+          "model_type": "Real"
+        },
+        {
+          "name": "fareVersion",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "fareType",
+          "java_type": "String",
+          "model_type": "String"
+        }
+      ]
+    },
+    "OrderInfo": {
+      "class": "com.jayden.serviceorder.entity.OrderInfo",
+      "attributes": [
+        "address",
+        "cancelOperator",
+        "cancelTime",
+        "cancelTypeCode",
+        "carId",
+        "depLatitude",
+        "depLongitude",
+        "departTime",
+        "departure",
+        "destLatitude",
+        "destLongitude",
+        "destination",
+        "driveMile",
+        "driveTime",
+        "driverArrivedDepartureTime",
+        "driverId",
+        "driverPhone",
+        "encrypt",
+        "fareType",
+        "fareVersion",
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "licenseId",
+        "orderStatus",
+        "orderTime",
+        "passengerGetoffLatitude",
+        "passengerGetoffLongitude",
+        "passengerGetoffTime",
+        "passengerId",
+        "passengerPhone",
+        "pickUpPassengerLatitude",
+        "pickUpPassengerLongitude",
+        "pickUpPassengerTime",
+        "price",
+        "receiveOrderCarLatitude",
+        "receiveOrderCarLongitude",
+        "receiveOrderTime",
+        "toPickUpPassengerAddress",
+        "toPickUpPassengerLatitude",
+        "toPickUpPassengerLongitude",
+        "toPickUpPassengerTime",
+        "vehicleNo",
+        "vehicleType"
+      ],
+      "source": "service-order/src/main/java/com/jayden/serviceorder/entity/OrderInfo.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "passengerId",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "passengerPhone",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "driverId",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "driverPhone",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "carId",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "vehicleType",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "address",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "orderTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "departTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "departure",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "depLongitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "depLatitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "destination",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "destLongitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "destLatitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "encrypt",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "fareType",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "fareVersion",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "receiveOrderCarLongitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "receiveOrderCarLatitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "receiveOrderTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "licenseId",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "vehicleNo",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "toPickUpPassengerTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "toPickUpPassengerLongitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "toPickUpPassengerLatitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "toPickUpPassengerAddress",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "driverArrivedDepartureTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "pickUpPassengerTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "pickUpPassengerLongitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "pickUpPassengerLatitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "passengerGetoffTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "passengerGetoffLongitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "passengerGetoffLatitude",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "cancelTime",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "cancelOperator",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "cancelTypeCode",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "driveMile",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "driveTime",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "orderStatus",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "price",
+          "java_type": "Double",
+          "model_type": "Real"
+        },
+        {
+          "name": "gmtCreate",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        },
+        {
+          "name": "gmtModified",
+          "java_type": "LocalDateTime",
+          "model_type": "Date"
+        }
+      ]
+    }
+  },
+  "operations": {
+    "ApiBossCarServiceAddCar": {
+      "class": "com.jayden.apiboss.service.CarService",
+      "entities": [
+        "Car"
+      ],
+      "javaMethod": "com.jayden.apiboss.service.CarService#addCar/1@17",
+      "useCase": "ApiBossCarService",
+      "source": "api-boss/src/main/java/com/jayden/apiboss/service/CarService.java",
+      "inherited": false
+    },
+    "ApiBossDriverCarBindingRelationshipServiceBind": {
+      "class": "com.jayden.apiboss.service.DriverCarBindingRelationshipService",
+      "entities": [
+        "DriverCarBindingRelationship"
+      ],
+      "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+      "useCase": "ApiBossDriverCarBindingRelationshipService",
+      "source": "api-boss/src/main/java/com/jayden/apiboss/service/DriverCarBindingRelationshipService.java",
+      "inherited": false
+    },
+    "ApiBossDriverCarBindingRelationshipServiceUnbind": {
+      "class": "com.jayden.apiboss.service.DriverCarBindingRelationshipService",
+      "entities": [
+        "DriverCarBindingRelationship"
+      ],
+      "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+      "useCase": "ApiBossDriverCarBindingRelationshipService",
+      "source": "api-boss/src/main/java/com/jayden/apiboss/service/DriverCarBindingRelationshipService.java",
+      "inherited": false
+    },
+    "ApiBossDriverUserServiceAddDriverUser": {
+      "class": "com.jayden.apiboss.service.DriverUserService",
+      "entities": [
+        "DriverUser",
+        "DriverUserWorkStatus"
+      ],
+      "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+      "useCase": "ApiBossDriverUserService",
+      "source": "api-boss/src/main/java/com/jayden/apiboss/service/DriverUserService.java",
+      "inherited": false
+    },
+    "ApiBossDriverUserServiceUpdateDriverUser": {
+      "class": "com.jayden.apiboss.service.DriverUserService",
+      "entities": [
+        "DriverUser"
+      ],
+      "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+      "useCase": "ApiBossDriverUserService",
+      "source": "api-boss/src/main/java/com/jayden/apiboss/service/DriverUserService.java",
+      "inherited": false
+    },
+    "ApiDriverPointServiceUpload": {
+      "class": "com.jayden.apidriver.service.PointService",
+      "entities": [
+        "Car"
+      ],
+      "javaMethod": "com.jayden.apidriver.service.PointService#upload/1@22",
+      "useCase": "ApiDriverPointService",
+      "source": "api-driver/src/main/java/com/jayden/apidriver/service/PointService.java",
+      "inherited": false
+    },
+    "ApiDriverUserServiceUpdateUser": {
+      "class": "com.jayden.apidriver.service.UserService",
+      "entities": [
+        "DriverUser"
+      ],
+      "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+      "useCase": "ApiDriverUserService",
+      "source": "api-driver/src/main/java/com/jayden/apidriver/service/UserService.java",
+      "inherited": false
+    },
+    "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode": {
+      "class": "com.jayden.apidriver.service.VerifyCodeService",
+      "entities": [
+        "DriverUser"
+      ],
+      "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+      "useCase": "ApiDriverVerifyCodeService",
+      "source": "api-driver/src/main/java/com/jayden/apidriver/service/VerifyCodeService.java",
+      "inherited": false
+    },
+    "ApiDriverVerifyCodeServiceVerifyCodeCheck": {
+      "class": "com.jayden.apidriver.service.VerifyCodeService",
+      "entities": [],
+      "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#verifyCodeCheck/2@59",
+      "useCase": "ApiDriverVerifyCodeService",
+      "source": "api-driver/src/main/java/com/jayden/apidriver/service/VerifyCodeService.java",
+      "inherited": false
+    },
+    "ApiPassengerForecastPriceServiceForecastPrice": {
+      "class": "com.jayden.apipassenger.service.ForecastPriceService",
+      "entities": [
+        "PriceRule"
+      ],
+      "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+      "useCase": "ApiPassengerForecastPriceService",
+      "source": "api-passenger/src/main/java/com/jayden/apipassenger/service/ForecastPriceService.java",
+      "inherited": false
+    },
+    "ApiPassengerOrderServiceAdd": {
+      "class": "com.jayden.apipassenger.service.OrderService",
+      "entities": [
+        "OrderInfo"
+      ],
+      "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+      "useCase": "ApiPassengerOrderService",
+      "source": "api-passenger/src/main/java/com/jayden/apipassenger/service/OrderService.java",
+      "inherited": false
+    },
+    "ApiPassengerTokenServiceRefreshToken": {
+      "class": "com.jayden.apipassenger.service.TokenService",
+      "entities": [],
+      "javaMethod": "com.jayden.apipassenger.service.TokenService#refreshToken/1@23",
+      "useCase": "ApiPassengerTokenService",
+      "source": "api-passenger/src/main/java/com/jayden/apipassenger/service/TokenService.java",
+      "inherited": false
+    },
+    "ApiPassengerUserServiceGetUserByAccessToken": {
+      "class": "com.jayden.apipassenger.service.UserService",
+      "entities": [
+        "PassengerUser"
+      ],
+      "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+      "useCase": "ApiPassengerUserService",
+      "source": "api-passenger/src/main/java/com/jayden/apipassenger/service/UserService.java",
+      "inherited": false
+    },
+    "ApiPassengerVerifyCodeServiceVerifyCodeGet": {
+      "class": "com.jayden.apipassenger.service.VerifyCodeService",
+      "entities": [],
+      "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeGet/1@30",
+      "useCase": "ApiPassengerVerifyCodeService",
+      "source": "api-passenger/src/main/java/com/jayden/apipassenger/service/VerifyCodeService.java",
+      "inherited": false
+    },
+    "ApiPassengerVerifyCodeServiceVerifyCodeCheck": {
+      "class": "com.jayden.apipassenger.service.VerifyCodeService",
+      "entities": [
+        "PassengerUser"
+      ],
+      "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+      "useCase": "ApiPassengerVerifyCodeService",
+      "source": "api-passenger/src/main/java/com/jayden/apipassenger/service/VerifyCodeService.java",
+      "inherited": false
+    },
+    "ServiceDriverUserCarServiceAddCar": {
+      "class": "com.jayden.servicedriveruser.service.CarService",
+      "entities": [
+        "Car"
+      ],
+      "javaMethod": "com.jayden.servicedriveruser.service.CarService#addCar/1@26",
+      "useCase": "ServiceDriverUserCarService",
+      "source": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/CarService.java",
+      "inherited": false
+    },
+    "ServiceDriverUserCarServiceGetCarById": {
+      "class": "com.jayden.servicedriveruser.service.CarService",
+      "entities": [
+        "Car"
+      ],
+      "javaMethod": "com.jayden.servicedriveruser.service.CarService#getCarById/1@50",
+      "useCase": "ServiceDriverUserCarService",
+      "source": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/CarService.java",
+      "inherited": false
+    },
+    "ServiceDriverUserDriverCarBindingRelationshipServiceBind": {
+      "class": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService",
+      "entities": [
+        "DriverCarBindingRelationship"
+      ],
+      "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+      "useCase": "ServiceDriverUserDriverCarBindingRelationshipService",
+      "source": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverCarBindingRelationshipService.java",
+      "inherited": false
+    },
+    "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind": {
+      "class": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService",
+      "entities": [
+        "DriverCarBindingRelationship"
+      ],
+      "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+      "useCase": "ServiceDriverUserDriverCarBindingRelationshipService",
+      "source": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverCarBindingRelationshipService.java",
+      "inherited": false
+    },
+    "ServiceDriverUserDriverUserServiceTestGetDriverUser": {
+      "class": "com.jayden.servicedriveruser.service.DriverUserService",
+      "entities": [
+        "DriverUser"
+      ],
+      "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+      "useCase": "ServiceDriverUserDriverUserService",
+      "source": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverUserService.java",
+      "inherited": false
+    },
+    "ServiceDriverUserDriverUserServiceAddDriverUser": {
+      "class": "com.jayden.servicedriveruser.service.DriverUserService",
+      "entities": [
+        "DriverUser",
+        "DriverUserWorkStatus"
+      ],
+      "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+      "useCase": "ServiceDriverUserDriverUserService",
+      "source": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverUserService.java",
+      "inherited": false
+    },
+    "ServiceDriverUserDriverUserServiceUpdateDriverUser": {
+      "class": "com.jayden.servicedriveruser.service.DriverUserService",
+      "entities": [
+        "DriverUser"
+      ],
+      "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+      "useCase": "ServiceDriverUserDriverUserService",
+      "source": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverUserService.java",
+      "inherited": false
+    },
+    "ServiceDriverUserDriverUserServiceGetDriverUserByPhone": {
+      "class": "com.jayden.servicedriveruser.service.DriverUserService",
+      "entities": [
+        "DriverUser"
+      ],
+      "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+      "useCase": "ServiceDriverUserDriverUserService",
+      "source": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverUserService.java",
+      "inherited": false
+    },
+    "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus": {
+      "class": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService",
+      "entities": [
+        "DriverUserWorkStatus"
+      ],
+      "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+      "useCase": "ServiceDriverUserDriverUserWorkStatusService",
+      "source": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverUserWorkStatusService.java",
+      "inherited": false
+    },
+    "ServiceMapMapDicDistrictClientDicDistrict": {
+      "class": "com.jayden.servicemap.remote.MapDicDistrictClient",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.remote.MapDicDistrictClient#dicDistrict/1@20",
+      "useCase": "ServiceMapMapDicDistrictClient",
+      "source": "service-map/src/main/java/com/jayden/servicemap/remote/MapDicDistrictClient.java",
+      "inherited": false
+    },
+    "ServiceMapMapDirectionClientDirection": {
+      "class": "com.jayden.servicemap.remote.MapDirectionClient",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.remote.MapDirectionClient#direction/4@24",
+      "useCase": "ServiceMapMapDirectionClient",
+      "source": "service-map/src/main/java/com/jayden/servicemap/remote/MapDirectionClient.java",
+      "inherited": false
+    },
+    "ServiceMapPointClientUpload": {
+      "class": "com.jayden.servicemap.remote.PointClient",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.remote.PointClient#upload/1@28",
+      "useCase": "ServiceMapPointClient",
+      "source": "service-map/src/main/java/com/jayden/servicemap/remote/PointClient.java",
+      "inherited": false
+    },
+    "ServiceMapServiceClientAdd": {
+      "class": "com.jayden.servicemap.remote.ServiceClient",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.remote.ServiceClient#add/1@21",
+      "useCase": "ServiceMapServiceClient",
+      "source": "service-map/src/main/java/com/jayden/servicemap/remote/ServiceClient.java",
+      "inherited": false
+    },
+    "ServiceMapTerminalClientAdd": {
+      "class": "com.jayden.servicemap.remote.TerminalClient",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.remote.TerminalClient#add/2@31",
+      "useCase": "ServiceMapTerminalClient",
+      "source": "service-map/src/main/java/com/jayden/servicemap/remote/TerminalClient.java",
+      "inherited": false
+    },
+    "ServiceMapTerminalClientAroundsearch": {
+      "class": "com.jayden.servicemap.remote.TerminalClient",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.remote.TerminalClient#aroundsearch/2@64",
+      "useCase": "ServiceMapTerminalClient",
+      "source": "service-map/src/main/java/com/jayden/servicemap/remote/TerminalClient.java",
+      "inherited": false
+    },
+    "ServiceMapTerminalClientTrsearch": {
+      "class": "com.jayden.servicemap.remote.TerminalClient",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.remote.TerminalClient#trsearch/3@112",
+      "useCase": "ServiceMapTerminalClient",
+      "source": "service-map/src/main/java/com/jayden/servicemap/remote/TerminalClient.java",
+      "inherited": false
+    },
+    "ServiceMapTrackClientAdd": {
+      "class": "com.jayden.servicemap.remote.TrackClient",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.remote.TrackClient#add/1@25",
+      "useCase": "ServiceMapTrackClient",
+      "source": "service-map/src/main/java/com/jayden/servicemap/remote/TrackClient.java",
+      "inherited": false
+    },
+    "ServiceMapDicDistrictServiceInitDicDistrict": {
+      "class": "com.jayden.servicemap.service.DicDistrictService",
+      "entities": [
+        "DicDistrict"
+      ],
+      "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+      "useCase": "ServiceMapDicDistrictService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/DicDistrictService.java",
+      "inherited": false
+    },
+    "ServiceMapDicDistrictServiceInsertDicDistrict": {
+      "class": "com.jayden.servicemap.service.DicDistrictService",
+      "entities": [
+        "DicDistrict"
+      ],
+      "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+      "useCase": "ServiceMapDicDistrictService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/DicDistrictService.java",
+      "inherited": false
+    },
+    "ServiceMapDicDistrictServiceGenerateLevel": {
+      "class": "com.jayden.servicemap.service.DicDistrictService",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.service.DicDistrictService#generateLevel/1@75",
+      "useCase": "ServiceMapDicDistrictService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/DicDistrictService.java",
+      "inherited": false
+    },
+    "ServiceMapDirectionServiceDriving": {
+      "class": "com.jayden.servicemap.service.DirectionService",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.service.DirectionService#driving/4@23",
+      "useCase": "ServiceMapDirectionService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/DirectionService.java",
+      "inherited": false
+    },
+    "ServiceMapPointServiceUpload": {
+      "class": "com.jayden.servicemap.service.PointService",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.service.PointService#upload/1@15",
+      "useCase": "ServiceMapPointService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/PointService.java",
+      "inherited": false
+    },
+    "ServiceMapServiceMapServiceAdd": {
+      "class": "com.jayden.servicemap.service.ServiceMapService",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.service.ServiceMapService#add/1@19",
+      "useCase": "ServiceMapServiceMapService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/ServiceMapService.java",
+      "inherited": false
+    },
+    "ServiceMapTerminalServiceAdd": {
+      "class": "com.jayden.servicemap.service.TerminalService",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.service.TerminalService#add/2@18",
+      "useCase": "ServiceMapTerminalService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/TerminalService.java",
+      "inherited": false
+    },
+    "ServiceMapTerminalServiceAroundsearch": {
+      "class": "com.jayden.servicemap.service.TerminalService",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.service.TerminalService#aroundsearch/2@22",
+      "useCase": "ServiceMapTerminalService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/TerminalService.java",
+      "inherited": false
+    },
+    "ServiceMapTerminalServiceTrsearch": {
+      "class": "com.jayden.servicemap.service.TerminalService",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.service.TerminalService#trsearch/3@27",
+      "useCase": "ServiceMapTerminalService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/TerminalService.java",
+      "inherited": false
+    },
+    "ServiceMapTrackServiceAdd": {
+      "class": "com.jayden.servicemap.service.TrackService",
+      "entities": [],
+      "javaMethod": "com.jayden.servicemap.service.TrackService#add/1@14",
+      "useCase": "ServiceMapTrackService",
+      "source": "service-map/src/main/java/com/jayden/servicemap/service/TrackService.java",
+      "inherited": false
+    },
+    "ServiceOrderOrderInfoServiceAdd": {
+      "class": "com.jayden.serviceorder.service.OrderInfoService",
+      "entities": [
+        "OrderInfo"
+      ],
+      "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+      "useCase": "ServiceOrderOrderInfoService",
+      "source": "service-order/src/main/java/com/jayden/serviceorder/service/OrderInfoService.java",
+      "inherited": false
+    },
+    "ServicePassengerUserUserServiceLoginOrRegisterUser": {
+      "class": "com.jayden.servicepassengeruser.service.UserService",
+      "entities": [
+        "PassengerUser"
+      ],
+      "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+      "useCase": "ServicePassengerUserUserService",
+      "source": "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/service/UserService.java",
+      "inherited": false
+    },
+    "ServicePassengerUserUserServiceGetUserByPhone": {
+      "class": "com.jayden.servicepassengeruser.service.UserService",
+      "entities": [
+        "PassengerUser"
+      ],
+      "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+      "useCase": "ServicePassengerUserUserService",
+      "source": "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/service/UserService.java",
+      "inherited": false
+    },
+    "ServicePricePriceServiceForecastPrice": {
+      "class": "com.jayden.serviceprice.service.PriceService",
+      "entities": [
+        "PriceRule"
+      ],
+      "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+      "useCase": "ServicePricePriceService",
+      "source": "service-price/src/main/java/com/jayden/serviceprice/service/PriceService.java",
+      "inherited": false
+    },
+    "ServicePricePriceServiceCalculatePrice": {
+      "class": "com.jayden.serviceprice.service.PriceService",
+      "entities": [
+        "PriceRule"
+      ],
+      "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+      "useCase": "ServicePricePriceService",
+      "source": "service-price/src/main/java/com/jayden/serviceprice/service/PriceService.java",
+      "inherited": false
+    },
+    "ServicePricePriceServiceGetPrice": {
+      "class": "com.jayden.serviceprice.service.PriceService",
+      "entities": [
+        "PriceRule"
+      ],
+      "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+      "useCase": "ServicePricePriceService",
+      "source": "service-price/src/main/java/com/jayden/serviceprice/service/PriceService.java",
+      "inherited": false
+    },
+    "ServiceVerifycodeVerifyCodeServiceGenerateCode": {
+      "class": "com.jayden.serviceverifycode.service.VerifyCodeService",
+      "entities": [],
+      "javaMethod": "com.jayden.serviceverifycode.service.VerifyCodeService#generateCode/1@10",
+      "useCase": "ServiceVerifycodeVerifyCodeService",
+      "source": "service-verifycode/src/main/java/com/jayden/serviceverifycode/service/VerifyCodeService.java",
+      "inherited": false
+    }
+  },
+  "useCases": {
+    "ApiBossCarService": "com.jayden.apiboss.service.CarService",
+    "ApiBossDriverCarBindingRelationshipService": "com.jayden.apiboss.service.DriverCarBindingRelationshipService",
+    "ApiBossDriverUserService": "com.jayden.apiboss.service.DriverUserService",
+    "ApiDriverPointService": "com.jayden.apidriver.service.PointService",
+    "ApiDriverUserService": "com.jayden.apidriver.service.UserService",
+    "ApiDriverVerifyCodeService": "com.jayden.apidriver.service.VerifyCodeService",
+    "ApiPassengerForecastPriceService": "com.jayden.apipassenger.service.ForecastPriceService",
+    "ApiPassengerOrderService": "com.jayden.apipassenger.service.OrderService",
+    "ApiPassengerTokenService": "com.jayden.apipassenger.service.TokenService",
+    "ApiPassengerUserService": "com.jayden.apipassenger.service.UserService",
+    "ApiPassengerVerifyCodeService": "com.jayden.apipassenger.service.VerifyCodeService",
+    "ServiceDriverUserCarService": "com.jayden.servicedriveruser.service.CarService",
+    "ServiceDriverUserDriverCarBindingRelationshipService": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService",
+    "ServiceDriverUserDriverUserService": "com.jayden.servicedriveruser.service.DriverUserService",
+    "ServiceDriverUserDriverUserWorkStatusService": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService",
+    "ServiceMapMapDicDistrictClient": "com.jayden.servicemap.remote.MapDicDistrictClient",
+    "ServiceMapMapDirectionClient": "com.jayden.servicemap.remote.MapDirectionClient",
+    "ServiceMapPointClient": "com.jayden.servicemap.remote.PointClient",
+    "ServiceMapServiceClient": "com.jayden.servicemap.remote.ServiceClient",
+    "ServiceMapTerminalClient": "com.jayden.servicemap.remote.TerminalClient",
+    "ServiceMapTrackClient": "com.jayden.servicemap.remote.TrackClient",
+    "ServiceMapDicDistrictService": "com.jayden.servicemap.service.DicDistrictService",
+    "ServiceMapDirectionService": "com.jayden.servicemap.service.DirectionService",
+    "ServiceMapPointService": "com.jayden.servicemap.service.PointService",
+    "ServiceMapServiceMapService": "com.jayden.servicemap.service.ServiceMapService",
+    "ServiceMapTerminalService": "com.jayden.servicemap.service.TerminalService",
+    "ServiceMapTrackService": "com.jayden.servicemap.service.TrackService",
+    "ServiceOrderOrderInfoService": "com.jayden.serviceorder.service.OrderInfoService",
+    "ServicePassengerUserUserService": "com.jayden.servicepassengeruser.service.UserService",
+    "ServicePricePriceService": "com.jayden.serviceprice.service.PriceService",
+    "ServiceVerifycodeVerifyCodeService": "com.jayden.serviceverifycode.service.VerifyCodeService"
+  },
+  "entityRelations": [],
+  "analysisPolicies": {
+    "entity_relationship_policy": "Only declared entity-typed fields. Scalar *Id fields are retained as scalar attributes; no guessed foreign keys.",
+    "usecase_policy": "One Spring @Service class is one use-case proxy; all its public non-static methods are operations. Existing module boundary is not a clustering constraint. Module roles are actor proxies.",
+    "method_graph_policy": "Declared receiver types + method name/arity; Feign module/HTTP method/path to Controller route; monotonic union of reachable Mapper/entity types. No reflection/runtime dispatch/library implementation modeling."
+  }
+}

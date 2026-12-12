@@ -1,0 +1,47 @@
+{
+  "samples": 10,
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "initialChoice": "C3",
+  "controlMode": "jev",
+  "guidanceMode": "jev",
+  "means": {
+    "IFN": 3.54167,
+    "CHD": 0.38109,
+    "CMQ": 0.17784,
+    "Instability": 0.57947,
+    "UCM": 0.39148
+  },
+  "sampleStandardDeviations": {
+    "IFN": 1.6368847445002894,
+    "CHD": 0.030935863761444683,
+    "CMQ": 0.058904785695033116,
+    "Instability": 0.0549590564774259,
+    "UCM": 0.0558475862404893
+  },
+  "meanHv": 0.8988903880131068,
+  "meanServiceCount": 3.6,
+  "meanSearchSeconds": 228.8506137499,
+  "runFiles": [
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-101.json",
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-103.json",
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-107.json",
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-109.json",
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-113.json",
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-127.json",
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-131.json",
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-137.json",
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-139.json",
+    "/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-149.json"
+  ]
+}

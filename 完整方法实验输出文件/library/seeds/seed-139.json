@@ -1,0 +1,188 @@
+{
+  "id": "139",
+  "seed": 139,
+  "variant": "139",
+  "solution": {
+    "chromosome": [
+      0,
+      1,
+      1,
+      2,
+      3,
+      2,
+      4,
+      4,
+      5,
+      4,
+      5,
+      5,
+      2,
+      6,
+      4,
+      4,
+      4,
+      2,
+      0,
+      4,
+      5,
+      1,
+      2,
+      0,
+      0
+    ],
+    "metrics": [
+      3.4286,
+      0.3032,
+      0.0641,
+      0.2405,
+      0.3137
+    ],
+    "objectives": [
+      -3.4286,
+      0.3032,
+      0.0641,
+      0.2405,
+      0.3137
+    ],
+    "serviceCount": 7,
+    "services": [
+      {
+        "id": 0,
+        "useCases": [
+          "searchBook"
+        ],
+        "entities": [
+          "Subject",
+          "Administrator",
+          "Librarian"
+        ],
+        "requiredEntityInterfaces": [
+          "Book",
+          "BookCopy"
+        ],
+        "providedEntityInterfaces": [
+          "Subject",
+          "Librarian"
+        ]
+      },
+      {
+        "id": 1,
+        "useCases": [
+          "listBookHistory",
+          "makeReservation"
+        ],
+        "entities": [
+          "Reserve"
+        ],
+        "requiredEntityInterfaces": [
+          "User",
+          "BookCopy",
+          "Loan",
+          "RecommendBook"
+        ],
+        "providedEntityInterfaces": [
+          "Reserve"
+        ]
+      },
+      {
+        "id": 2,
+        "useCases": [
+          "recommendBook",
+          "listRecommendBook",
+          "countDownSuspensionDay"
+        ],
+        "entities": [
+          "Book",
+          "RecommendBook"
+        ],
+        "requiredEntityInterfaces": [
+          "User",
+          "Subject",
+          "BookCopy"
+        ],
+        "providedEntityInterfaces": [
+          "Book",
+          "RecommendBook"
+        ]
+      },
+      {
+        "id": 3,
+        "useCases": [
+          "cancelReservation"
+        ],
+        "entities": [],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": []
+      },
+      {
+        "id": 4,
+        "useCases": [
+          "borrowBook",
+          "renewBook",
+          "returnBook"
+        ],
+        "entities": [
+          "User",
+          "Student",
+          "Faculty",
+          "BookCopy"
+        ],
+        "requiredEntityInterfaces": [
+          "Book",
+          "Loan",
+          "Reserve",
+          "RecommendBook"
+        ],
+        "providedEntityInterfaces": [
+          "User",
+          "BookCopy"
+        ]
+      },
+      {
+        "id": 5,
+        "useCases": [
+          "payOverDueFee",
+          "checkOverDueandComputeOverDueFee",
+          "dueSoonNotification"
+        ],
+        "entities": [
+          "Loan"
+        ],
+        "requiredEntityInterfaces": [
+          "User",
+          "BookCopy",
+          "Librarian"
+        ],
+        "providedEntityInterfaces": [
+          "Loan"
+        ]
+      },
+      {
+        "id": 6,
+        "useCases": [
+          "sendNotificationEmail"
+        ],
+        "entities": [],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": []
+      }
+    ],
+    "valid": true
+  },
+  "rawPaperMetrics": [
+    3.4285714285714284,
+    0.3032010582010582,
+    0.06410774410774411,
+    0.24047619047619048,
+    0.3136826596931691
+  ],
+  "geneValidity": true,
+  "forcedEntityGroupsValid": true,
+  "reportedMetrics": {
+    "IFN": 3.4286,
+    "CHD": 0.3032,
+    "CMQ": 0.0641,
+    "Instability": 0.5262,
+    "UCM": 0.3137
+  }
+}

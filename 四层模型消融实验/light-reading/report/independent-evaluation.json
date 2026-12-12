@@ -1,0 +1,5432 @@
+{
+  "algorithmVersion": "seeded-legacy-nsga2-v1-input-aware-population-v1",
+  "config": {
+    "crossP": 0.5,
+    "crossoverProbability": 0.7,
+    "evaluationBudget": 0,
+    "generations": 100,
+    "id": "audit",
+    "populationSize": 160,
+    "populationSizing": "legacy-fixed",
+    "populationSizingEvidence": null,
+    "seed": 11
+  },
+  "inputHash": "ea351f34e84f80608396be88552199eaadf18e39a5778f1738b8adbd4cc49530",
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "structure": {
+    "useCases": 12,
+    "entities": 12,
+    "actors": 3,
+    "operations": 30,
+    "useCaseNames": [
+      "ReadingCloudAccountUserBookshelfServiceImpl",
+      "ReadingCloudAccountUserLikeSeeServiceImpl",
+      "ReadingCloudAccountUserServiceImpl",
+      "ReadingCloudBookBookChapterServiceImpl",
+      "ReadingCloudBookBookServiceImpl",
+      "ReadingCloudBookDataDictionaryServiceImpl",
+      "ReadingCloudHomepageBookCenterServiceImpl",
+      "ReadingCloudHomepageIndexBannerServiceImpl",
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+      "ReadingCloudHomepageIndexBooklistServiceImpl",
+      "ReadingCloudHomepageIndexPageConfigServiceImpl",
+      "ReadingCloudHomepageSearchServiceImpl"
+    ],
+    "entityNames": [
+      "User",
+      "UserBookshelf",
+      "UserLikeSee",
+      "Book",
+      "BookAuthor",
+      "BookChapter",
+      "DataDictionary",
+      "IndexBanner",
+      "IndexBannerItem",
+      "IndexBooklist",
+      "IndexBooklistItem",
+      "IndexPageConfig"
+    ]
+  },
+  "taskKey": "light-reading-retained-arms-original-model-audit",
+  "status": "filtered",
+  "populationSize": 40,
+  "population": [
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        -0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "objectives": [
+        0.0,
+        0.1294,
+        0.2709,
+        0.0,
+        0.19
+      ],
+      "serviceCount": 1,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "metrics": [
+        5.6667,
+        0.2024,
+        0.0481,
+        0.5119,
+        0.2052
+      ],
+      "objectives": [
+        -5.6667,
+        0.2024,
+        0.0481,
+        0.5119,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        2,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        5.6667,
+        0.2024,
+        -0.0164,
+        0.4444,
+        0.2052
+      ],
+      "objectives": [
+        -5.6667,
+        0.2024,
+        -0.0164,
+        0.4444,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserLikeSee",
+            "BookChapter",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee",
+            "BookChapter",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "DataDictionary",
+            "IndexBannerItem"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBannerItem"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "Book",
+            "IndexBanner"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        2,
+        2
+      ],
+      "metrics": [
+        4.0,
+        0.2024,
+        -0.0327,
+        0.4167,
+        0.2052
+      ],
+      "objectives": [
+        -4.0,
+        0.2024,
+        -0.0327,
+        0.4167,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "DataDictionary",
+            "IndexBanner"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary",
+            "IndexBanner"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "BookChapter",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "IndexBannerItem",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      "metrics": [
+        5.6667,
+        0.2024,
+        -0.0327,
+        0.4556,
+        0.2052
+      ],
+      "objectives": [
+        -5.6667,
+        0.2024,
+        -0.0327,
+        0.4556,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "DataDictionary",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "Book",
+            "BookAuthor",
+            "IndexBannerItem",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "Book",
+            "IndexBannerItem",
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee",
+            "IndexBanner",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "metrics": [
+        5.6667,
+        0.2024,
+        0.008,
+        0.4444,
+        0.2052
+      ],
+      "objectives": [
+        -5.6667,
+        0.2024,
+        0.008,
+        0.4444,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "UserLikeSee"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "BookAuthor",
+            "BookChapter"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee",
+            "DataDictionary",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee",
+            "DataDictionary"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "metrics": [
+        5.6667,
+        0.2024,
+        0.0026,
+        0.4563,
+        0.2052
+      ],
+      "objectives": [
+        -5.6667,
+        0.2024,
+        0.0026,
+        0.4563,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book",
+            "BookAuthor",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "BookChapter",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "User",
+            "BookChapter"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        1,
+        2,
+        1,
+        2,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "metrics": [
+        6.0,
+        0.2024,
+        -0.0325,
+        0.4444,
+        0.2052
+      ],
+      "objectives": [
+        -6.0,
+        0.2024,
+        -0.0325,
+        0.4444,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserLikeSee",
+            "BookAuthor",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "User",
+            "UserLikeSee",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "BookChapter",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        2
+      ],
+      "metrics": [
+        4.3333,
+        0.2024,
+        0.011,
+        0.3889,
+        0.2052
+      ],
+      "objectives": [
+        -4.3333,
+        0.2024,
+        0.011,
+        0.3889,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee",
+            "BookChapter",
+            "DataDictionary",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "BookAuthor"
+          ],
+          "requiredEntityInterfaces": [
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "IndexBanner",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "metrics": [
+        5.6667,
+        0.2024,
+        0.0171,
+        0.5278,
+        0.2052
+      ],
+      "objectives": [
+        -5.6667,
+        0.2024,
+        0.0171,
+        0.5278,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "BookAuthor",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "IndexBanner",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBanner",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "DataDictionary",
+            "IndexBannerItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "DataDictionary"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        6.3333,
+        0.2024,
+        -0.005,
+        0.5139,
+        0.2052
+      ],
+      "objectives": [
+        -6.3333,
+        0.2024,
+        -0.005,
+        0.5139,
+        0.2052
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "UserBookshelf",
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "Book",
+            "BookAuthor",
+            "BookChapter"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserLikeSee",
+            "DataDictionary",
+            "IndexBanner"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "User",
+            "UserLikeSee",
+            "DataDictionary"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        3,
+        0,
+        2,
+        1,
+        0,
+        3,
+        3,
+        1,
+        3,
+        3,
+        4,
+        3,
+        3
+      ],
+      "metrics": [
+        4.4,
+        0.1445,
+        0.195,
+        0.4143,
+        0.1555
+      ],
+      "objectives": [
+        -4.4,
+        0.1445,
+        0.195,
+        0.4143,
+        0.1555
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "Book"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee",
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee",
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "BookChapter",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBooklist"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        1,
+        2,
+        2,
+        0,
+        3,
+        0,
+        0,
+        3,
+        3,
+        4,
+        3,
+        5
+      ],
+      "metrics": [
+        4.8333,
+        0.2761,
+        0.2129,
+        0.4266,
+        0.1286
+      ],
+      "objectives": [
+        -4.8333,
+        0.2761,
+        0.2129,
+        0.4266,
+        0.1286
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "BookChapter",
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "IndexPageConfig"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        1,
+        3,
+        1,
+        1,
+        5,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "metrics": [
+        1.8333,
+        0.2909,
+        0.1769,
+        0.2778,
+        0.1885
+      ],
+      "objectives": [
+        -1.8333,
+        0.2909,
+        0.1769,
+        0.2778,
+        0.1885
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "UserLikeSee",
+            "Book"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "BookChapter"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "BookChapter"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        0,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        3,
+        1,
+        1,
+        0,
+        5,
+        5,
+        2,
+        5,
+        5,
+        3,
+        5,
+        5
+      ],
+      "metrics": [
+        3.6667,
+        0.2635,
+        0.2414,
+        0.3889,
+        0.1522
+      ],
+      "objectives": [
+        -3.6667,
+        0.2635,
+        0.2414,
+        0.3889,
+        0.1522
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "Book"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "UserBookshelf"
+          ],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "User",
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "BookChapter",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "IndexBanner",
+            "IndexBannerItem"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        2,
+        5,
+        6,
+        5,
+        5,
+        5,
+        4,
+        2,
+        2,
+        6,
+        6,
+        0,
+        1,
+        6,
+        3,
+        5,
+        6,
+        3
+      ],
+      "metrics": [
+        3.8571,
+        0.3235,
+        0.2107,
+        0.381,
+        0.0743
+      ],
+      "objectives": [
+        -3.8571,
+        0.3235,
+        0.2107,
+        0.381,
+        0.0743
+      ],
+      "serviceCount": 7,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "BookChapter"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBanner"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        0,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        4,
+        5,
+        7,
+        7,
+        3,
+        0,
+        6,
+        6,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "metrics": [
+        4.25,
+        0.2291,
+        0.2263,
+        0.2982,
+        0.0873
+      ],
+      "objectives": [
+        -4.25,
+        0.2291,
+        0.2263,
+        0.2982,
+        0.0873
+      ],
+      "serviceCount": 8,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl"
+          ],
+          "entities": [
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "Book"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 7,
+          "useCases": [
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5,
+        4,
+        3,
+        2,
+        2,
+        5,
+        0,
+        1,
+        4,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "metrics": [
+        5.0,
+        0.24,
+        0.2588,
+        0.4016,
+        0.1336
+      ],
+      "objectives": [
+        -5.0,
+        0.24,
+        0.2588,
+        0.4016,
+        0.1336
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "Book"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        3,
+        4,
+        5,
+        4,
+        4,
+        6,
+        5,
+        6,
+        1,
+        1,
+        0,
+        5,
+        2,
+        4,
+        5,
+        3,
+        3,
+        2,
+        5
+      ],
+      "metrics": [
+        4.0,
+        0.2526,
+        0.2481,
+        0.4633,
+        0.223
+      ],
+      "objectives": [
+        -4.0,
+        0.2526,
+        0.2481,
+        0.4633,
+        0.223
+      ],
+      "serviceCount": 7,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "Book"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf"
+          ],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "IndexBannerItem",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBannerItem",
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        0,
+        2,
+        3,
+        1,
+        2,
+        0,
+        1,
+        1,
+        3,
+        1,
+        3
+      ],
+      "metrics": [
+        4.4,
+        0.2655,
+        0.1715,
+        0.4617,
+        0.1725
+      ],
+      "objectives": [
+        -4.4,
+        0.2655,
+        0.1715,
+        0.4617,
+        0.1725
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookBookServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee",
+            "BookChapter"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        6,
+        7,
+        4,
+        5,
+        2,
+        2,
+        4,
+        4,
+        3,
+        0,
+        4,
+        3,
+        1,
+        3,
+        1
+      ],
+      "metrics": [
+        4.0,
+        0.2494,
+        0.2153,
+        0.3929,
+        0.0873
+      ],
+      "objectives": [
+        -4.0,
+        0.2494,
+        0.2153,
+        0.3929,
+        0.0873
+      ],
+      "serviceCount": 8,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBooklist",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "BookAuthor",
+            "IndexBanner"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBanner"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 7,
+          "useCases": [
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        1,
+        0,
+        1,
+        1,
+        1,
+        6,
+        2,
+        5,
+        1,
+        6,
+        1,
+        0,
+        3,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "metrics": [
+        2.7143,
+        0.2357,
+        0.1129,
+        0.5095,
+        0.2563
+      ],
+      "objectives": [
+        -2.7143,
+        0.2357,
+        0.1129,
+        0.5095,
+        0.2563
+      ],
+      "serviceCount": 7,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee",
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "Book"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        2,
+        1,
+        1,
+        1,
+        6,
+        6,
+        3,
+        1,
+        5,
+        5,
+        3,
+        2,
+        1,
+        1,
+        6,
+        5,
+        1
+      ],
+      "metrics": [
+        2.7143,
+        0.2868,
+        0.0498,
+        0.4024,
+        0.2451
+      ],
+      "objectives": [
+        -2.7143,
+        0.2868,
+        0.0498,
+        0.4024,
+        0.2451
+      ],
+      "serviceCount": 7,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "BookChapter"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "BookAuthor",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "User",
+            "IndexBooklist"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        2,
+        6,
+        1,
+        7,
+        8,
+        7,
+        0,
+        2,
+        3,
+        5,
+        6,
+        1,
+        5,
+        6,
+        3,
+        6,
+        3
+      ],
+      "metrics": [
+        3.1111,
+        0.2672,
+        0.1535,
+        0.2548,
+        0.1181
+      ],
+      "objectives": [
+        -3.1111,
+        0.2672,
+        0.1535,
+        0.2548,
+        0.1181
+      ],
+      "serviceCount": 9,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "IndexBannerItem"
+          ]
+        },
+        {
+          "id": 7,
+          "useCases": [
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 8,
+          "useCases": [
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        1,
+        6,
+        7,
+        8,
+        8,
+        9,
+        9,
+        7,
+        7,
+        8,
+        6,
+        1,
+        3,
+        6,
+        8,
+        8,
+        6,
+        3
+      ],
+      "metrics": [
+        2.7,
+        0.2629,
+        0.1658,
+        0.34,
+        0.2718
+      ],
+      "objectives": [
+        -2.7,
+        0.2629,
+        0.1658,
+        0.34,
+        0.2718
+      ],
+      "serviceCount": 10,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl"
+          ],
+          "entities": [
+            "BookChapter"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageIndexBannerServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 7,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 8,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "IndexBannerItem",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "IndexBanner",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBannerItem",
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 9,
+          "useCases": [
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        4,
+        0,
+        3,
+        5,
+        6,
+        1,
+        4,
+        5,
+        3,
+        3,
+        1,
+        6,
+        4,
+        4,
+        6,
+        0,
+        1,
+        6,
+        2
+      ],
+      "metrics": [
+        4.0,
+        0.2706,
+        0.2297,
+        0.4429,
+        0.0652
+      ],
+      "objectives": [
+        -4.0,
+        0.2706,
+        0.2297,
+        0.4429,
+        0.0652
+      ],
+      "serviceCount": 7,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl"
+          ],
+          "entities": [
+            "IndexBannerItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBannerItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": [
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter",
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "BookChapter"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBooklistItem"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        0,
+        1,
+        5,
+        2,
+        3,
+        2,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "metrics": [
+        2.8333,
+        0.3083,
+        0.1293,
+        0.3889,
+        0.165
+      ],
+      "objectives": [
+        -2.8333,
+        0.3083,
+        0.1293,
+        0.3889,
+        0.165
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "DataDictionary",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User",
+            "Book"
+          ],
+          "requiredEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": [
+            "User",
+            "Book"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        2,
+        3,
+        5,
+        5,
+        3,
+        5,
+        6,
+        4,
+        6,
+        1,
+        2,
+        3,
+        5,
+        1,
+        3,
+        3,
+        0,
+        3,
+        5
+      ],
+      "metrics": [
+        3.7143,
+        0.299,
+        0.2234,
+        0.4864,
+        0.1456
+      ],
+      "objectives": [
+        -3.7143,
+        0.299,
+        0.2234,
+        0.4864,
+        0.1456
+      ],
+      "serviceCount": 7,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee",
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee",
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl",
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "Book"
+          ],
+          "requiredEntityInterfaces": [
+            "User",
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "BookChapter",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "BookChapter",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "UserBookshelf"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        5,
+        1,
+        1,
+        5,
+        6,
+        4,
+        3,
+        6,
+        2,
+        3,
+        3,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "metrics": [
+        3.4286,
+        0.3039,
+        0.1307,
+        0.5,
+        0.1684
+      ],
+      "objectives": [
+        -3.4286,
+        0.3039,
+        0.1307,
+        0.5,
+        0.1684
+      ],
+      "serviceCount": 7,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary",
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary",
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl"
+          ],
+          "entities": [
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklistItem",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "Book"
+          ],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "BookAuthor",
+            "BookChapter"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl",
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "DataDictionary",
+            "IndexBanner",
+            "IndexBannerItem",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "UserLikeSee"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        1,
+        6,
+        7,
+        8,
+        1,
+        9,
+        3,
+        2,
+        8,
+        7,
+        0,
+        0,
+        5,
+        9,
+        0,
+        1,
+        0,
+        1
+      ],
+      "metrics": [
+        2.6,
+        0.2579,
+        0.1789,
+        0.3217,
+        0.1664
+      ],
+      "objectives": [
+        -2.6,
+        0.2579,
+        0.1789,
+        0.3217,
+        0.1664
+      ],
+      "serviceCount": 10,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "BookChapter",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "BookChapter",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf"
+          ],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "DataDictionary"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageIndexBannerServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "IndexBanner",
+            "IndexBannerItem"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 7,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl"
+          ],
+          "entities": [
+            "Book"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "IndexBooklist",
+            "IndexBooklistItem"
+          ],
+          "providedEntityInterfaces": [
+            "Book"
+          ]
+        },
+        {
+          "id": 8,
+          "useCases": [
+            "ReadingCloudHomepageIndexBooklistServiceImpl"
+          ],
+          "entities": [
+            "UserLikeSee"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "UserLikeSee"
+          ]
+        },
+        {
+          "id": 9,
+          "useCases": [
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "IndexBanner"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "IndexBanner"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        6,
+        6,
+        4,
+        6,
+        7,
+        7,
+        4,
+        4,
+        3,
+        6,
+        4,
+        6,
+        3,
+        6,
+        5,
+        6,
+        1
+      ],
+      "metrics": [
+        2.875,
+        0.2717,
+        0.0981,
+        0.4083,
+        0.2443
+      ],
+      "objectives": [
+        -2.875,
+        0.2717,
+        0.0981,
+        0.4083,
+        0.2443
+      ],
+      "serviceCount": 8,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "ReadingCloudAccountUserBookshelfServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "UserBookshelf",
+            "Book"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "ReadingCloudAccountUserLikeSeeServiceImpl"
+          ],
+          "entities": [
+            "IndexPageConfig"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book"
+          ],
+          "providedEntityInterfaces": [
+            "IndexPageConfig"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "ReadingCloudAccountUserServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "User"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "ReadingCloudBookBookChapterServiceImpl"
+          ],
+          "entities": [
+            "Book",
+            "IndexBanner"
+          ],
+          "requiredEntityInterfaces": [
+            "BookChapter"
+          ],
+          "providedEntityInterfaces": [
+            "Book",
+            "IndexBanner"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "ReadingCloudBookBookServiceImpl",
+            "ReadingCloudHomepageBookCenterServiceImpl",
+            "ReadingCloudHomepageIndexBooklistServiceImpl"
+          ],
+          "entities": [
+            "UserBookshelf",
+            "UserLikeSee",
+            "BookChapter"
+          ],
+          "requiredEntityInterfaces": [
+            "Book",
+            "IndexBooklist"
+          ],
+          "providedEntityInterfaces": [
+            "UserBookshelf",
+            "UserLikeSee",
+            "BookChapter"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "ReadingCloudBookDataDictionaryServiceImpl"
+          ],
+          "entities": [
+            "IndexBooklist"
+          ],
+          "requiredEntityInterfaces": [
+            "DataDictionary"
+          ],
+          "providedEntityInterfaces": [
+            "IndexBooklist"
+          ]
+        },
+        {
+          "id": 6,
+          "useCases": [
+            "ReadingCloudHomepageIndexBannerServiceImpl",
+            "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+            "ReadingCloudHomepageIndexPageConfigServiceImpl"
+          ],
+          "entities": [
+            "BookAuthor",
+            "DataDictionary",
+            "IndexBannerItem",
+            "IndexBooklistItem"
+          ],
+          "requiredEntityInterfaces": [
+            "UserLikeSee",
+            "Book",
+            "IndexBanner",
+            "IndexBooklist",
+            "IndexPageConfig"
+          ],
+          "providedEntityInterfaces": [
+            "DataDictionary"
+          ]
+        },
+        {
+          "id": 7,
+          "useCases": [
+            "ReadingCloudHomepageSearchServiceImpl"
+          ],
+          "entities": [
+            "User"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "User"
+          ]
+        }
+      ],
+      "valid": true
+    }
+  ]
+}

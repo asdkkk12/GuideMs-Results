@@ -1,0 +1,5 @@
+Loan: select (formal)
+Loan: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/loan/experiment/Loan/selection-jev.json
+Exception in thread "main" java.lang.IllegalStateException: Some systems failed; see /Users/yuanyaowu/Desktop/新实验/loan/experiment/executions/1796285542714-a813f3d7-23dd-4dbb-b70d-4b18f8d0e234.json
+	at tuning.TuningCli.execute(TuningCli.java:70)
+	at tuning.TuningCli.main(TuningCli.java:40)

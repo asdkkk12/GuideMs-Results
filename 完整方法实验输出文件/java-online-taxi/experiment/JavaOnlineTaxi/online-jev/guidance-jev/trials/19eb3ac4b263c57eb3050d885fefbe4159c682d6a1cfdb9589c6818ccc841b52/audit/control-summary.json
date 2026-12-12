@@ -1,0 +1,20 @@
+{
+	"mode":"jev",
+	"status":"success",
+	"policyVersion":"online-novelty-gain-history-v1",
+	"promptVersion":"novelty-gain-history-choice-v2",
+	"contextHash":"f7161f6c39328ba34f7c0f8a7d83842ebd5d8f357cf18664367eb66f72480cec",
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/trials/19eb3ac4b263c57eb3050d885fefbe4159c682d6a1cfdb9589c6818ccc841b52/audit",
+	"observedGenerations":200,
+	"decisionCount":19,
+	"requestCount":19,
+	"fallbackCount":0,
+	"finalProbability":0.9,
+	"knownTokens":0,
+	"usageComplete":false,
+	"totalTokens":null,
+	"totalResponseMillis":13597.219042,
+	"monitoringMillis":64435.628496999976,
+	"controlMillis":13598.605624000003,
+	"auditMillis":92.21978700000007
+}

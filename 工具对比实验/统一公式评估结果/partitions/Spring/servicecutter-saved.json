@@ -1,0 +1,1470 @@
+{
+  "method": "servicecutter",
+  "run_id": "saved",
+  "service_count": 44,
+  "owners": {
+    "entities": {
+      "ShopActivityShopActivityApiDiscountCoupon": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponTemplate": [
+        0
+      ],
+      "ShopOrderShopOrderApiOrderEvaluate": [
+        1
+      ],
+      "ShopManageMenu": [
+        2
+      ],
+      "ShopManageRole": [
+        2
+      ],
+      "ShopManageRoleMenu": [
+        2
+      ],
+      "ShopManageSysRole": [
+        2
+      ],
+      "ShopManageSysUser": [
+        2
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuTag": [
+        3
+      ],
+      "ShopCartShopCartApiOrderCart": [
+        4
+      ],
+      "ShopActivityShopActivityApiAssembleActivityMember": [
+        5
+      ],
+      "ShopActivityShopActivityApiBanner": [
+        6
+      ],
+      "ShopActivityShopActivityApiInviteRewardRecord": [
+        7
+      ],
+      "ShopUserShopUserApiNativeMessage": [
+        8
+      ],
+      "ShopRiskShopRiskApiWhitelist": [
+        9
+      ],
+      "ShopPlatformShopPlatformApiField": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFieldProps": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiForm": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiArea": [
+        11
+      ],
+      "ShopUserShopUserApiFeedback": [
+        12
+      ],
+      "ShopOrderShopOrderApiOrderTrade": [
+        13
+      ],
+      "ShopActivityShopActivityApiActivity": [
+        14
+      ],
+      "ShopUserShopUserApiAddress": [
+        15
+      ],
+      "ShopOrderShopOrderApiSaleAfterOrder": [
+        16
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplate": [
+        17
+      ],
+      "ShopJobShopJobApiJobLog": [
+        18
+      ],
+      "ShopOrderShopOrderApiSellerOrder": [
+        19
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRule": [
+        20
+      ],
+      "ShopUserShopUserApiUserInfo": [
+        21
+      ],
+      "ShopUserShopUserApiUserAccount": [
+        22
+      ],
+      "ShopOrderShopOrderApiOrderItem": [
+        23
+      ],
+      "ShopElasticsearchShopElasticsearchApiESUserOrder": [
+        24
+      ],
+      "ShopCartShopCartApiGoodsCart": [
+        25
+      ],
+      "ShopActivityShopActivityApiAssembleActivityRule": [
+        26
+      ],
+      "ShopJobShopJobApiJobGroup": [
+        27
+      ],
+      "ShopJobShopJobApiJobInfo": [
+        27
+      ],
+      "ShopUserShopUserApiUser": [
+        28
+      ],
+      "ShopRiskShopRiskApiBlackList": [
+        29
+      ],
+      "ShopActivityShopActivityApiExchangeActivityGoods": [
+        30
+      ],
+      "ShopActivityShopActivityApiSecKillRule": [
+        31
+      ],
+      "ShopPlatformShopPlatformApiDynamicForm": [
+        32
+      ],
+      "ShopGoodsShopGoodsApiGoods": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsApprove": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClass": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSku": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuImage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuStock": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpu": [
+        33
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetail": [
+        34
+      ],
+      "ShopActivityShopActivityApiAssembleActivityGoods": [
+        35
+      ],
+      "ShopActivityShopActivityApiAssembleActivityRecord": [
+        36
+      ],
+      "ShopActivityShopActivityApiExchangeActivityMember": [
+        37
+      ],
+      "ShopActivityShopActivityApiIntegralLog": [
+        38
+      ],
+      "ShopPlatformShopPlatformApiSystemConfig": [
+        39
+      ],
+      "ShopOrderShopOrderApiUserOrder": [
+        40
+      ],
+      "ShopElasticsearchShopElasticsearchApiESGoods": [
+        41
+      ],
+      "ShopElasticsearchShopElasticsearchApiESSellerOrder": [
+        42
+      ],
+      "ShopActivityShopActivityApiInviteCode": [
+        43
+      ]
+    },
+    "use_cases": {
+      "ShopActivityShopActivityApiActivityServiceImpl": [
+        14
+      ],
+      "ShopActivityShopActivityApiAppDiscountCouponServiceImpl": [
+        0
+      ],
+      "ShopActivityShopActivityApiAssembleServiceImpl": [
+        5
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl": [
+        14
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl": [
+        6
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl": [
+        0
+      ],
+      "ShopActivityShopActivityApiExchangeActivityHistoryServiceImpl": [
+        37
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeServiceImpl": [
+        14
+      ],
+      "ShopAuthShopAuthServerApiUserServiceImpl": [
+        33
+      ],
+      "ShopCartShopCartApiCartServiceImpl": [
+        25
+      ],
+      "ShopCartShopCartApiOrderCartServiceImpl": [
+        4
+      ],
+      "ShopElasticsearchShopElasticsearchApiGoodsServiceImpl": [
+        41
+      ],
+      "ShopElasticsearchShopElasticsearchApiSellerOrderServiceImpl": [
+        33
+      ],
+      "ShopElasticsearchShopElasticsearchApiUserOrderServiceImpl": [
+        24
+      ],
+      "ShopGoodsShopGoodsApiAppClassificationServiceImpl": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiAppGoodsSkuServiceImpl": [
+        41
+      ],
+      "ShopGoodsShopGoodsApiGoodsApproveServiceImpl": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuImageServiceImpl": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuStockServiceImpl": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuTagServiceImpl": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl": [
+        33
+      ],
+      "ShopJobShopJobApiJobServiceImpl": [
+        27
+      ],
+      "ShopManageCommonEnumService": [
+        33
+      ],
+      "ShopManageGeneratorService": [
+        33
+      ],
+      "ShopManageDashboardServiceImpl": [
+        33
+      ],
+      "ShopManageDynamicFormServiceImpl": [
+        10
+      ],
+      "ShopManageMenuServiceImpl": [
+        2
+      ],
+      "ShopManagePermissionServiceImpl": [
+        2
+      ],
+      "ShopManageRoleServiceImpl": [
+        2
+      ],
+      "ShopManageSysUserClientService": [
+        2
+      ],
+      "ShopManageSysUserServiceImpl": [
+        2
+      ],
+      "ShopManageSystemConfigServiceImpl": [
+        39
+      ],
+      "ShopOrderShopOrderApiAppUserOrderServiceImpl": [
+        40
+      ],
+      "ShopOrderShopOrderApiOrderTradeServiceImpl": [
+        13
+      ],
+      "ShopOrderShopOrderApiSellerOrderServiceImpl": [
+        33
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl": [
+        40
+      ],
+      "ShopOssAliyunServiceImpl": [
+        33
+      ],
+      "ShopOssQiniuServiceImpl": [
+        33
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiFieldServiceImpl": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiSMSServiceImpl": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl": [
+        34
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl": [
+        29
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl": [
+        9
+      ],
+      "ShopSellerShopSellerApiSellerLoginServiceImpl": [
+        33
+      ],
+      "ShopSellerShopSellerApiSellerSubscribeServiceImpl": [
+        33
+      ],
+      "ShopSettlementShopSettlementApiSettlementOrderServiceImpl": [
+        0
+      ],
+      "ShopUserShopUserApiInitService": [
+        33
+      ],
+      "ShopUserShopUserApiReceiverService": [
+        33
+      ],
+      "ShopUserShopUserApiAddressServiceImpl": [
+        15
+      ],
+      "ShopUserShopUserApiAreaServiceImpl": [
+        33
+      ],
+      "ShopUserShopUserApiFeedbackServiceImpl": [
+        12
+      ],
+      "ShopUserShopUserApiGoodsCartServiceImpl": [
+        33
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl": [
+        8
+      ],
+      "ShopUserShopUserApiSMSCodeServiceImpl": [
+        17
+      ],
+      "ShopUserShopUserApiSignServiceImpl": [
+        33
+      ],
+      "ShopUserShopUserApiUserAccountServiceImpl": [
+        22
+      ],
+      "ShopUserShopUserApiUserServiceImpl": [
+        21
+      ]
+    },
+    "operations": {
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplCount": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplCreate": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplGetBaseMapper": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplGetById": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplGetOne": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplList": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplModify": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplNonExists": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplPage": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplQueryInfo": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplQueryList": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplQueryPage": [
+        14
+      ],
+      "ShopActivityShopActivityApiActivityServiceImpl::ShopActivityShopActivityApiActivityServiceImplToPage": [
+        14
+      ],
+      "ShopActivityShopActivityApiAppDiscountCouponServiceImpl::ShopActivityShopActivityApiAppDiscountCouponServiceImplQueryCoupons": [
+        0
+      ],
+      "ShopActivityShopActivityApiAssembleServiceImpl::ShopActivityShopActivityApiAssembleServiceImplMembers": [
+        5
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl::ShopActivityShopActivityApiAssembleServiceRuleImplCount": [
+        14
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl::ShopActivityShopActivityApiAssembleServiceRuleImplGetBaseMapper": [
+        14
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl::ShopActivityShopActivityApiAssembleServiceRuleImplGetById": [
+        14
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl::ShopActivityShopActivityApiAssembleServiceRuleImplGetOne": [
+        14
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl::ShopActivityShopActivityApiAssembleServiceRuleImplInfo": [
+        14
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl::ShopActivityShopActivityApiAssembleServiceRuleImplList": [
+        14
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl::ShopActivityShopActivityApiAssembleServiceRuleImplPage": [
+        14
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl::ShopActivityShopActivityApiAssembleServiceRuleImplRule": [
+        14
+      ],
+      "ShopActivityShopActivityApiAssembleServiceRuleImpl::ShopActivityShopActivityApiAssembleServiceRuleImplToPage": [
+        14
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplBanners": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplChannel": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplCount": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplCreate": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplGetBaseMapper": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplGetById": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplGetOne": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplList": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplModify": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplPage": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplQueryList": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplQueryPage": [
+        6
+      ],
+      "ShopActivityShopActivityApiBannerServiceImpl::ShopActivityShopActivityApiBannerServiceImplToPage": [
+        6
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplCount": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplCreate": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplGetBaseMapper": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplGetById": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplGetOne": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplInfo": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplList": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplModify": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplPage": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplQueryPage": [
+        0
+      ],
+      "ShopActivityShopActivityApiCouponTemplateServiceImpl::ShopActivityShopActivityApiCouponTemplateServiceImplToPage": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplCount": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplGetBaseMapper": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplGetById": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplGetOne": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplInfo": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplList": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplListOverloadB": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplPage": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplPublish": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplQueryPage": [
+        0
+      ],
+      "ShopActivityShopActivityApiDiscountCouponServiceImpl::ShopActivityShopActivityApiDiscountCouponServiceImplToPage": [
+        0
+      ],
+      "ShopActivityShopActivityApiExchangeActivityHistoryServiceImpl::ShopActivityShopActivityApiExchangeActivityHistoryServiceImplCount": [
+        37
+      ],
+      "ShopActivityShopActivityApiExchangeActivityHistoryServiceImpl::ShopActivityShopActivityApiExchangeActivityHistoryServiceImplGetBaseMapper": [
+        37
+      ],
+      "ShopActivityShopActivityApiExchangeActivityHistoryServiceImpl::ShopActivityShopActivityApiExchangeActivityHistoryServiceImplGetById": [
+        37
+      ],
+      "ShopActivityShopActivityApiExchangeActivityHistoryServiceImpl::ShopActivityShopActivityApiExchangeActivityHistoryServiceImplGetOne": [
+        37
+      ],
+      "ShopActivityShopActivityApiExchangeActivityHistoryServiceImpl::ShopActivityShopActivityApiExchangeActivityHistoryServiceImplList": [
+        37
+      ],
+      "ShopActivityShopActivityApiExchangeActivityHistoryServiceImpl::ShopActivityShopActivityApiExchangeActivityHistoryServiceImplPage": [
+        37
+      ],
+      "ShopActivityShopActivityApiExchangeActivityHistoryServiceImpl::ShopActivityShopActivityApiExchangeActivityHistoryServiceImplToPage": [
+        37
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplCount": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplCreate": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplDelete": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplGetBaseMapper": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplGetById": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplGetOne": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplList": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplModify": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplPage": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplQueryList": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl::ShopActivityShopActivityApiExchangeActivityRuleServiceImplToPage": [
+        14
+      ],
+      "ShopActivityShopActivityApiExchangeServiceImpl::ShopActivityShopActivityApiExchangeServiceImplRecord": [
+        14
+      ],
+      "ShopAuthShopAuthServerApiUserServiceImpl::ShopAuthShopAuthServerApiUserServiceImplLoadUserBySMS": [
+        33
+      ],
+      "ShopAuthShopAuthServerApiUserServiceImpl::ShopAuthShopAuthServerApiUserServiceImplLoadUserByUsername": [
+        33
+      ],
+      "ShopCartShopCartApiCartServiceImpl::ShopCartShopCartApiCartServiceImplCreate": [
+        25
+      ],
+      "ShopCartShopCartApiCartServiceImpl::ShopCartShopCartApiCartServiceImplDelete": [
+        25
+      ],
+      "ShopCartShopCartApiCartServiceImpl::ShopCartShopCartApiCartServiceImplDeleteBatch": [
+        25
+      ],
+      "ShopCartShopCartApiCartServiceImpl::ShopCartShopCartApiCartServiceImplList": [
+        25
+      ],
+      "ShopCartShopCartApiCartServiceImpl::ShopCartShopCartApiCartServiceImplPage": [
+        25
+      ],
+      "ShopCartShopCartApiOrderCartServiceImpl::ShopCartShopCartApiOrderCartServiceImplOrders": [
+        4
+      ],
+      "ShopElasticsearchShopElasticsearchApiGoodsServiceImpl::ShopElasticsearchShopElasticsearchApiGoodsServiceImplQueryPage": [
+        41
+      ],
+      "ShopElasticsearchShopElasticsearchApiSellerOrderServiceImpl::ShopElasticsearchShopElasticsearchApiSellerOrderServiceImplQueryPage": [
+        33
+      ],
+      "ShopElasticsearchShopElasticsearchApiUserOrderServiceImpl::ShopElasticsearchShopElasticsearchApiUserOrderServiceImplQueryPage": [
+        24
+      ],
+      "ShopGoodsShopGoodsApiAppClassificationServiceImpl::ShopGoodsShopGoodsApiAppClassificationServiceImplClassification": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiAppClassificationServiceImpl::ShopGoodsShopGoodsApiAppClassificationServiceImplSpus": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiAppGoodsSkuServiceImpl::ShopGoodsShopGoodsApiAppGoodsSkuServiceImplQuerySku": [
+        41
+      ],
+      "ShopGoodsShopGoodsApiGoodsApproveServiceImpl::ShopGoodsShopGoodsApiGoodsApproveServiceImplCreate": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsApproveServiceImpl::ShopGoodsShopGoodsApiGoodsApproveServiceImplDetail": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplCount": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplCreate": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplDelete": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplGetBaseMapper": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplGetById": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplGetOne": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplList": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplModify": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplQueryBySpuId": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplQueryPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsClassServiceImpl::ShopGoodsShopGoodsApiGoodsClassServiceImplToPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplCount": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplCreate": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplDelete": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplDetail": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplGetBaseMapper": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplGetById": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplGetOne": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplList": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplModify": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplQueryPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplState": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsServiceImpl::ShopGoodsShopGoodsApiGoodsServiceImplToPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl::ShopGoodsShopGoodsApiGoodsSkuServiceImplCount": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl::ShopGoodsShopGoodsApiGoodsSkuServiceImplGetBaseMapper": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl::ShopGoodsShopGoodsApiGoodsSkuServiceImplGetById": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl::ShopGoodsShopGoodsApiGoodsSkuServiceImplGetOne": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl::ShopGoodsShopGoodsApiGoodsSkuServiceImplList": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl::ShopGoodsShopGoodsApiGoodsSkuServiceImplPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl::ShopGoodsShopGoodsApiGoodsSkuServiceImplQueryList": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl::ShopGoodsShopGoodsApiGoodsSkuServiceImplQuerySku": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuServiceImpl::ShopGoodsShopGoodsApiGoodsSkuServiceImplToPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplCount": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplCreate": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplDelete": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplGetBaseMapper": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplGetById": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplGetOne": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplList": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplModify": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplQueryList": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplQueryPage": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplSpuTree": [
+        33
+      ],
+      "ShopGoodsShopGoodsApiGoodsSpuServiceImpl::ShopGoodsShopGoodsApiGoodsSpuServiceImplToPage": [
+        33
+      ],
+      "ShopJobShopJobApiJobServiceImpl::ShopJobShopJobApiJobServiceImplCreate": [
+        27
+      ],
+      "ShopJobShopJobApiJobServiceImpl::ShopJobShopJobApiJobServiceImplCreateOverloadB": [
+        27
+      ],
+      "ShopJobShopJobApiJobServiceImpl::ShopJobShopJobApiJobServiceImplDoJob": [
+        27
+      ],
+      "ShopJobShopJobApiJobServiceImpl::ShopJobShopJobApiJobServiceImplInfo": [
+        27
+      ],
+      "ShopJobShopJobApiJobServiceImpl::ShopJobShopJobApiJobServiceImplModify": [
+        27
+      ],
+      "ShopJobShopJobApiJobServiceImpl::ShopJobShopJobApiJobServiceImplQueryGroupList": [
+        27
+      ],
+      "ShopJobShopJobApiJobServiceImpl::ShopJobShopJobApiJobServiceImplQueryList": [
+        27
+      ],
+      "ShopJobShopJobApiJobServiceImpl::ShopJobShopJobApiJobServiceImplQueryPage": [
+        27
+      ],
+      "ShopManageCommonEnumService::ShopManageCommonEnumServiceGetCommonEnumInfo": [
+        33
+      ],
+      "ShopManageDynamicFormServiceImpl::ShopManageDynamicFormServiceImplCreate": [
+        10
+      ],
+      "ShopManageDynamicFormServiceImpl::ShopManageDynamicFormServiceImplGet": [
+        10
+      ],
+      "ShopManageDynamicFormServiceImpl::ShopManageDynamicFormServiceImplModify": [
+        10
+      ],
+      "ShopManageGeneratorService::ShopManageGeneratorServiceGenerator": [
+        33
+      ],
+      "ShopManageGeneratorService::ShopManageGeneratorServiceTables": [
+        33
+      ],
+      "ShopManageGeneratorService::ShopManageGeneratorServiceTablesOverloadB": [
+        33
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplCount": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplCreate": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplDelete": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplGetBaseMapper": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplGetById": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplGetOne": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplList": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplModify": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplPage": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplQueryList": [
+        2
+      ],
+      "ShopManageMenuServiceImpl::ShopManageMenuServiceImplToPage": [
+        2
+      ],
+      "ShopManagePermissionServiceImpl::ShopManagePermissionServiceImplGrant": [
+        2
+      ],
+      "ShopManagePermissionServiceImpl::ShopManagePermissionServiceImplPermission": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplCount": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplCreate": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplDelete": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplGetBaseMapper": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplGetById": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplGetOne": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplList": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplModify": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplPage": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplQueryList": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplQueryPage": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplQueryRolePermission": [
+        2
+      ],
+      "ShopManageRoleServiceImpl::ShopManageRoleServiceImplToPage": [
+        2
+      ],
+      "ShopManageSysUserClientService::ShopManageSysUserClientServiceGetRolesBySysUserId": [
+        2
+      ],
+      "ShopManageSysUserClientService::ShopManageSysUserClientServiceQuerySysUserByUsername": [
+        2
+      ],
+      "ShopManageSysUserServiceImpl::ShopManageSysUserServiceImplAdminInfo": [
+        2
+      ],
+      "ShopManageSysUserServiceImpl::ShopManageSysUserServiceImplCreate": [
+        2
+      ],
+      "ShopManageSysUserServiceImpl::ShopManageSysUserServiceImplModify": [
+        2
+      ],
+      "ShopManageSysUserServiceImpl::ShopManageSysUserServiceImplQueryDownload": [
+        2
+      ],
+      "ShopManageSysUserServiceImpl::ShopManageSysUserServiceImplQueryList": [
+        2
+      ],
+      "ShopManageSysUserServiceImpl::ShopManageSysUserServiceImplQueryPage": [
+        2
+      ],
+      "ShopManageSystemConfigServiceImpl::ShopManageSystemConfigServiceImplCreate": [
+        39
+      ],
+      "ShopManageSystemConfigServiceImpl::ShopManageSystemConfigServiceImplDelete": [
+        39
+      ],
+      "ShopManageSystemConfigServiceImpl::ShopManageSystemConfigServiceImplModify": [
+        39
+      ],
+      "ShopManageSystemConfigServiceImpl::ShopManageSystemConfigServiceImplQueryList": [
+        39
+      ],
+      "ShopManageSystemConfigServiceImpl::ShopManageSystemConfigServiceImplQueryPage": [
+        39
+      ],
+      "ShopOrderShopOrderApiAppUserOrderServiceImpl::ShopOrderShopOrderApiAppUserOrderServiceImplCancel": [
+        40
+      ],
+      "ShopOrderShopOrderApiAppUserOrderServiceImpl::ShopOrderShopOrderApiAppUserOrderServiceImplConfirm": [
+        40
+      ],
+      "ShopOrderShopOrderApiAppUserOrderServiceImpl::ShopOrderShopOrderApiAppUserOrderServiceImplDetail": [
+        40
+      ],
+      "ShopOrderShopOrderApiAppUserOrderServiceImpl::ShopOrderShopOrderApiAppUserOrderServiceImplEvaluate": [
+        40
+      ],
+      "ShopOrderShopOrderApiAppUserOrderServiceImpl::ShopOrderShopOrderApiAppUserOrderServiceImplOrders": [
+        40
+      ],
+      "ShopOrderShopOrderApiAppUserOrderServiceImpl::ShopOrderShopOrderApiAppUserOrderServiceImplQuantity": [
+        40
+      ],
+      "ShopOrderShopOrderApiAppUserOrderServiceImpl::ShopOrderShopOrderApiAppUserOrderServiceImplRefund": [
+        40
+      ],
+      "ShopOrderShopOrderApiAppUserOrderServiceImpl::ShopOrderShopOrderApiAppUserOrderServiceImplSubmit": [
+        40
+      ],
+      "ShopOrderShopOrderApiOrderTradeServiceImpl::ShopOrderShopOrderApiOrderTradeServiceImplCreate": [
+        13
+      ],
+      "ShopOrderShopOrderApiSellerOrderServiceImpl::ShopOrderShopOrderApiSellerOrderServiceImplCreate": [
+        33
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl::ShopOrderShopOrderApiUserOrderServiceImplCount": [
+        40
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl::ShopOrderShopOrderApiUserOrderServiceImplDetail": [
+        40
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl::ShopOrderShopOrderApiUserOrderServiceImplGetBaseMapper": [
+        40
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl::ShopOrderShopOrderApiUserOrderServiceImplGetById": [
+        40
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl::ShopOrderShopOrderApiUserOrderServiceImplGetOne": [
+        40
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl::ShopOrderShopOrderApiUserOrderServiceImplList": [
+        40
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl::ShopOrderShopOrderApiUserOrderServiceImplPage": [
+        40
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl::ShopOrderShopOrderApiUserOrderServiceImplQueryPage": [
+        40
+      ],
+      "ShopOrderShopOrderApiUserOrderServiceImpl::ShopOrderShopOrderApiUserOrderServiceImplToPage": [
+        40
+      ],
+      "ShopOssAliyunServiceImpl::ShopOssAliyunServiceImplDownload": [
+        33
+      ],
+      "ShopOssAliyunServiceImpl::ShopOssAliyunServiceImplSupport": [
+        33
+      ],
+      "ShopOssAliyunServiceImpl::ShopOssAliyunServiceImplUploadFile": [
+        33
+      ],
+      "ShopOssAliyunServiceImpl::ShopOssAliyunServiceImplUploadStream": [
+        33
+      ],
+      "ShopOssAliyunServiceImpl::ShopOssAliyunServiceImplUploadToByte": [
+        33
+      ],
+      "ShopOssQiniuServiceImpl::ShopOssQiniuServiceImplDownload": [
+        33
+      ],
+      "ShopOssQiniuServiceImpl::ShopOssQiniuServiceImplSupport": [
+        33
+      ],
+      "ShopOssQiniuServiceImpl::ShopOssQiniuServiceImplUploadFile": [
+        33
+      ],
+      "ShopOssQiniuServiceImpl::ShopOssQiniuServiceImplUploadStream": [
+        33
+      ],
+      "ShopOssQiniuServiceImpl::ShopOssQiniuServiceImplUploadToByte": [
+        33
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplCount": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplCreate": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplGet": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplGetBaseMapper": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplGetById": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplGetOne": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplList": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplModify": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplPage": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiDynamicFormServiceImpl::ShopPlatformShopPlatformApiDynamicFormServiceImplToPage": [
+        32
+      ],
+      "ShopPlatformShopPlatformApiFieldServiceImpl::ShopPlatformShopPlatformApiFieldServiceImplCount": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFieldServiceImpl::ShopPlatformShopPlatformApiFieldServiceImplGetBaseMapper": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFieldServiceImpl::ShopPlatformShopPlatformApiFieldServiceImplGetById": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFieldServiceImpl::ShopPlatformShopPlatformApiFieldServiceImplGetOne": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFieldServiceImpl::ShopPlatformShopPlatformApiFieldServiceImplList": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFieldServiceImpl::ShopPlatformShopPlatformApiFieldServiceImplPage": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFieldServiceImpl::ShopPlatformShopPlatformApiFieldServiceImplToPage": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplCount": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplCreate": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplGet": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplGetBaseMapper": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplGetById": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplGetOne": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplList": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplModify": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplPage": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplQueryList": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplQueryPage": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiFormServiceImpl::ShopPlatformShopPlatformApiFormServiceImplToPage": [
+        10
+      ],
+      "ShopPlatformShopPlatformApiSMSServiceImpl::ShopPlatformShopPlatformApiSMSServiceImplSendSms": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplCount": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplCreate": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplGetBaseMapper": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplGetById": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplGetOne": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplList": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplModify": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplPage": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplQueryPage": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplSms": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSMSTemplateServiceImpl::ShopPlatformShopPlatformApiSMSTemplateServiceImplToPage": [
+        17
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplCount": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplCreate": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplGetBaseMapper": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplGetById": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplGetOne": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplList": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplModify": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplPage": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplQueryList": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl::ShopPlatformShopPlatformApiSystemConfigDetailServiceImplToPage": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplCount": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplCreate": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplExecuteTask": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplGetBaseMapper": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplGetById": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplGetOne": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplList": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplModify": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplPage": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplQueryList": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplQueryPage": [
+        34
+      ],
+      "ShopPlatformShopPlatformApiSystemConfigServiceImpl::ShopPlatformShopPlatformApiSystemConfigServiceImplToPage": [
+        34
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplCount": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplCreate": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplDelete": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplGetBaseMapper": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplGetById": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplGetOne": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplList": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplModify": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplPage": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplQueryList": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplQueryPage": [
+        29
+      ],
+      "ShopRiskShopRiskApiBlackListServiceImpl::ShopRiskShopRiskApiBlackListServiceImplToPage": [
+        29
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplCount": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplCreate": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplDelete": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplGetBaseMapper": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplGetById": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplGetOne": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplList": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplModify": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplPage": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplQueryList": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplQueryPage": [
+        9
+      ],
+      "ShopRiskShopRiskApiWhiteListServiceImpl::ShopRiskShopRiskApiWhiteListServiceImplToPage": [
+        9
+      ],
+      "ShopSettlementShopSettlementApiSettlementOrderServiceImpl::ShopSettlementShopSettlementApiSettlementOrderServiceImplCheck": [
+        0
+      ],
+      "ShopSettlementShopSettlementApiSettlementOrderServiceImpl::ShopSettlementShopSettlementApiSettlementOrderServiceImplCreateOrder": [
+        0
+      ],
+      "ShopSettlementShopSettlementApiSettlementOrderServiceImpl::ShopSettlementShopSettlementApiSettlementOrderServiceImplSubmit": [
+        0
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplAddress": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplCount": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplCreate": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplGetBaseMapper": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplGetById": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplGetOne": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplList": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplModify": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplPage": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplQueryByPrimaryKey": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplQueryPage": [
+        15
+      ],
+      "ShopUserShopUserApiAddressServiceImpl::ShopUserShopUserApiAddressServiceImplToPage": [
+        15
+      ],
+      "ShopUserShopUserApiFeedbackServiceImpl::ShopUserShopUserApiFeedbackServiceImplCount": [
+        12
+      ],
+      "ShopUserShopUserApiFeedbackServiceImpl::ShopUserShopUserApiFeedbackServiceImplCreate": [
+        12
+      ],
+      "ShopUserShopUserApiFeedbackServiceImpl::ShopUserShopUserApiFeedbackServiceImplGetBaseMapper": [
+        12
+      ],
+      "ShopUserShopUserApiFeedbackServiceImpl::ShopUserShopUserApiFeedbackServiceImplGetById": [
+        12
+      ],
+      "ShopUserShopUserApiFeedbackServiceImpl::ShopUserShopUserApiFeedbackServiceImplGetOne": [
+        12
+      ],
+      "ShopUserShopUserApiFeedbackServiceImpl::ShopUserShopUserApiFeedbackServiceImplList": [
+        12
+      ],
+      "ShopUserShopUserApiFeedbackServiceImpl::ShopUserShopUserApiFeedbackServiceImplPage": [
+        12
+      ],
+      "ShopUserShopUserApiFeedbackServiceImpl::ShopUserShopUserApiFeedbackServiceImplToPage": [
+        12
+      ],
+      "ShopUserShopUserApiGoodsCartServiceImpl::ShopUserShopUserApiGoodsCartServiceImplGoodsCarts": [
+        33
+      ],
+      "ShopUserShopUserApiGoodsCartServiceImpl::ShopUserShopUserApiGoodsCartServiceImplModifyGoodsCart": [
+        33
+      ],
+      "ShopUserShopUserApiInitService::ShopUserShopUserApiInitServiceInit": [
+        33
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplCount": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplCountOverloadB": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplDelete": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplGetBaseMapper": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplGetById": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplGetOne": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplInfo": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplList": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplModify": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplPage": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplQueryAppPage": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplQueryPage": [
+        8
+      ],
+      "ShopUserShopUserApiNativeMessageServiceImpl::ShopUserShopUserApiNativeMessageServiceImplToPage": [
+        8
+      ],
+      "ShopUserShopUserApiReceiverService::ShopUserShopUserApiReceiverServiceOnMessage": [
+        33
+      ],
+      "ShopUserShopUserApiSMSCodeServiceImpl::ShopUserShopUserApiSMSCodeServiceImplSend": [
+        17
+      ],
+      "ShopUserShopUserApiSignServiceImpl::ShopUserShopUserApiSignServiceImplGetSignDays": [
+        33
+      ],
+      "ShopUserShopUserApiSignServiceImpl::ShopUserShopUserApiSignServiceImplSign": [
+        33
+      ],
+      "ShopUserShopUserApiUserAccountServiceImpl::ShopUserShopUserApiUserAccountServiceImplAccount": [
+        22
+      ],
+      "ShopUserShopUserApiUserServiceImpl::ShopUserShopUserApiUserServiceImplBatchProfile": [
+        21
+      ],
+      "ShopUserShopUserApiUserServiceImpl::ShopUserShopUserApiUserServiceImplLogin": [
+        21
+      ],
+      "ShopUserShopUserApiUserServiceImpl::ShopUserShopUserApiUserServiceImplProfile": [
+        21
+      ],
+      "ShopUserShopUserApiUserServiceImpl::ShopUserShopUserApiUserServiceImplProfileInfo": [
+        21
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Spring/servicecutter/decomposition.json",
+    "sha256": "b7a17819b703103868db33c65cbe9e862fabc8b5d114827fa2b16acdd5deaf40",
+    "saved_partition_retained": true,
+    "no_entity_hardening_or_completion": true,
+    "operation_ownership": "explicit operation partition if present; otherwise saved source-service ownership",
+    "uc_ownership": "saved UC owner > explicit relatedService > unanimous observed operation ownership; no voting or fallback"
+  }
+}

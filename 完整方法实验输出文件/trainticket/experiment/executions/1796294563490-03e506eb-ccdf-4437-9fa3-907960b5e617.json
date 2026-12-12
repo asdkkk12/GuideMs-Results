@@ -1,0 +1,21 @@
+{
+	"command":"calibrate",
+	"profile":"formal",
+	"binding":"f0241025588ea0dfa8c90f29c7110567ecda9136e44fa59c8625d410cda959b1",
+	"systems":[
+		{
+			"system":"Trainticket",
+			"status":"success",
+			"elapsedMillis":60741.764916
+		}
+	],
+	"events":[
+		{
+			"stage":"calibrate",
+			"system":"Trainticket",
+			"status":"success",
+			"elapsedMillis":60740.056125
+		}
+	],
+	"endToEndMillis":60741.776417
+}

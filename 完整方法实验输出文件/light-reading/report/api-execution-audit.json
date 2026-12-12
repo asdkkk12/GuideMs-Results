@@ -1,0 +1,53 @@
+{
+  "case": "light-reading",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "sampleCount": 10,
+  "configuration": {
+    "populationSize": 160,
+    "generations": 200,
+    "crossoverProbability": 0.9,
+    "crossP": 0.25
+  },
+  "allSeedsSameParameters": true,
+  "guidanceWindows": 190,
+  "calls": {
+    "generationRecords": 509,
+    "generationAttempted": 509,
+    "generationFailed": 106,
+    "generationSuccess": 403,
+    "candidateSelectionRecords": 43,
+    "candidateSelectionFailed": 43
+  },
+  "onlineControl": {
+    "requestCount": 190,
+    "fallbackCount": 6,
+    "decisionCount": 190
+  },
+  "selected": 26,
+  "retained": 23,
+  "failures": [
+    {
+      "module": "generation",
+      "httpStatus": "403",
+      "error": "IOException: HTTP 403",
+      "count": 106
+    },
+    {
+      "module": "candidateSelection",
+      "httpStatus": "None",
+      "error": "",
+      "count": 43
+    }
+  ]
+}

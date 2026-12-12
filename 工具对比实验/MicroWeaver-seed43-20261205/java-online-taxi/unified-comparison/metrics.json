@@ -1,0 +1,5062 @@
+{
+  "subject": "java-online-taxi",
+  "status": "smoke-success",
+  "formulaVersion": "pdf-20261126-eq4-8-isolated-one",
+  "counts": {
+    "javaFiles": 126,
+    "classes": 126,
+    "useCases": 31,
+    "operations": 49,
+    "entities": 8
+  },
+  "runManifest": {
+    "seed": 43,
+    "service_count": 4,
+    "structural_epochs": 40,
+    "fusion_epochs": 5,
+    "agent": false,
+    "dynamic": false,
+    "device": "cpu",
+    "precision": "FP32",
+    "input_classes": 126,
+    "description": "existing JavaDoc; no LLM-generated descriptions",
+    "status": "success",
+    "qualified_names": true,
+    "app": "java-online-taxi",
+    "min_size": 5,
+    "max_size": 50,
+    "time_limit_sec": 180,
+    "class_info": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/java-online-taxi/class-info.json",
+    "reused_weights": false,
+    "checkpoint": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/java-online-taxi/unified-comparison/work/data/inputs/java-online-taxi/model/full_encoder.pt",
+    "solver_random_seed": 43,
+    "solver_workers": 4,
+    "solver_deterministic": false,
+    "python_hash_seed": "43",
+    "solver_status": "FEASIBLE",
+    "objective": 1128.866,
+    "service_sizes": {
+      "0": 8,
+      "1": 43,
+      "2": 50,
+      "3": 25
+    },
+    "checkpoint_sha256": "1ca16592048b6f7b199beaced812ddbc134fb99ca33b2e7392e07355bb8e8bd8"
+  },
+  "runs": {
+    "MicroWeaver-seed43": {
+      "IFN": 1.0,
+      "CHD": 0.10196536176198874,
+      "CMQ": 0.008610973620552395,
+      "Instability": 0.75,
+      "services": 4,
+      "IntraE": 0.06773309171229468,
+      "InterE": 0.05912211809174228,
+      "details": {
+        "0": {
+          "operations": 0,
+          "required": [],
+          "provided": [],
+          "CHD": 0,
+          "Instability": 1
+        },
+        "1": {
+          "operations": 14,
+          "required": [
+            "DriverUser"
+          ],
+          "provided": [
+            "DriverUserWorkStatus"
+          ],
+          "CHD": 0.14795918367346939,
+          "Instability": 0.5
+        },
+        "2": {
+          "operations": 27,
+          "required": [
+            "DriverUserWorkStatus"
+          ],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.0411522633744856,
+          "Instability": 0.5
+        },
+        "3": {
+          "operations": 8,
+          "required": [],
+          "provided": [],
+          "CHD": 0.21875,
+          "Instability": 1
+        }
+      },
+      "isolatedZeroSensitivity": 0.25,
+      "servicesWithoutUseCases": [
+        "0"
+      ],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        }
+      ]
+    },
+    "ServiceCutter-adapter": {
+      "IFN": 0.0,
+      "CHD": 0.4882517697753155,
+      "CMQ": 0.04341646772610104,
+      "Instability": 1.0,
+      "services": 7,
+      "IntraE": 0.10344827586206896,
+      "InterE": 0.06003180813596792,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [],
+          "provided": [],
+          "CHD": 0.48,
+          "Instability": 1
+        },
+        "1": {
+          "operations": 4,
+          "required": [],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 1
+        },
+        "2": {
+          "operations": 19,
+          "required": [],
+          "provided": [],
+          "CHD": 0.00554016620498615,
+          "Instability": 1
+        },
+        "3": {
+          "operations": 4,
+          "required": [],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 1
+        },
+        "4": {
+          "operations": 10,
+          "required": [],
+          "provided": [],
+          "CHD": 0.46,
+          "Instability": 1
+        },
+        "5": {
+          "operations": 3,
+          "required": [],
+          "provided": [],
+          "CHD": 0.2222222222222222,
+          "Instability": 1
+        },
+        "6": {
+          "operations": 4,
+          "required": [],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 1
+        }
+      },
+      "isolatedZeroSensitivity": 0.0,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": []
+    },
+    "MonoEmbed-API-variant": {
+      "IFN": 2.142857142857143,
+      "CHD": 0.28133392119406103,
+      "CMQ": 0.03921612280216786,
+      "Instability": 0.5714285714285714,
+      "services": 7,
+      "IntraE": 0.07978988185576376,
+      "InterE": 0.0405737590535959,
+      "details": {
+        "0": {
+          "operations": 11,
+          "required": [
+            "Car",
+            "DriverUser",
+            "DriverUserWorkStatus",
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.2975206611570248,
+          "Instability": 0.0
+        },
+        "1": {
+          "operations": 9,
+          "required": [
+            "DriverUser",
+            "PassengerUser"
+          ],
+          "provided": [],
+          "CHD": 0.14814814814814814,
+          "Instability": 0.0
+        },
+        "2": {
+          "operations": 4,
+          "required": [],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 1
+        },
+        "3": {
+          "operations": 8,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "4": {
+          "operations": 13,
+          "required": [
+            "Car",
+            "DicDistrict",
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.023668639053254437,
+          "Instability": 0.0
+        },
+        "5": {
+          "operations": 4,
+          "required": [],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 1
+        },
+        "6": {
+          "operations": 0,
+          "required": [],
+          "provided": [
+            "Car",
+            "DicDistrict",
+            "DriverUser",
+            "DriverUserWorkStatus",
+            "OrderInfo",
+            "PassengerUser"
+          ],
+          "CHD": 0,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.14285714285714285,
+      "servicesWithoutUseCases": [
+        "6"
+      ],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "Car",
+          "operation": "ApiBossCarServiceAddCar",
+          "javaMethod": "com.jayden.apiboss.service.CarService#addCar/1@17",
+          "useCase": "ApiBossCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "Car",
+          "operation": "ApiDriverPointServiceUpload",
+          "javaMethod": "com.jayden.apidriver.service.PointService#upload/1@22",
+          "useCase": "ApiDriverPointService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "6",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceAddCar",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#addCar/1@26",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "6",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceGetCarById",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#getCarById/1@50",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "6",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "6",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "6",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "6",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-101": {
+      "IFN": 1.3125,
+      "CHD": 0.233125,
+      "CMQ": 0.10732401247496817,
+      "Instability": 0.4583333333333333,
+      "services": 16,
+      "IntraE": 0.1574074074074074,
+      "InterE": 0.05008339493243923,
+      "details": {
+        "0": {
+          "operations": 4,
+          "required": [
+            "Car"
+          ],
+          "provided": [
+            "DriverCarBindingRelationship"
+          ],
+          "CHD": 0.75,
+          "Instability": 0.5
+        },
+        "1": {
+          "operations": 2,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.5,
+          "Instability": 0.0
+        },
+        "10": {
+          "operations": 4,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "11": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "12": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "PriceRule"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "13": {
+          "operations": 4,
+          "required": [
+            "DicDistrict"
+          ],
+          "provided": [],
+          "CHD": 0.125,
+          "Instability": 0.0
+        },
+        "14": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "15": {
+          "operations": 3,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [],
+          "CHD": 0.6666666666666666,
+          "Instability": 0.0
+        },
+        "2": {
+          "operations": 3,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.1111111111111111,
+          "Instability": 0.3333333333333333
+        },
+        "3": {
+          "operations": 6,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.4722222222222222,
+          "Instability": 0.0
+        },
+        "4": {
+          "operations": 4,
+          "required": [
+            "DriverCarBindingRelationship",
+            "DriverUser"
+          ],
+          "provided": [],
+          "CHD": 0.125,
+          "Instability": 0.0
+        },
+        "5": {
+          "operations": 3,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 0.5
+        },
+        "6": {
+          "operations": 2,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.5,
+          "Instability": 0.0
+        },
+        "7": {
+          "operations": 5,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [],
+          "CHD": 0.48,
+          "Instability": 0.0
+        },
+        "8": {
+          "operations": 4,
+          "required": [],
+          "provided": [
+            "Car"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "9": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "DriverUserWorkStatus",
+            "OrderInfo",
+            "PassengerUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.2708333333333333,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "8",
+          "entity": "Car",
+          "operation": "ApiBossCarServiceAddCar",
+          "javaMethod": "com.jayden.apiboss.service.CarService#addCar/1@17",
+          "useCase": "ApiBossCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "0",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "0",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "9",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "8",
+          "entity": "Car",
+          "operation": "ApiDriverPointServiceUpload",
+          "javaMethod": "com.jayden.apidriver.service.PointService#upload/1@22",
+          "useCase": "ApiDriverPointService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "12",
+          "entity": "PriceRule",
+          "operation": "ApiPassengerForecastPriceServiceForecastPrice",
+          "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+          "useCase": "ApiPassengerForecastPriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "9",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "9",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "9",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "8",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceAddCar",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#addCar/1@26",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "8",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceGetCarById",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#getCarById/1@50",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "0",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "0",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "9",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "9",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "13",
+          "provider": "2",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "13",
+          "provider": "2",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "9",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "9",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "9",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "15",
+          "provider": "12",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceForecastPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "15",
+          "provider": "12",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceCalculatePrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "15",
+          "provider": "12",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceGetPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+          "useCase": "ServicePricePriceService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-103": {
+      "IFN": 1.1764705882352942,
+      "CHD": 0.2027124183006536,
+      "CMQ": 0.2472478853506221,
+      "Instability": 0.45098039215686275,
+      "services": 17,
+      "IntraE": 0.3,
+      "InterE": 0.052752114649377894,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "Car"
+          ],
+          "provided": [],
+          "CHD": 0.48,
+          "Instability": 0.0
+        },
+        "1": {
+          "operations": 2,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.5,
+          "Instability": 0.0
+        },
+        "10": {
+          "operations": 5,
+          "required": [
+            "DriverUserWorkStatus"
+          ],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 0.5
+        },
+        "11": {
+          "operations": 4,
+          "required": [
+            "DicDistrict"
+          ],
+          "provided": [
+            "OrderInfo"
+          ],
+          "CHD": 0.125,
+          "Instability": 0.5
+        },
+        "12": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "PriceRule"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "13": {
+          "operations": 3,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "14": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "15": {
+          "operations": 3,
+          "required": [],
+          "provided": [
+            "DriverCarBindingRelationship"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "16": {
+          "operations": 1,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "2": {
+          "operations": 6,
+          "required": [
+            "DriverUser"
+          ],
+          "provided": [
+            "DriverUserWorkStatus",
+            "PassengerUser"
+          ],
+          "CHD": 0.6111111111111112,
+          "Instability": 0.6666666666666666
+        },
+        "3": {
+          "operations": 1,
+          "required": [
+            "DriverUser"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "4": {
+          "operations": 4,
+          "required": [
+            "DriverUser"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "5": {
+          "operations": 4,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 0.0
+        },
+        "6": {
+          "operations": 1,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.0,
+          "Instability": 0.5
+        },
+        "7": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "8": {
+          "operations": 5,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [
+            "Car"
+          ],
+          "CHD": 0.48,
+          "Instability": 0.5
+        },
+        "9": {
+          "operations": 2,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.5,
+          "Instability": 0.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.27450980392156865,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "8",
+          "entity": "Car",
+          "operation": "ApiBossCarServiceAddCar",
+          "javaMethod": "com.jayden.apiboss.service.CarService#addCar/1@17",
+          "useCase": "ApiBossCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "15",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "15",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "10",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "10",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "8",
+          "entity": "Car",
+          "operation": "ApiDriverPointServiceUpload",
+          "javaMethod": "com.jayden.apidriver.service.PointService#upload/1@22",
+          "useCase": "ApiDriverPointService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "10",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "10",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "12",
+          "entity": "PriceRule",
+          "operation": "ApiPassengerForecastPriceServiceForecastPrice",
+          "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+          "useCase": "ApiPassengerForecastPriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "11",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "8",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceAddCar",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#addCar/1@26",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "8",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceGetCarById",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#getCarById/1@50",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "15",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "15",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "10",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "10",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "10",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "10",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "10",
+          "provider": "2",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "11",
+          "provider": "6",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "11",
+          "provider": "6",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "16",
+          "provider": "11",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "12",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceForecastPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "12",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceCalculatePrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "12",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceGetPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+          "useCase": "ServicePricePriceService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-107": {
+      "IFN": 1.25,
+      "CHD": 0.22483506944444445,
+      "CMQ": 0.2472478853506221,
+      "Instability": 0.5364583333333334,
+      "services": 16,
+      "IntraE": 0.3,
+      "InterE": 0.052752114649377894,
+      "details": {
+        "0": {
+          "operations": 3,
+          "required": [],
+          "provided": [
+            "Car"
+          ],
+          "CHD": 0.6666666666666666,
+          "Instability": 1.0
+        },
+        "1": {
+          "operations": 4,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 0.0
+        },
+        "10": {
+          "operations": 2,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "11": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "12": {
+          "operations": 3,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "13": {
+          "operations": 4,
+          "required": [],
+          "provided": [
+            "DriverUserWorkStatus",
+            "PassengerUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "14": {
+          "operations": 2,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "15": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "PriceRule"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 3,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [
+            "OrderInfo"
+          ],
+          "CHD": 0.4444444444444444,
+          "Instability": 0.3333333333333333
+        },
+        "3": {
+          "operations": 1,
+          "required": [
+            "Car"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "4": {
+          "operations": 8,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus",
+            "PassengerUser"
+          ],
+          "provided": [
+            "DriverCarBindingRelationship"
+          ],
+          "CHD": 0.28125,
+          "Instability": 0.25
+        },
+        "5": {
+          "operations": 4,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.75,
+          "Instability": 0.5
+        },
+        "6": {
+          "operations": 2,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.5,
+          "Instability": 0.5
+        },
+        "7": {
+          "operations": 4,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [],
+          "CHD": 0.125,
+          "Instability": 0.0
+        },
+        "8": {
+          "operations": 2,
+          "required": [
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "9": {
+          "operations": 5,
+          "required": [
+            "DicDistrict"
+          ],
+          "provided": [],
+          "CHD": 0.08,
+          "Instability": 0.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.2864583333333333,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "4",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "4",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "13",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "0",
+          "entity": "Car",
+          "operation": "ApiDriverPointServiceUpload",
+          "javaMethod": "com.jayden.apidriver.service.PointService#upload/1@22",
+          "useCase": "ApiDriverPointService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "15",
+          "entity": "PriceRule",
+          "operation": "ApiPassengerForecastPriceServiceForecastPrice",
+          "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+          "useCase": "ApiPassengerForecastPriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "2",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "13",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "13",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "4",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "4",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "13",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "13",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "6",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "6",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "2",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "13",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "13",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "15",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceForecastPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "15",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceCalculatePrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "15",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceGetPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+          "useCase": "ServicePricePriceService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-109": {
+      "IFN": 1.4285714285714286,
+      "CHD": 0.23771604938271604,
+      "CMQ": 0.16658944913663032,
+      "Instability": 0.35714285714285715,
+      "services": 14,
+      "IntraE": 0.2222222222222222,
+      "InterE": 0.055632773085591884,
+      "details": {
+        "0": {
+          "operations": 2,
+          "required": [
+            "Car"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "1": {
+          "operations": 3,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.2222222222222222,
+          "Instability": 0.0
+        },
+        "10": {
+          "operations": 2,
+          "required": [
+            "DriverUserWorkStatus"
+          ],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.0,
+          "Instability": 0.5
+        },
+        "11": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "12": {
+          "operations": 3,
+          "required": [
+            "DicDistrict"
+          ],
+          "provided": [],
+          "CHD": 0.2222222222222222,
+          "Instability": 0.0
+        },
+        "13": {
+          "operations": 3,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [],
+          "CHD": 0.2222222222222222,
+          "Instability": 0.0
+        },
+        "2": {
+          "operations": 5,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [
+            "Car"
+          ],
+          "CHD": 0.36,
+          "Instability": 0.3333333333333333
+        },
+        "3": {
+          "operations": 3,
+          "required": [
+            "Car"
+          ],
+          "provided": [
+            "PriceRule"
+          ],
+          "CHD": 0.6666666666666666,
+          "Instability": 0.5
+        },
+        "4": {
+          "operations": 4,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 0.0
+        },
+        "5": {
+          "operations": 2,
+          "required": [],
+          "provided": [],
+          "CHD": 0.5,
+          "Instability": 1
+        },
+        "6": {
+          "operations": 4,
+          "required": [],
+          "provided": [
+            "PassengerUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "7": {
+          "operations": 9,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [
+            "DriverCarBindingRelationship",
+            "DriverUserWorkStatus"
+          ],
+          "CHD": 0.024691358024691357,
+          "Instability": 0.6666666666666666
+        },
+        "8": {
+          "operations": 2,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "9": {
+          "operations": 5,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.36,
+          "Instability": 0.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.2857142857142857,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "Car",
+          "operation": "ApiBossCarServiceAddCar",
+          "javaMethod": "com.jayden.apiboss.service.CarService#addCar/1@17",
+          "useCase": "ApiBossCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "7",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "7",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "11",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "7",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "11",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "2",
+          "entity": "Car",
+          "operation": "ApiDriverPointServiceUpload",
+          "javaMethod": "com.jayden.apidriver.service.PointService#upload/1@22",
+          "useCase": "ApiDriverPointService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "11",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "11",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "3",
+          "entity": "PriceRule",
+          "operation": "ApiPassengerForecastPriceServiceForecastPrice",
+          "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+          "useCase": "ApiPassengerForecastPriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "2",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceAddCar",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#addCar/1@26",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "2",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceGetCarById",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#getCarById/1@50",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "11",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "11",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "7",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "11",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "11",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "10",
+          "provider": "7",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "12",
+          "provider": "10",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "12",
+          "provider": "10",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "13",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "13",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "3",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceForecastPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "3",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceCalculatePrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "3",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceGetPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+          "useCase": "ServicePricePriceService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-113": {
+      "IFN": 1.2857142857142858,
+      "CHD": 0.22630952380952382,
+      "CMQ": 0.2472478853506221,
+      "Instability": 0.5714285714285714,
+      "services": 14,
+      "IntraE": 0.3,
+      "InterE": 0.052752114649377894,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [],
+          "provided": [],
+          "CHD": 0.48,
+          "Instability": 1
+        },
+        "1": {
+          "operations": 4,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 0.0
+        },
+        "10": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "OrderInfo"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "11": {
+          "operations": 2,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "12": {
+          "operations": 5,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "13": {
+          "operations": 4,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "2": {
+          "operations": 2,
+          "required": [
+            "DriverUserWorkStatus"
+          ],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.25,
+          "Instability": 0.5
+        },
+        "3": {
+          "operations": 4,
+          "required": [
+            "DriverUser",
+            "PriceRule"
+          ],
+          "provided": [],
+          "CHD": 0.375,
+          "Instability": 0.0
+        },
+        "4": {
+          "operations": 5,
+          "required": [
+            "DicDistrict",
+            "DriverUser"
+          ],
+          "provided": [],
+          "CHD": 0.08,
+          "Instability": 0.0
+        },
+        "5": {
+          "operations": 2,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [
+            "DriverUserWorkStatus",
+            "PassengerUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 0.6666666666666666
+        },
+        "6": {
+          "operations": 2,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [
+            "PriceRule"
+          ],
+          "CHD": 0.5,
+          "Instability": 0.5
+        },
+        "7": {
+          "operations": 6,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.0
+        },
+        "8": {
+          "operations": 5,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.4,
+          "Instability": 0.3333333333333333
+        },
+        "9": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "DriverCarBindingRelationship"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.2857142857142857,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "9",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "9",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "5",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "6",
+          "entity": "PriceRule",
+          "operation": "ApiPassengerForecastPriceServiceForecastPrice",
+          "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+          "useCase": "ApiPassengerForecastPriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "10",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "5",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "5",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "9",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "9",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "5",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "5",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "8",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "8",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "10",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "5",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "5",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "6",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceForecastPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "6",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceCalculatePrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "6",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceGetPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+          "useCase": "ServicePricePriceService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-127": {
+      "IFN": 1.2941176470588236,
+      "CHD": 0.17133986928104572,
+      "CMQ": 0.16658944913663032,
+      "Instability": 0.5294117647058824,
+      "services": 17,
+      "IntraE": 0.2222222222222222,
+      "InterE": 0.055632773085591884,
+      "details": {
+        "0": {
+          "operations": 4,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [
+            "Car"
+          ],
+          "CHD": 0.25,
+          "Instability": 0.5
+        },
+        "1": {
+          "operations": 5,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.36,
+          "Instability": 0.0
+        },
+        "10": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "11": {
+          "operations": 4,
+          "required": [],
+          "provided": [
+            "PassengerUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "12": {
+          "operations": 5,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "13": {
+          "operations": 3,
+          "required": [
+            "DicDistrict"
+          ],
+          "provided": [],
+          "CHD": 0.2222222222222222,
+          "Instability": 0.0
+        },
+        "14": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "OrderInfo"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "15": {
+          "operations": 3,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [],
+          "CHD": 0.6666666666666666,
+          "Instability": 0.0
+        },
+        "16": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "2": {
+          "operations": 4,
+          "required": [
+            "Car",
+            "PriceRule"
+          ],
+          "provided": [
+            "DriverCarBindingRelationship",
+            "DriverUserWorkStatus"
+          ],
+          "CHD": 0.125,
+          "Instability": 0.5
+        },
+        "3": {
+          "operations": 1,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "4": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "PriceRule"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "5": {
+          "operations": 3,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.6666666666666666,
+          "Instability": 0.5
+        },
+        "6": {
+          "operations": 2,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 0.5
+        },
+        "7": {
+          "operations": 3,
+          "required": [
+            "DriverCarBindingRelationship",
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.2222222222222222,
+          "Instability": 0.0
+        },
+        "8": {
+          "operations": 5,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.4,
+          "Instability": 0.0
+        },
+        "9": {
+          "operations": 2,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        }
+      },
+      "isolatedZeroSensitivity": 0.29411764705882354,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "4",
+          "entity": "PriceRule",
+          "operation": "ApiPassengerForecastPriceServiceForecastPrice",
+          "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+          "useCase": "ApiPassengerForecastPriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "14",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "11",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "11",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceAddCar",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#addCar/1@26",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceGetCarById",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#getCarById/1@50",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "2",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "2",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "2",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "13",
+          "provider": "5",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "13",
+          "provider": "5",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "14",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "11",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "11",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "15",
+          "provider": "4",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceForecastPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "15",
+          "provider": "4",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceCalculatePrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "15",
+          "provider": "4",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceGetPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+          "useCase": "ServicePricePriceService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-131": {
+      "IFN": 1.4,
+      "CHD": 0.20213529856386997,
+      "CMQ": 0.2472478853506221,
+      "Instability": 0.4666666666666667,
+      "services": 15,
+      "IntraE": 0.3,
+      "InterE": 0.052752114649377894,
+      "details": {
+        "0": {
+          "operations": 4,
+          "required": [
+            "Car"
+          ],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 0.0
+        },
+        "1": {
+          "operations": 2,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.5,
+          "Instability": 0.0
+        },
+        "10": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "11": {
+          "operations": 4,
+          "required": [
+            "DicDistrict",
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.125,
+          "Instability": 0.0
+        },
+        "12": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "13": {
+          "operations": 5,
+          "required": [],
+          "provided": [
+            "DriverUserWorkStatus",
+            "PassengerUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "14": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "OrderInfo"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 3,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.1111111111111111,
+          "Instability": 0.0
+        },
+        "3": {
+          "operations": 7,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.5102040816326531,
+          "Instability": 0.0
+        },
+        "4": {
+          "operations": 4,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [
+            "Car"
+          ],
+          "CHD": 0.75,
+          "Instability": 0.5
+        },
+        "5": {
+          "operations": 1,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [
+            "PriceRule"
+          ],
+          "CHD": 0.0,
+          "Instability": 0.5
+        },
+        "6": {
+          "operations": 4,
+          "required": [],
+          "provided": [
+            "DriverCarBindingRelationship"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "7": {
+          "operations": 7,
+          "required": [
+            "DriverCarBindingRelationship",
+            "PassengerUser"
+          ],
+          "provided": [],
+          "CHD": 0.2857142857142857,
+          "Instability": 0.0
+        },
+        "8": {
+          "operations": 2,
+          "required": [
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "9": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.4,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "4",
+          "entity": "Car",
+          "operation": "ApiBossCarServiceAddCar",
+          "javaMethod": "com.jayden.apiboss.service.CarService#addCar/1@17",
+          "useCase": "ApiBossCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "6",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "12",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "13",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "12",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "4",
+          "entity": "Car",
+          "operation": "ApiDriverPointServiceUpload",
+          "javaMethod": "com.jayden.apidriver.service.PointService#upload/1@22",
+          "useCase": "ApiDriverPointService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "12",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "12",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "PriceRule",
+          "operation": "ApiPassengerForecastPriceServiceForecastPrice",
+          "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+          "useCase": "ApiPassengerForecastPriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "14",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "13",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "13",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "4",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceAddCar",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#addCar/1@26",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "4",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceGetCarById",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#getCarById/1@50",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "6",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "6",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "12",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "12",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "13",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "12",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "12",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "13",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "11",
+          "provider": "9",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "11",
+          "provider": "9",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "11",
+          "provider": "14",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "13",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "13",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceForecastPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceCalculatePrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "5",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceGetPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+          "useCase": "ServicePricePriceService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-137": {
+      "IFN": 1.2142857142857142,
+      "CHD": 0.23866537091026888,
+      "CMQ": 0.16658944913663032,
+      "Instability": 0.6071428571428571,
+      "services": 14,
+      "IntraE": 0.2222222222222222,
+      "InterE": 0.055632773085591884,
+      "details": {
+        "0": {
+          "operations": 4,
+          "required": [],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 1
+        },
+        "1": {
+          "operations": 5,
+          "required": [
+            "DicDistrict"
+          ],
+          "provided": [
+            "DriverCarBindingRelationship",
+            "DriverUserWorkStatus"
+          ],
+          "CHD": 0.16,
+          "Instability": 0.6666666666666666
+        },
+        "10": {
+          "operations": 2,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "11": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "12": {
+          "operations": 3,
+          "required": [],
+          "provided": [
+            "OrderInfo"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "13": {
+          "operations": 3,
+          "required": [],
+          "provided": [
+            "PriceRule"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 3,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [
+            "PassengerUser"
+          ],
+          "CHD": 0.1111111111111111,
+          "Instability": 0.3333333333333333
+        },
+        "3": {
+          "operations": 7,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.5102040816326531,
+          "Instability": 0.0
+        },
+        "4": {
+          "operations": 4,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 0.0
+        },
+        "5": {
+          "operations": 5,
+          "required": [
+            "DriverUserWorkStatus",
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.08,
+          "Instability": 0.0
+        },
+        "6": {
+          "operations": 5,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.48,
+          "Instability": 0.5
+        },
+        "7": {
+          "operations": 2,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.5,
+          "Instability": 0.0
+        },
+        "8": {
+          "operations": 2,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "9": {
+          "operations": 3,
+          "required": [],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.32142857142857145,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "13",
+          "entity": "PriceRule",
+          "operation": "ApiPassengerForecastPriceServiceForecastPrice",
+          "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+          "useCase": "ApiPassengerForecastPriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "12",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "2",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "2",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "1",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "1",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "1",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "1",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "9",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "9",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "12",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "2",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "2",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "13",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceForecastPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "13",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceCalculatePrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "13",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceGetPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+          "useCase": "ServicePricePriceService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-139": {
+      "IFN": 1.1578947368421053,
+      "CHD": 0.1743859649122807,
+      "CMQ": 0.16658944913663032,
+      "Instability": 0.5789473684210527,
+      "services": 19,
+      "IntraE": 0.2222222222222222,
+      "InterE": 0.055632773085591884,
+      "details": {
+        "0": {
+          "operations": 4,
+          "required": [
+            "Car",
+            "DriverUser"
+          ],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.125,
+          "Instability": 0.3333333333333333
+        },
+        "1": {
+          "operations": 2,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.5,
+          "Instability": 0.0
+        },
+        "10": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "11": {
+          "operations": 5,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "12": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "13": {
+          "operations": 3,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "14": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "15": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "16": {
+          "operations": 1,
+          "required": [],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 1
+        },
+        "17": {
+          "operations": 1,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [
+            "PriceRule"
+          ],
+          "CHD": 0.0,
+          "Instability": 0.5
+        },
+        "18": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "OrderInfo"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 6,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.6111111111111112,
+          "Instability": 0.0
+        },
+        "3": {
+          "operations": 4,
+          "required": [
+            "Car",
+            "DicDistrict"
+          ],
+          "provided": [],
+          "CHD": 0.125,
+          "Instability": 0.0
+        },
+        "4": {
+          "operations": 4,
+          "required": [
+            "PriceRule"
+          ],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 0.0
+        },
+        "5": {
+          "operations": 2,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "6": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "PassengerUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "7": {
+          "operations": 5,
+          "required": [
+            "PassengerUser"
+          ],
+          "provided": [
+            "Car"
+          ],
+          "CHD": 0.48,
+          "Instability": 0.5
+        },
+        "8": {
+          "operations": 2,
+          "required": [
+            "Car"
+          ],
+          "provided": [
+            "DriverCarBindingRelationship",
+            "DriverUserWorkStatus"
+          ],
+          "CHD": 0.5,
+          "Instability": 0.6666666666666666
+        },
+        "9": {
+          "operations": 3,
+          "required": [
+            "DriverCarBindingRelationship",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.2222222222222222,
+          "Instability": 0.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.2631578947368421,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "7",
+          "entity": "Car",
+          "operation": "ApiBossCarServiceAddCar",
+          "javaMethod": "com.jayden.apiboss.service.CarService#addCar/1@17",
+          "useCase": "ApiBossCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "8",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "8",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "15",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "8",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "15",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "7",
+          "entity": "Car",
+          "operation": "ApiDriverPointServiceUpload",
+          "javaMethod": "com.jayden.apidriver.service.PointService#upload/1@22",
+          "useCase": "ApiDriverPointService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "15",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "15",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "17",
+          "entity": "PriceRule",
+          "operation": "ApiPassengerForecastPriceServiceForecastPrice",
+          "javaMethod": "com.jayden.apipassenger.service.ForecastPriceService#forecastPrice/4@26",
+          "useCase": "ApiPassengerForecastPriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "5",
+          "provider": "18",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "7",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceAddCar",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#addCar/1@26",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "7",
+          "entity": "Car",
+          "operation": "ServiceDriverUserCarServiceGetCarById",
+          "javaMethod": "com.jayden.servicedriveruser.service.CarService#getCarById/1@50",
+          "useCase": "ServiceDriverUserCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "8",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "8",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "15",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "15",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "8",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "15",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "15",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "9",
+          "provider": "8",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "0",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "0",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "17",
+          "provider": "18",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "6",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "17",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceForecastPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#forecastPrice/6@42",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "17",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceCalculatePrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#calculatePrice/4@93",
+          "useCase": "ServicePricePriceService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "17",
+          "entity": "PriceRule",
+          "operation": "ServicePricePriceServiceGetPrice",
+          "javaMethod": "com.jayden.serviceprice.service.PriceService#getPrice/3@121",
+          "useCase": "ServicePricePriceService"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-149": {
+      "IFN": 1.6363636363636365,
+      "CHD": 0.26704161799399895,
+      "CMQ": 0.15470862785958356,
+      "Instability": 0.4393939393939394,
+      "services": 11,
+      "IntraE": 0.1997150997150997,
+      "InterE": 0.04500647185551616,
+      "details": {
+        "0": {
+          "operations": 7,
+          "required": [
+            "Car",
+            "PassengerUser"
+          ],
+          "provided": [],
+          "CHD": 0.24489795918367346,
+          "Instability": 0.0
+        },
+        "1": {
+          "operations": 9,
+          "required": [
+            "DriverCarBindingRelationship",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.024691358024691357,
+          "Instability": 0.0
+        },
+        "10": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "DriverCarBindingRelationship",
+            "DriverUserWorkStatus",
+            "PassengerUser"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 7,
+          "required": [
+            "DriverUser",
+            "DriverUserWorkStatus"
+          ],
+          "provided": [],
+          "CHD": 0.4489795918367347,
+          "Instability": 0.0
+        },
+        "3": {
+          "operations": 3,
+          "required": [],
+          "provided": [
+            "Car"
+          ],
+          "CHD": 0.6666666666666666,
+          "Instability": 1.0
+        },
+        "4": {
+          "operations": 3,
+          "required": [
+            "DriverUser"
+          ],
+          "provided": [
+            "OrderInfo"
+          ],
+          "CHD": 0.2222222222222222,
+          "Instability": 0.5
+        },
+        "5": {
+          "operations": 4,
+          "required": [],
+          "provided": [],
+          "CHD": 0.75,
+          "Instability": 1
+        },
+        "6": {
+          "operations": 5,
+          "required": [
+            "DicDistrict",
+            "OrderInfo"
+          ],
+          "provided": [
+            "DriverUser"
+          ],
+          "CHD": 0.08,
+          "Instability": 0.3333333333333333
+        },
+        "7": {
+          "operations": 2,
+          "required": [
+            "DriverCarBindingRelationship"
+          ],
+          "provided": [],
+          "CHD": 0.5,
+          "Instability": 0.0
+        },
+        "8": {
+          "operations": 7,
+          "required": [
+            "OrderInfo"
+          ],
+          "provided": [],
+          "CHD": 0.0,
+          "Instability": 0.0
+        },
+        "9": {
+          "operations": 1,
+          "required": [],
+          "provided": [
+            "DicDistrict"
+          ],
+          "CHD": 0.0,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.3484848484848485,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "Car",
+          "operation": "ApiBossCarServiceAddCar",
+          "javaMethod": "com.jayden.apiboss.service.CarService#addCar/1@17",
+          "useCase": "ApiBossCarService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "10",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#bind/1@23",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "10",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.apiboss.service.DriverCarBindingRelationshipService#unbind/1@27",
+          "useCase": "ApiBossDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "10",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ApiBossDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#addDriverUser/1@15",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiBossDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.apiboss.service.DriverUserService#updateDriverUser/1@21",
+          "useCase": "ApiBossDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiDriverUserServiceUpdateUser",
+          "javaMethod": "com.jayden.apidriver.service.UserService#updateUser/1@15",
+          "useCase": "ApiDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "4",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+          "javaMethod": "com.jayden.apidriver.service.VerifyCodeService#checkAndSendVerifyCode/1@34",
+          "useCase": "ApiDriverVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "4",
+          "entity": "OrderInfo",
+          "operation": "ApiPassengerOrderServiceAdd",
+          "javaMethod": "com.jayden.apipassenger.service.OrderService#add/1@15",
+          "useCase": "ApiPassengerOrderService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "10",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerUserServiceGetUserByAccessToken",
+          "javaMethod": "com.jayden.apipassenger.service.UserService#getUserByAccessToken/1@20",
+          "useCase": "ApiPassengerUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "10",
+          "entity": "PassengerUser",
+          "operation": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+          "javaMethod": "com.jayden.apipassenger.service.VerifyCodeService#verifyCodeCheck/2@54",
+          "useCase": "ApiPassengerVerifyCodeService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "10",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#bind/1@31",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "7",
+          "provider": "10",
+          "entity": "DriverCarBindingRelationship",
+          "operation": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService#unbind/1@67",
+          "useCase": "ServiceDriverUserDriverCarBindingRelationshipService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#testGetDriverUser/0@27",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "10",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserServiceAddDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#addDriverUser/1@32",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#updateDriverUser/1@48",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "6",
+          "entity": "DriverUser",
+          "operation": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserService#getDriverUserByPhone/1@56",
+          "useCase": "ServiceDriverUserDriverUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "10",
+          "entity": "DriverUserWorkStatus",
+          "operation": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+          "javaMethod": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService#changeWorkStatus/2@27",
+          "useCase": "ServiceDriverUserDriverUserWorkStatusService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "9",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInitDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#initDicDistrict/1@24",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "6",
+          "provider": "9",
+          "entity": "DicDistrict",
+          "operation": "ServiceMapDicDistrictServiceInsertDicDistrict",
+          "javaMethod": "com.jayden.servicemap.service.DicDistrictService#insertDicDistrict/4@61",
+          "useCase": "ServiceMapDicDistrictService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "8",
+          "provider": "4",
+          "entity": "OrderInfo",
+          "operation": "ServiceOrderOrderInfoServiceAdd",
+          "javaMethod": "com.jayden.serviceorder.service.OrderInfoService#add/1@26",
+          "useCase": "ServiceOrderOrderInfoService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "10",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#loginOrRegisterUser/1@21",
+          "useCase": "ServicePassengerUserUserService"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "10",
+          "entity": "PassengerUser",
+          "operation": "ServicePassengerUserUserServiceGetUserByPhone",
+          "javaMethod": "com.jayden.servicepassengeruser.service.UserService#getUserByPhone/1@48",
+          "useCase": "ServicePassengerUserUserService"
+        }
+      ]
+    }
+  },
+  "verification": {
+    "MicroWeaver-seed43": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 1.3877787807814457e-17,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "ServiceCutter-adapter": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "MonoEmbed-API-variant": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-101": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 1.3877787807814457e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-103": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 5.551115123125783e-17
+      },
+      "pdfIsolatedCorrectionError": 5.551115123125783e-17
+    },
+    "UnifyMS-Full/run-jev-107": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 2.7755575615628914e-17,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 5.551115123125783e-17
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-109": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 5.551115123125783e-17
+    },
+    "UnifyMS-Full/run-jev-113": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-127": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-131": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-137": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 1.1102230246251565e-16
+    },
+    "UnifyMS-Full/run-jev-139": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-149": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 5.551115123125783e-17
+    }
+  },
+  "excluded": {
+    "MicroMiner-adapter": {
+      "reason": "Duplicate assignment: com.jayden.internalcommon.dto.Car",
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/microminer/decomposition.json",
+      "sha256": "a249c788458bc07b5f424a2abec33751085a7c785a0674449898df7c388025c5"
+    }
+  },
+  "historicalProvenance": {
+    "ServiceCutter-adapter": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/servicecutter/decomposition.json",
+      "sha256": "b8c8b592f44815827928db058ca387b4db7ea4c57a0b65cc4e4c2a17d39292e9"
+    },
+    "MonoEmbed-API-variant": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/monoembed/decomposition.json",
+      "sha256": "5b9b694a7f6fe555a7f0ce90bc587ec6a234be7d57f464ff2ab30220efe5a3f6"
+    },
+    "UnifyMS-Full/run-jev-101": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-101.json",
+      "sha256": "68d0ef6b89668edf7bd7262c3f048c36f6619981f9f21725d1b8d0291c7f6104"
+    },
+    "UnifyMS-Full/run-jev-103": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-103.json",
+      "sha256": "e4e6b278601644f1a5bf643774555882adf39251db6703c96b4175588c52c83d"
+    },
+    "UnifyMS-Full/run-jev-107": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-107.json",
+      "sha256": "fb9b96d94b301c5ee7a2d4dc9c530ae0cbd325252fd791b66aed6b99fa523eb9"
+    },
+    "UnifyMS-Full/run-jev-109": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-109.json",
+      "sha256": "ac3925dcb8b4838dd3870ecc2487cabefdf08ec2e5687eb775ff07d972460e8b"
+    },
+    "UnifyMS-Full/run-jev-113": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-113.json",
+      "sha256": "c2d946722f165f4bb2d3cffbbbb9370fb44c96838203800f27928fa074682ffc"
+    },
+    "UnifyMS-Full/run-jev-127": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-127.json",
+      "sha256": "2c0ec6fd35aaa16a562ed56ff0c0ef49dc8a8090fe0d56d9953481ac19f681d8"
+    },
+    "UnifyMS-Full/run-jev-131": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-131.json",
+      "sha256": "a514e1d97d672365c4425c701ec195509840e1c93921d4492c7397cd40120e0e"
+    },
+    "UnifyMS-Full/run-jev-137": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-137.json",
+      "sha256": "ad7f6b1662c175e648ab0d56520ece9c46d1282ded751adb37c38805013372cd"
+    },
+    "UnifyMS-Full/run-jev-139": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-139.json",
+      "sha256": "1af75021b2cfddded0450fbcab0107189635c3c9f94ace2e09cd425263f219a5"
+    },
+    "UnifyMS-Full/run-jev-149": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-149.json",
+      "sha256": "007d9aaf91d7443a347e219be4d9f73fd7533bfa07ff8a3831b0c3b8477a60f4"
+    }
+  },
+  "seed42Comparison": {
+    "path": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/java-online-taxi/unified-comparison",
+    "previousManifest": {
+      "seed": 42,
+      "service_count": 4,
+      "structural_epochs": 40,
+      "fusion_epochs": 5,
+      "agent": false,
+      "dynamic": false,
+      "device": "cpu",
+      "precision": "FP32",
+      "input_classes": 126,
+      "description": "existing JavaDoc; no LLM-generated descriptions",
+      "status": "success",
+      "qualified_names": true,
+      "reused_weights": true,
+      "checkpoint": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/java-online-taxi/work/data/inputs/java-online-taxi/model/full_encoder.pt",
+      "checkpoint_sha256": "dcf721ccf8624778efc1c3b778ea978de8f87c5ac98f81445dfb62e53a1de8d5",
+      "solver_status": "FEASIBLE",
+      "objective": 1072.793,
+      "service_sizes": {
+        "0": 49,
+        "1": 8,
+        "2": 50,
+        "3": 19
+      },
+      "solver_random_seed": 0,
+      "solver_workers": 4,
+      "solver_deterministic": false
+    },
+    "previousMetrics": {
+      "IFN": 0.5,
+      "CHD": 0.09750918273645547,
+      "CMQ": 0.014494427084651013,
+      "Instability": 0.75
+    },
+    "delta": {
+      "IFN": 0.5,
+      "CHD": 0.0044561790255332745,
+      "CMQ": -0.0058834534640986175,
+      "Instability": 0.0
+    },
+    "sameEncoderInput": true,
+    "sameSelectedElementGroupsIgnoringLabels": false,
+    "sameGroupsIgnoringLabels": false,
+    "sameCheckpointHash": false
+  },
+  "sourceAudit": {
+    "source": "/Volumes/PPLE/UnifyMs/UnifyMS代码/java-online-taxi",
+    "bundle": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi",
+    "sourceFiles": {
+      "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/ServicePassengerUserApplication.java": "e27c89ad158357f729994fd3c027c9b549b62539dfaa9d403824e916d1cbe0f2",
+      "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/mapper/UserMapper.java": "f93fcccca438df58177de44e173c704d7698e1e86fc34a8e31cb4cba61109838",
+      "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/controller/UserController.java": "b17ef4a05adc4d9e2654d03d282a7926681703a985e2557ed8227bb3b14a2e54",
+      "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/service/UserService.java": "443eb49e052d2a93b6b722e81a9eeda171806e338dfc5afadfc1cc51a535dd1e",
+      "api-driver/src/main/java/com/jayden/apidriver/ApiDriverApplication.java": "6b604edbdec3532198026b0c1bba79d3ff823092fa74bfb38451e6a2e39f6d28",
+      "api-driver/src/main/java/com/jayden/apidriver/controller/PointController.java": "907ce6474f7ed595e8d0fa471cccf30eb3f27341421177474b6c2b30f570085e",
+      "api-driver/src/main/java/com/jayden/apidriver/controller/TestController.java": "a807e8af0a752cedd90ede189f9943dc5bc9d7bb17e3cb9b1a79bd390c85667a",
+      "api-driver/src/main/java/com/jayden/apidriver/controller/UserController.java": "33246563b9b27d3a4d34f2adcfb7dd45e59e1b79c67a4b2f3d5310b1f869fc7d",
+      "api-driver/src/main/java/com/jayden/apidriver/controller/VerifyCodeController.java": "e53d7fc298c1d1b7ac359aadae082d4e680dfb0e38134883d9cf08025ce4a8e9",
+      "api-driver/src/main/java/com/jayden/apidriver/service/UserService.java": "85b51f14b5410d4a81f63a360ac48540fe2e857c06d32e3ba9367add420ec588",
+      "api-driver/src/main/java/com/jayden/apidriver/service/PointService.java": "bff487fc4ffcd9786b8aa7cfed7ecea35243acb455e008b5a26d753d537ef37f",
+      "api-driver/src/main/java/com/jayden/apidriver/service/VerifyCodeService.java": "8b06af9811f6d4f0dd4bbcdf51f074de80406a1625d0b8495d972b6eae3ad6e7",
+      "api-driver/src/main/java/com/jayden/apidriver/interceptor/InterceptorConfig.java": "c6bdad170af1b1168af781bb07325edd301a6407e6c598f571b7e1ad5128f311",
+      "api-driver/src/main/java/com/jayden/apidriver/interceptor/JwtInterceptor.java": "534d721669503c4d06a99c10d12ce8e094398cd936404926de60a7d0ce8974dd",
+      "api-driver/src/main/java/com/jayden/apidriver/remote/ServiceVerifyCodeClient.java": "ac2678b82d86d33ad0b78af9692a01afd103459292809278f44b0f2037ace9c6",
+      "api-driver/src/main/java/com/jayden/apidriver/remote/ServiceDriverUserClient.java": "31ea0297be5a5c23a803509a8f216c0204590cfe698e3efc58e18fbc2c7ce011",
+      "api-driver/src/main/java/com/jayden/apidriver/remote/ServiceMapClient.java": "7bf1a55464466ea0206f98e95b993f4b3a42385b1c8d988728ecfa336163d72b",
+      "service-map/src/main/java/com/jayden/servicemap/ServiceMapApplication.java": "318f8b8706d781b1a48b9ad3eca62182502d1e4a6c744d3a0916add9cdec900b",
+      "service-map/src/main/java/com/jayden/servicemap/mapper/DicDistrictMapper.java": "38bdf5a71b8f62583445acc2c889b5f1d2b0354f43dccd26be9d0b8cd0595abf",
+      "service-map/src/main/java/com/jayden/servicemap/controller/DicDistrictController.java": "da3f622c5b8682cf6a36c6a4a1ee8960542748dffb9744ff1867a363e3becba7",
+      "service-map/src/main/java/com/jayden/servicemap/controller/DirectionController.java": "6b2b6588f6f9a899ab426e0e33ed8a30955783c6cbf06b2b4016a3bc4b04f0eb",
+      "service-map/src/main/java/com/jayden/servicemap/controller/PointController.java": "83f0af53a91054bd095875a090ae5f2eda519ad2d2a044040af1d39f3cc292b8",
+      "service-map/src/main/java/com/jayden/servicemap/controller/TrackController.java": "6c95458feef6caa04b6f878dafe52dc8c25567c23e5b13ea45ff68b0d489040b",
+      "service-map/src/main/java/com/jayden/servicemap/controller/TerminalController.java": "abbaef9165afcc3385e33ee7cfbc46d9b495395adc9254187bbb3362a415bcce",
+      "service-map/src/main/java/com/jayden/servicemap/controller/ServiceController.java": "30f0ec014bd692ba5d57adb45706f5b7f468d7baddb7de32abb4847ca2e53984",
+      "service-map/src/main/java/com/jayden/servicemap/service/DirectionService.java": "f8c308551ef717d618194a52a8fbacd8bb794f237a909a8d1490ec398acb6042",
+      "service-map/src/main/java/com/jayden/servicemap/service/ServiceMapService.java": "ddf9ce8e7f7a480869e42bb7760c7e258e5ccb6c48ed6f6a037d483660ecfd44",
+      "service-map/src/main/java/com/jayden/servicemap/service/TrackService.java": "4adfca4840e45797354c26f8764399a88231fa4eaf7c37df52267ae1f11d7dcf",
+      "service-map/src/main/java/com/jayden/servicemap/service/TerminalService.java": "75456509b035c4ee2f275479c08e67062cb425c5cc5610b3ef6b87d58d0724c0",
+      "service-map/src/main/java/com/jayden/servicemap/service/DicDistrictService.java": "5cd7046f3115a03a7f0ff6c6910a9d3c14bbe3698cd00b3205d91733821dacb4",
+      "service-map/src/main/java/com/jayden/servicemap/service/PointService.java": "95997f1e070bb895c7eadce5361c347ca1c3fe5a7c72503652b47aec4b6e6a85",
+      "service-map/src/main/java/com/jayden/servicemap/remote/MapDirectionClient.java": "33e336c55fee1f116353ce5f563ee6c40a998c969b89456b9bb59f710e9d60af",
+      "service-map/src/main/java/com/jayden/servicemap/remote/TerminalClient.java": "25835a92ddc64246096ddd1912c09f85a128eeec8a216ac3ef2ca1822adf3a52",
+      "service-map/src/main/java/com/jayden/servicemap/remote/PointClient.java": "bd57b1630d713d81c491cea21dc0f84fc0e410c18111ac80526fdf2203361f84",
+      "service-map/src/main/java/com/jayden/servicemap/remote/TrackClient.java": "3f66400af48b786e3b77fdfc7eda41cb681bc022057fbe77cdfa5196e4d1ccff",
+      "service-map/src/main/java/com/jayden/servicemap/remote/ServiceClient.java": "4cd89f367c8c69e379aebc283a5d8527b63d08c335abf63c1ce2aa5c77d9ae6b",
+      "service-map/src/main/java/com/jayden/servicemap/remote/MapDicDistrictClient.java": "4f7c7c4624d76342356bd397b064c00cfd021fe02729a4821d81a33c2514b086",
+      "service-verifycode/src/main/java/com/jayden/serviceverifycode/ServiceVerifyCodeApplication.java": "97fc81ccb5e9c1f97d52d18838fa8831afb1297658143c0dcf0b3a283a70d284",
+      "service-verifycode/src/main/java/com/jayden/serviceverifycode/controller/VerifyCodeController.java": "cd293788e07b64a1e2a55e91db6b38f18bc39d1db2897a93b672bafa4f391d88",
+      "service-verifycode/src/main/java/com/jayden/serviceverifycode/service/VerifyCodeService.java": "621fae028846356d8d500e243b198753f5ce47aac40a5fd057ef954f90ca3766",
+      "service-order/src/main/java/com/jayden/serviceorder/ServiceOrderInfoApplication.java": "90d98427d7398bd4d0b1c2bf152badeb02f392b043be140f3d45067577d56e35",
+      "service-order/src/main/java/com/jayden/serviceorder/entity/OrderInfo.java": "9da7a5a4aba948e68d22581d2386764801ba02482e4a57d60ab0383afc2d67d1",
+      "service-order/src/main/java/com/jayden/serviceorder/mapper/OrderInfoMapper.java": "af92c1e59b8eec8d94619d68753459ef619e18c50c2a93624f02504bd507c8a9",
+      "service-order/src/main/java/com/jayden/serviceorder/controller/OrderInfoController.java": "b888196d3f7ecb1297d93cead84ab068f24ec8739c3cc321640eb36bdfa4712d",
+      "service-order/src/main/java/com/jayden/serviceorder/controller/TestController.java": "e45ee5f7f3396430322d83e25878754e561c245cd82ba4bd8b451fb9ec0444f3",
+      "service-order/src/main/java/com/jayden/serviceorder/generator/MysqlGenerator.java": "cd2a985450c2fb2da5a6b41284bd562f09481baef727b2c1ebd19e80b414424f",
+      "service-order/src/main/java/com/jayden/serviceorder/service/OrderInfoService.java": "8f28dce29a7b5fa1dcfabe76f130b0d3bbfcf7a162c6e58da6233af6e1dd442a",
+      "api-passenger/src/main/java/com/jayden/apipassenger/ApiPassengerApplication.java": "18dc846a7ad7f4959ba43f56c45831da3a33456feb082957f20e989a77b2b21b",
+      "api-passenger/src/main/java/com/jayden/apipassenger/controller/OrderController.java": "8fbff02e4ea234a54ccc812eb36b8bcb15d9c305b3d4bfb55a2854c85880e081",
+      "api-passenger/src/main/java/com/jayden/apipassenger/controller/TokenController.java": "1d833566e374d8038db02479694c6a969407dc3ad6bd5ddf608727dfc68a90a1",
+      "api-passenger/src/main/java/com/jayden/apipassenger/controller/VerifyCodeController.java": "f5884a01293dfd0f112820455392dc85db25f81ce46a05e54a78c5e9d16d7b94",
+      "api-passenger/src/main/java/com/jayden/apipassenger/controller/ForecastPriceController.java": "31000be82b8af4f293ee3a90606022366ef3fa64dd133bc43c0d19cb32a33f11",
+      "api-passenger/src/main/java/com/jayden/apipassenger/controller/TestController.java": "598b67cba889d5f60d24591bb7ee80c91f3ca69a64bbc2559ebaf4f3b5ff3d88",
+      "api-passenger/src/main/java/com/jayden/apipassenger/controller/UserController.java": "54119ce615273d356c925b87cc329a121f0c38214b778574e668b5acf4112a38",
+      "api-passenger/src/main/java/com/jayden/apipassenger/service/UserService.java": "6ca32bc8f0fff3acb65b06c3cc60c1e7ca652b03727551304dafa1fa5396eb73",
+      "api-passenger/src/main/java/com/jayden/apipassenger/service/VerifyCodeService.java": "592971d58b3c3ef6bb3234571fb4cb2f3baf41660c9d4e4ffb637de691390e3b",
+      "api-passenger/src/main/java/com/jayden/apipassenger/service/OrderService.java": "b7ac89f6d4a0d9c54fe7a9cef1c1f747e3b4b13847cdbe09ebbcef617b14436a",
+      "api-passenger/src/main/java/com/jayden/apipassenger/service/ForecastPriceService.java": "adae3dd098b6368f7f11a5f6294b0795b98be02623ae884aef5ae036b41f9c53",
+      "api-passenger/src/main/java/com/jayden/apipassenger/service/TokenService.java": "4c4c30666d37d00a0e549ae3af5b2b8523aa2122a5911f145db049bb350a1040",
+      "api-passenger/src/main/java/com/jayden/apipassenger/interceptor/JwtInterceptor.java": "5075af2544c02630128aca0279b089be6aa8623afa401ec155ec3ea8073dfdd1",
+      "api-passenger/src/main/java/com/jayden/apipassenger/interceptor/InterceptorConfig.java": "5da2c029a7ef7dbd639eb0d2a69d45e8417413ecc949cbbd40431487b3f3a763",
+      "api-passenger/src/main/java/com/jayden/apipassenger/remote/ServicePassengerUserClient.java": "63e4035ad06794c256f9fe8c5064cea4f4ff1c4864d0c847b4fb4c60a90417e7",
+      "api-passenger/src/main/java/com/jayden/apipassenger/remote/ServiceOrderClient.java": "af60b879090dce1cf5777e00d6e413bf8c1d57d128ff22afa323f73c5d879228",
+      "api-passenger/src/main/java/com/jayden/apipassenger/remote/ServicePriceClient.java": "e093e8ce3bee02bd7a5e3a12988ccc4da3156d6153abcaa7c71dbc6c04949df9",
+      "api-passenger/src/main/java/com/jayden/apipassenger/remote/ServiceVerifyCodeClient.java": "f83314283ba165ef01642e44929745700069b6c1f1c27f7a7cc84c49a8f1d005",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/ServiceDriverUserApplication.java": "6adc45ee3abe5fc1ccf944c2e5fa890602cdf9b2a0f21ed24968cce57cc673f6",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/mapper/DriverCarBindingRelationshipMapper.java": "6b04ed61ba1dfa5ac9a2ae811582f59da26257e4997faa8922e36a7c55532b99",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/mapper/CarMapper.java": "db21de03ebcebe41828f0919110ed62477090c458134f0e0c29ab0dece277293",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/mapper/DriverUserWorkStatusMapper.java": "027ddd1603ac8ca00d08ad3ee5924fe77536a94ecd90806c709795d1ab9010b1",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/mapper/DriverUserMapper.java": "ba20097f06e803d1ce6d6fd5103fae39726dcb63b830e5b5d0b1598030f02cdb",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/CarController.java": "ceccc4ec5ccd777509393f2a2f0c34ab72da024d7ab594649e9015cb1538d8fd",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/TestController.java": "2e5752a3edbf9d821eb725cff5fc1c42c50d7c1e1157a07993d050111d7ae529",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/DriverCarBindingRelationshipController.java": "841873a5e2329f73e985a0a95a3b13981c001568982c03f5369a4dd93b34cf80",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/UserController.java": "42edac46546c004d5dfab1362146fd2db68d06bd0224f4b6771a6e6ca55f1296",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/DriverUserWorkStatusController.java": "26eb9d9fdf2960813be7adef99cc66126877aaf04508ee4f760f6fe788c4e91e",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/generator/MysqlGenerator.java": "a8cd00f8d704eca577b6f2d1b5184aecad3086c61674e6a2e074019951d3165d",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverCarBindingRelationshipService.java": "718eedcb9d17ee9cf34b8521cbfbe0bc76627ac8ff3f7aef155b0d12ee65068e",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/CarService.java": "88decd57210da45c3eb727d8289f837ef97145c98c9b74ed755c94df639b3396",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverUserService.java": "805bef97360beadca9436afb4539ae4784935009b4b159b4c3f2215d1949facd",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverUserWorkStatusService.java": "638d73fe8352dcfb26d009fa80d987ebb63f1684671d1095f6d9a4436c28af01",
+      "service-driver-user/src/main/java/com/jayden/servicedriveruser/remote/ServiceMapClient.java": "3de7bac4f171455c9f76039c7f9d1288d5bef491474398c76e9c8ad1e40bf0b9",
+      "internal-common/src/main/java/com/jayden/internalcommon/dto/TokenResult.java": "182dc8af3f25e4aae6cd24e4f1b314ec1a44aef4e380ab6a61e716ca30fcd5f2",
+      "internal-common/src/main/java/com/jayden/internalcommon/dto/PassengerUser.java": "766cafa1fdbe32c9004dfd3fc1dc56975e343b600aba424dd3527f1da1220b1a",
+      "internal-common/src/main/java/com/jayden/internalcommon/dto/DicDistrict.java": "6347f0143eec7b5d184b3842aba7ec29bed013a2c3cfc6274f8908211ad7b29d",
+      "internal-common/src/main/java/com/jayden/internalcommon/dto/DriverUserWorkStatus.java": "ebe5fe3acc39e2ace3c72f7021e271bf645912c42cc3b3a8e958fdd94b0d8d12",
+      "internal-common/src/main/java/com/jayden/internalcommon/dto/PriceRule.java": "a7981d88a0a7db3b668f70a012d706510b83d0bddd244ae6c625d0c3a55e44cd",
+      "internal-common/src/main/java/com/jayden/internalcommon/dto/Car.java": "207b4d6a1d2a429eb935d2ee74223fdf3a43facada862132e2fb14b1a95dfb4d",
+      "internal-common/src/main/java/com/jayden/internalcommon/dto/DriverUser.java": "42f8c8ee53820f0ba8ff93f4e2237c59562b9110d1e4ed7995baf9efbc8f5324",
+      "internal-common/src/main/java/com/jayden/internalcommon/dto/DriverCarBindingRelationship.java": "8d4036e11979866726735225f0bf37f53b33d38f8b1950830433ae5adb6cc263",
+      "internal-common/src/main/java/com/jayden/internalcommon/dto/ResponseResult.java": "b7f9ab7e829bff8324c2f3f74651b840c92d586cd589f670ecb74f74bd548337",
+      "internal-common/src/main/java/com/jayden/internalcommon/response/NumberCodeResponse.java": "cbdfe3fa1bdd4081e6e7e5a6d52f5aae9140e58245055d2e45850520035ead74",
+      "internal-common/src/main/java/com/jayden/internalcommon/response/ForecastPriceResponse.java": "90bd04935f7a621d9aecd632f230dbc7db5dd439b2376464111bdb99b4c98b2c",
+      "internal-common/src/main/java/com/jayden/internalcommon/response/DirectionResponse.java": "e96c9ab870089adce17f96389884fcdadbe0cca3a62839066e627ed239c4ae95",
+      "internal-common/src/main/java/com/jayden/internalcommon/response/ServiceResponse.java": "efff60fd87c5d74a65eb43395c2235a556bd32d1cfe034333882c36375238691",
+      "internal-common/src/main/java/com/jayden/internalcommon/response/TokenResponse.java": "fb8eacec395269a82e7af93252c9bee14085c5f062cf058878276a93c735d9c8",
+      "internal-common/src/main/java/com/jayden/internalcommon/response/DriverUserExistsResponse.java": "8dd17052caf9393a862e4119d9e44047e68bf7a3f03122852c7f7942198f8f6c",
+      "internal-common/src/main/java/com/jayden/internalcommon/response/TrsearchResponse.java": "9b179f8c4aa43173ef599e77848ee34dbe182d6309e2688bd7abd2e2b26e271a",
+      "internal-common/src/main/java/com/jayden/internalcommon/response/TrackResponse.java": "fe907751526d1da11f21d15d1520399213f5fed7c8b630199eb0963f3b077463",
+      "internal-common/src/main/java/com/jayden/internalcommon/response/TerminalResponse.java": "f29573f190f96e02956737a0e751d8127aba3733bc6c3d30ceb4a0c54dc6cea6",
+      "internal-common/src/main/java/com/jayden/internalcommon/util/JwtUtils.java": "cd19ab1cf9043572ae56a5388c91bfa206ff7fb546f85498074cf6dfb7255469",
+      "internal-common/src/main/java/com/jayden/internalcommon/util/RedisPrefixUtils.java": "ecf04976c0b2c83fa42954166c777f171552ee9807ab1a35a04d810e5ab9ba58",
+      "internal-common/src/main/java/com/jayden/internalcommon/util/BigDecimalUtils.java": "c12364cabafa5a44535eedb43c95fa21e681d19a1debcec2d11fa429e6ee8c85",
+      "internal-common/src/main/java/com/jayden/internalcommon/constant/CommonStatusEnum.java": "4e04a83720edcac60352b2a14bb96dfb59fc6631765e9b135d05e37deac05080",
+      "internal-common/src/main/java/com/jayden/internalcommon/constant/DriverCarConstants.java": "de72f49ecd64aaa66015959594692ed0af137b017918fc7d40c16ba23138db9f",
+      "internal-common/src/main/java/com/jayden/internalcommon/constant/TokenConstants.java": "d9910022da813128a67b108b6cfc267e405cdfe99fc1bcc0c35cb38e71711b64",
+      "internal-common/src/main/java/com/jayden/internalcommon/constant/AmapConfigConstants.java": "9ba09cacb3836bbcb3ed9b3a4405d0a10b0e8d722f466d25e1bef9fbafb3c7c5",
+      "internal-common/src/main/java/com/jayden/internalcommon/constant/IdentityConstants.java": "7b4d0b18bced939ec4933a40d88ef8e32f24a142daecb58030e15fe68b2cd0e1",
+      "internal-common/src/main/java/com/jayden/internalcommon/request/ApiDriverPointRequest.java": "42ecdb998d68cbc63b89efc9f4e6a7c76c6b48626369ef014e613952fc1c3dbb",
+      "internal-common/src/main/java/com/jayden/internalcommon/request/PointDTO.java": "6ffca14ea005f47ac7924eb45c3ae3f352beba446bd53bc988f757f79c58dcaf",
+      "internal-common/src/main/java/com/jayden/internalcommon/request/PointRequest.java": "26605801836d649845ffb1eb7470a8dc6d3d603cd604d307530ed10103cb48df",
+      "internal-common/src/main/java/com/jayden/internalcommon/request/OrderRequest.java": "fa2f896d9e506b5c1d8bfae1a8faa6f961663e5de0f987ed459f7feeacd9f739",
+      "internal-common/src/main/java/com/jayden/internalcommon/request/ForecastPriceDTO.java": "e2493c32569d4ccbaa666f47f021f4df4ac577f4562c47993f2b34b167da22f3",
+      "internal-common/src/main/java/com/jayden/internalcommon/request/VerifyCodeDTO.java": "4b936403abb70472a3edc3d077420c5b0f4074d08abd9b81103e71efb82cb408",
+      "api-boss/src/main/java/com/jayden/apiboss/ApiBossApplication.java": "57d14db7a4fc77f41348e98d495a12f3c2660029fcdfc743d437ae036c0a56f4",
+      "api-boss/src/main/java/com/jayden/apiboss/controller/CarController.java": "2760a1ecce480401976f310d49bd61e4e2b86d9c5be25aefb9542835f89bc30e",
+      "api-boss/src/main/java/com/jayden/apiboss/controller/DriverCarBindingRelationshipController.java": "bc9c2669011230cd0ca46df96bf68ae7192a6c7ebe0b29e35f74d1a3961398b3",
+      "api-boss/src/main/java/com/jayden/apiboss/controller/DriverUserController.java": "895e56098581433c71fd37222abc5b24e4c5dee2ef0f612128e5c11ecbd5b96a",
+      "api-boss/src/main/java/com/jayden/apiboss/service/DriverCarBindingRelationshipService.java": "20419b3ffb56588604fa32cd5e0cec007e76390a94de2c5a9a4af62368d032e6",
+      "api-boss/src/main/java/com/jayden/apiboss/service/DriverUserService.java": "6080210dcf9aacab8f0e33ec91e03ded5c327eedea8eaa2423ca81707ada3071",
+      "api-boss/src/main/java/com/jayden/apiboss/service/CarService.java": "2c95bf4b0b3386314233844b68375a9871cfc29bbf917ec28801efc109a723e1",
+      "api-boss/src/main/java/com/jayden/apiboss/remote/ServiceDriverUserClient.java": "59463b3bf332f5c570ba3b43bf45490a2295a771d52b2e7cda6695ff298eb44e",
+      "service-price/src/main/java/com/jayden/serviceprice/ServicePriceApplication.java": "bfafdf5c41bd09bd915523ce9acd7abb408e58fb3bbc120be0a6dfa0c9800010",
+      "service-price/src/main/java/com/jayden/serviceprice/mapper/PriceRuleMapper.java": "e10e0fbbf7251bd63be7003433882d965935b9de0064d453c8f2cefd5ab96075",
+      "service-price/src/main/java/com/jayden/serviceprice/controller/ForecastPriceController.java": "17eaa6a4dfb760eb92293b476f9b5a11985ae1b00b2ca50fe34f08d4ef86f5ef",
+      "service-price/src/main/java/com/jayden/serviceprice/service/PriceService.java": "f67ef2335adfbc987ccb8aa8d7f81de6d1fa21d5dccc69c2e6afa6cf0b4a9e81",
+      "service-price/src/main/java/com/jayden/serviceprice/remote/ServiceMapClient.java": "397948d1d5849ded08143793398bf149884db81cc7611455767a05e80ce32ef8"
+    },
+    "featureMode": "reused SHA-256 verified feature graph; new training, no weight reuse",
+    "classInfoSha256": "86220922e2fe439c9ac42ceeb3b0bf43c517d7f9cff8619534b61e12dce57099",
+    "sharedModelSha256": "970acf9f42c1daed1596f693c35ee1ccaa0fd5cf0b0f7013309add7ac177e1c3",
+    "originalExtractorSha256": "61958337fa5912474edb821943c72a5ce7ff974c56956da9b37d1a102d38595f",
+    "executedExtractorSha256": "1033a6cc439476dd7e9847c1e85acdc73f252a755f9ebef5bc5cf6bcc32e1185",
+    "sourcePomSha256": {
+      "pom.xml": "5e0c3706fabac4ef078dc1839208d396acc18a4046a6c0d86862198aa2cb36bb",
+      "service-passenger-user/pom.xml": "5728bec32af3248f98ea263f15a02484ff24ddcde5cd1b271b057ba3747e40e8",
+      "api-driver/pom.xml": "4ee688aeda20d7e0b96f5a99902cdf75183f2c0f17ee6f18a2bb77c0ef4503d5",
+      "service-map/pom.xml": "18d770a10d0e937088e58352951b30448d387f884ad4b1329cf8bf96e668fb3f",
+      "service-verifycode/pom.xml": "c3f97f6d263e85b751136ad84ce679ee9a2ff7bee667c6d29f764c227f336af2",
+      "service-order/pom.xml": "6ea864cdf59d634e95cdbac6cf1430bc58f8ef992d8605f843d4fb5d21d9ae98",
+      "api-passenger/pom.xml": "5737ef682a29af4c41f32ab8b5c60e4aca6bd03db27a63c667174037a8116c4a",
+      "service-driver-user/pom.xml": "011f58140973c74e72bedaf1c7e8ba3304d068dcc4b3082e482a0983274b37f6",
+      "internal-common/pom.xml": "15f89a7dcca4ac415df2ede479fde203f6b77dc2e51b714c8570ef04136f53a1",
+      "api-boss/pom.xml": "a3d068afa6a2b2aa501c70ba27ba04f965e37759f45671613063c4ff52359f8d",
+      "service-price/pom.xml": "8ba8861902dccae5baa5af53a22d32abab4364b63e13b0e9ccfc13c278d1f5ab"
+    },
+    "extractionPolicyChange": "Ignore macOS ._* metadata only; no semantic changes"
+  },
+  "analysisCoverage": {
+    "microWeaverStaticAnalysisErrors": 92,
+    "sharedUnresolvedProjectCalls": 283,
+    "feignRoutes": 18,
+    "feignMatched": 18,
+    "note": "Counts are parser diagnostics, not an estimate of missing dependency edges."
+  },
+  "metricSpecification": {
+    "path": "/Volumes/PPLE/UnifyMs/UnifyMS_最新完整修改版_20261126.pdf",
+    "sha256": "4b5cade891a7a3855c6e08df85cc2b2dde5522bb23d147ab11cb3b1cf12022cc",
+    "pages": [
+      8,
+      9
+    ],
+    "equations": [
+      "4",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  "instabilityAudit": {
+    "primaryPdfScore": 0.75,
+    "isolatedZeroSensitivity": 0.25,
+    "services": [
+      {
+        "service": "0",
+        "classes": 8,
+        "functionalProxies": 0,
+        "operations": 0,
+        "P": 0,
+        "R": 0,
+        "isolated": true,
+        "Instability": 1
+      },
+      {
+        "service": "1",
+        "classes": 43,
+        "functionalProxies": 8,
+        "operations": 14,
+        "P": 1,
+        "R": 1,
+        "isolated": false,
+        "Instability": 0.5
+      },
+      {
+        "service": "2",
+        "classes": 50,
+        "functionalProxies": 17,
+        "operations": 27,
+        "P": 1,
+        "R": 1,
+        "isolated": false,
+        "Instability": 0.5
+      },
+      {
+        "service": "3",
+        "classes": 25,
+        "functionalProxies": 6,
+        "operations": 8,
+        "P": 0,
+        "R": 0,
+        "isolated": true,
+        "Instability": 1
+      }
+    ],
+    "policy": "All groups retained; no post-hoc deletion or reassignment."
+  }
+}

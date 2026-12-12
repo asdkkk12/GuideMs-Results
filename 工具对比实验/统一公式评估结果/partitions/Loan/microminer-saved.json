@@ -1,0 +1,186 @@
+{
+  "method": "microminer",
+  "run_id": "saved",
+  "service_count": 7,
+  "owners": {
+    "entities": {
+      "LoanRequest": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "CheckingAccount": [
+        0
+      ],
+      "CreditHistory": [
+        0
+      ],
+      "LoanTerm": [
+        3,
+        6
+      ],
+      "Loan": [
+        4,
+        5
+      ],
+      "ApprovalLetter": [
+        4
+      ],
+      "LoanAgreement": [
+        4
+      ],
+      "LoanAccount": [
+        5
+      ]
+    },
+    "use_cases": {
+      "evaluateLoanRequest": [
+        3
+      ],
+      "manageLoanTerm": [
+        6
+      ],
+      "enterValidatedCreditReferences": [
+        2
+      ],
+      "generateLoanLetterAndAgreement": [
+        4
+      ],
+      "bookNewLoan": [
+        5
+      ],
+      "loanPayment": [
+        5
+      ],
+      "closeOutLoan": [
+        5
+      ],
+      "generateStandardPaymentNotice": [
+        5
+      ],
+      "generateLateNotice": [
+        5
+      ],
+      "submitLoanRequest": [
+        0
+      ]
+    },
+    "operations": {
+      "EnterValidatedCreditReferences::chooseLoanRequest": [
+        2
+      ],
+      "EnterValidatedCreditReferences::listSubmitedLoanRequest": [
+        2
+      ],
+      "EnterValidatedCreditReferences::markRequestValid": [
+        2
+      ],
+      "EvaluateLoanRequest::addLoanTerm": [
+        3
+      ],
+      "EvaluateLoanRequest::approveLoanRequest": [
+        3
+      ],
+      "EvaluateLoanRequest::checkCreditHistory": [
+        3
+      ],
+      "EvaluateLoanRequest::chooseOneForReview": [
+        3
+      ],
+      "EvaluateLoanRequest::listAvaiableLoanTerm": [
+        3
+      ],
+      "EvaluateLoanRequest::listTenLoanRequest": [
+        3
+      ],
+      "EvaluateLoanRequest::reviewCheckingAccount": [
+        3
+      ],
+      "GenerateLoanLetterAndAgreement::emailToAppliant": [
+        4
+      ],
+      "GenerateLoanLetterAndAgreement::generateLoanAgreement": [
+        4
+      ],
+      "GenerateLoanLetterAndAgreement::genereateApprovalLetter": [
+        4
+      ],
+      "GenerateLoanLetterAndAgreement::listApprovalRequest": [
+        4
+      ],
+      "GenerateLoanLetterAndAgreement::printLoanAgreement": [
+        4
+      ],
+      "LoanProcessingSystemSystem::bookNewLoan": [
+        5
+      ],
+      "LoanProcessingSystemSystem::closeOutLoan": [
+        5
+      ],
+      "LoanProcessingSystemSystem::generateLateNotice": [
+        5
+      ],
+      "LoanProcessingSystemSystem::generateStandardPaymentNotice": [
+        5
+      ],
+      "LoanProcessingSystemSystem::listBookedLoans": [
+        5
+      ],
+      "LoanProcessingSystemSystem::loanPayment": [
+        5
+      ],
+      "ManageLoanTermCRUDService::createLoanTerm": [
+        6
+      ],
+      "ManageLoanTermCRUDService::deleteLoanTerm": [
+        6
+      ],
+      "ManageLoanTermCRUDService::modifyLoanTerm": [
+        6
+      ],
+      "ManageLoanTermCRUDService::queryLoanTerm": [
+        6
+      ],
+      "SubmitLoanRequest::accountStatusRequest": [
+        0
+      ],
+      "SubmitLoanRequest::calculateScore": [
+        0
+      ],
+      "SubmitLoanRequest::creditRequest": [
+        0
+      ],
+      "SubmitLoanRequest::enterLoanInformation": [
+        0
+      ],
+      "ThirdPartyServices::createLoanAccount": [
+        1
+      ],
+      "ThirdPartyServices::getCheckingAccountStatus": [
+        1
+      ],
+      "ThirdPartyServices::getCreditHistory": [
+        1
+      ],
+      "ThirdPartyServices::print": [
+        1
+      ],
+      "ThirdPartyServices::sendEmail": [
+        1
+      ],
+      "ThirdPartyServices::transferFunds": [
+        1
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Loan/microminer/decomposition.json",
+    "sha256": "4f2c2e94d2771950d1882465e53fe88f264ca1e37bac2f1779c6bc086c4a8dde",
+    "saved_partition_retained": true,
+    "no_entity_hardening_or_completion": true,
+    "operation_ownership": "explicit operation partition if present; otherwise saved source-service ownership",
+    "uc_ownership": "saved UC owner > explicit relatedService > unanimous observed operation ownership; no voting or fallback"
+  }
+}

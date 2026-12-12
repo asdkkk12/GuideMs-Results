@@ -1,0 +1,15 @@
+{
+  "case": "Trainticket",
+  "input": "/Users/yuanyaowu/Desktop/新实验/trainticket/input/trainticket.remodel",
+  "mode": "report",
+  "stages": [
+    {
+      "stage": "export-visualize-report",
+      "status": "success",
+      "seconds": 2.8940539160000003
+    }
+  ],
+  "status": "success",
+  "report": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/analysis.md",
+  "elapsedSeconds": 2.8943310409999996
+}

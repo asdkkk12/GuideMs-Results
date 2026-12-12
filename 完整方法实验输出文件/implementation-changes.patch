@@ -1,0 +1,96 @@
+diff --git a/scripts/summarize-guidance-single.py b/scripts/summarize-guidance-single.py
+index c936899b..4bd0e7b7 100644
+--- a/scripts/summarize-guidance-single.py
++++ b/scripts/summarize-guidance-single.py
+@@ -48,6 +48,21 @@ def usage_total(groups):
+     return None if any(v is None for v in values) else sum(values)
+ 
+ 
++def effective_initial(cfg, calibration, chosen):
++    """Validate against calibrated parameters after input-aware N resolution."""
++    template = next(c for c in cfg['candidates'] if c['id'] == chosen)
++    initial = calibration['candidates'][chosen]['config']
++    fields = ['generations', 'crossoverProbability', 'crossP']
++    if cfg.get('populationSizing', 'input-aware') == 'legacy-fixed':
++        fields.append('populationSize')
++    elif calibration.get('populationSizingPolicy') != 'input-aware':
++        raise ValueError('Calibration population sizing policy mismatch')
++    for field in fields:
++        if initial[field] != template[field]:
++            raise ValueError('Calibration configuration differs: '+field)
++    return initial
++
++
+ def build(study):
+     study = Path(study).resolve()
+     cfg = read(study/'run-config.json')
+@@ -63,8 +78,7 @@ def build(study):
+     if selection['status'] != 'success' or selection.get('mock') is not False:
+         raise ValueError('Real successful offline JEV choice required')
+     chosen = selection['choice']
+-    table = {c['id']:c for c in cfg['candidates']}
+-    initial = table[chosen]
++    initial = effective_initial(cfg, calibration, chosen)
+     report = study/'report'
+     if not (report/'analysis.md').exists():
+         raise ValueError('Export all ten results before summarizing')
+diff --git a/scripts/test_guidance_single_summary.py b/scripts/test_guidance_single_summary.py
+index 1ac06e80..0d7aebf8 100644
+--- a/scripts/test_guidance_single_summary.py
++++ b/scripts/test_guidance_single_summary.py
+@@ -12,6 +12,23 @@ spec=importlib.util.spec_from_file_location('single_summary',ROOT/'scripts/summa
+ summary=importlib.util.module_from_spec(spec);spec.loader.exec_module(summary)
+ 
+ class SingleSummaryTests(unittest.TestCase):
++    def test_input_aware_size_uses_resolved_calibration(self):
++        nominal=dict(id='C0',populationSize=200,generations=100,crossoverProbability=.7,crossP=.5)
++        resolved=dict(nominal,populationSize=160)
++        cfg=dict(populationSizing='input-aware',candidates=[nominal])
++        cal=dict(populationSizingPolicy='input-aware',candidates={'C0':{'config':resolved}})
++        self.assertEqual(summary.effective_initial(cfg,cal,'C0')['populationSize'],160)
++        cfg['populationSizing']='legacy-fixed'
++        with self.assertRaisesRegex(ValueError,'populationSize'):
++            summary.effective_initial(cfg,cal,'C0')
++
++    def test_resolution_does_not_allow_different_generations(self):
++        nominal=dict(id='C0',populationSize=200,generations=100,crossoverProbability=.7,crossP=.5)
++        cfg=dict(populationSizing='input-aware',candidates=[nominal])
++        cal=dict(populationSizingPolicy='input-aware',candidates={'C0':{'config':dict(nominal,populationSize=160,generations=200)}})
++        with self.assertRaisesRegex(ValueError,'generations'):
++            summary.effective_initial(cfg,cal,'C0')
++
+     def test_mean_uses_all_ten_and_sample_sd(self):
+         values=list(range(10));d=summary.describe(values)
+         self.assertEqual(d['mean'],4.5)
+diff --git a/src/main/java/tuning/GuidanceClients.java b/src/main/java/tuning/GuidanceClients.java
+index ff5a1a31..2b2b2786 100644
+--- a/src/main/java/tuning/GuidanceClients.java
++++ b/src/main/java/tuning/GuidanceClients.java
+@@ -43,6 +43,7 @@ public final class GuidanceClients {
+     }
+     public static JSONObject generate(GuidanceOptions options,JSONObject task){
+         JSONObject req=new JSONObject();req.put("model",options.generator.model);req.put("temperature",options.generator.temperature);req.put("stream",false);req.put("response_format",Collections.singletonMap("type","json_object"));
++        req.put("max_tokens",options.generator.maxOutputTokens);
+         JSONArray messages=new JSONArray();JSONObject system=new JSONObject();system.put("role","system");system.put("content",LegacyAblationProtocol.generationInstructions());messages.add(system);
+         JSONObject user=new JSONObject();user.put("role","user");user.put("content",task.toJSONString());messages.add(user);req.put("messages",messages);
+         String url=options.generator.baseUrl.replaceAll("/+$","")+"/chat/completions";
+diff --git a/src/main/java/tuning/GuidanceOptions.java b/src/main/java/tuning/GuidanceOptions.java
+index f85a3bac..9d6b252c 100644
+--- a/src/main/java/tuning/GuidanceOptions.java
++++ b/src/main/java/tuning/GuidanceOptions.java
+@@ -14,12 +14,14 @@ public final class GuidanceOptions {
+         public String apiKeyEnv="CHATFIRE_API_KEY";
+         public double temperature=.3;
+         public int timeoutMillis=60000;
++        /** Bound provider output reservation; truncated candidates remain rejected. */
++        public int maxOutputTokens=4096;
+     }
+     public boolean enabled(){return !"off".equals(mode);}
+     public void validate(){
+         if(!Arrays.asList("off","numeric","jev","replay").contains(mode) || intervalGenerations!=10 || maxTasks<1 || maxTasks>4 ||
+            candidatesPerTask<1 || candidatesPerTask>2 || maxSelected<1 || !Double.isFinite(lossTolerance) || lossTolerance<0 ||
+-           generator==null || generator.timeoutMillis<1 || generator.model==null || generator.model.contains("latest") ||
++           generator==null || generator.timeoutMillis<1 || generator.maxOutputTokens<1 || generator.model==null || generator.model.contains("latest") ||
+            generator.apiKeyEnv==null || !generator.apiKeyEnv.matches("[A-Z_][A-Z0-9_]*") ||
+            !Double.isFinite(generator.temperature) || generator.temperature<0 || generator.temperature>2)
+             throw new IllegalArgumentException("Invalid guidance options");

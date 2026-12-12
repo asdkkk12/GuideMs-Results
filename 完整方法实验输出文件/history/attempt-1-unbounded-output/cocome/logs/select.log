@@ -1,0 +1,6 @@
+CoCoME: select (formal)
+CoCoME: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/cocome/experiment/CoCoME/selection-jev.json
+Exception in thread "main" java.lang.IllegalStateException: Some systems failed; see /Users/yuanyaowu/Desktop/新实验/cocome/experiment/executions/1796285533828-c63d6bbf-2a9b-41dc-9b54-204e7fb92a88.json
+	at tuning.TuningCli.execute(TuningCli.java:70)
+	at tuning.TuningCli.main(TuningCli.java:40)
+CoCoME: select (formal)

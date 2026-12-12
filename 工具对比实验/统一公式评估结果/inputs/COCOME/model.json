@@ -1,0 +1,802 @@
+{
+  "case": "COCOME",
+  "input_file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/COCOME/input/cocome.remodel",
+  "input_sha256": "b3d2432b76cf0aecc30888d89b57a2c3071d5059b3e447a984cdc4f521e43a79",
+  "native_generation_input_sha256": "b0d36476c404b6692ddd7ceb82089cde7388e2804d26b2580cdf89e06e075f1c",
+  "generation_inputs_identical": false,
+  "source_snapshot": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/COCOME/UnifyMS_LLM_JEV_loss05_10seeds_20261110/model-snapshot.json",
+  "source_snapshot_sha256": "7565b5f1cbe799611251ceac9d135f432230cb331b91218f16a81300725229ac",
+  "entities": {
+    "Store": {
+      "attributes": [
+        "Address",
+        "Id",
+        "IsOpened",
+        "Name"
+      ],
+      "own_attributes": [
+        "Address",
+        "Id",
+        "IsOpened",
+        "Name"
+      ],
+      "parent": null,
+      "references": [
+        "CashDesk",
+        "Cashier",
+        "Item",
+        "ProductCatalog",
+        "Sale"
+      ]
+    },
+    "ProductCatalog": {
+      "attributes": [
+        "Id",
+        "Name"
+      ],
+      "own_attributes": [
+        "Id",
+        "Name"
+      ],
+      "parent": null,
+      "references": [
+        "Item"
+      ]
+    },
+    "CashDesk": {
+      "attributes": [
+        "Id",
+        "IsOpened",
+        "Name"
+      ],
+      "own_attributes": [
+        "Id",
+        "IsOpened",
+        "Name"
+      ],
+      "parent": null,
+      "references": [
+        "Sale",
+        "Store"
+      ]
+    },
+    "Sale": {
+      "attributes": [
+        "Amount",
+        "IsComplete",
+        "IsReadytoPay"
+      ],
+      "own_attributes": [
+        "Amount",
+        "IsComplete",
+        "IsReadytoPay"
+      ],
+      "parent": null,
+      "references": [
+        "CashDesk",
+        "Payment",
+        "SalesLineItem",
+        "Store"
+      ]
+    },
+    "Cashier": {
+      "attributes": [
+        "Id",
+        "Name"
+      ],
+      "own_attributes": [
+        "Id",
+        "Name"
+      ],
+      "parent": null,
+      "references": [
+        "Store"
+      ]
+    },
+    "SalesLineItem": {
+      "attributes": [
+        "Quantity",
+        "Subamount"
+      ],
+      "own_attributes": [
+        "Quantity",
+        "Subamount"
+      ],
+      "parent": null,
+      "references": [
+        "Item",
+        "Sale"
+      ]
+    },
+    "Item": {
+      "attributes": [
+        "Barcode",
+        "Name",
+        "OrderPrice",
+        "Price",
+        "StockNumber"
+      ],
+      "own_attributes": [
+        "Barcode",
+        "Name",
+        "OrderPrice",
+        "Price",
+        "StockNumber"
+      ],
+      "parent": null,
+      "references": [
+        "ProductCatalog"
+      ]
+    },
+    "Payment": {
+      "attributes": [
+        "AmountTendered"
+      ],
+      "own_attributes": [
+        "AmountTendered"
+      ],
+      "parent": null,
+      "references": [
+        "Sale"
+      ]
+    },
+    "CashPayment": {
+      "attributes": [
+        "AmountTendered",
+        "Balance"
+      ],
+      "own_attributes": [
+        "Balance"
+      ],
+      "parent": "Payment",
+      "references": [
+        "Payment"
+      ]
+    },
+    "CardPayment": {
+      "attributes": [
+        "AmountTendered",
+        "CardAccountNumber"
+      ],
+      "own_attributes": [
+        "CardAccountNumber"
+      ],
+      "parent": "Payment",
+      "references": [
+        "Payment"
+      ]
+    },
+    "OrderEntry": {
+      "attributes": [
+        "Quantity",
+        "SubAmount"
+      ],
+      "own_attributes": [
+        "Quantity",
+        "SubAmount"
+      ],
+      "parent": null,
+      "references": [
+        "Item"
+      ]
+    },
+    "Supplier": {
+      "attributes": [
+        "Id",
+        "Name"
+      ],
+      "own_attributes": [
+        "Id",
+        "Name"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "OrderProduct": {
+      "attributes": [
+        "Amount",
+        "Id",
+        "Time"
+      ],
+      "own_attributes": [
+        "Amount",
+        "Id",
+        "Time"
+      ],
+      "parent": null,
+      "references": [
+        "OrderEntry",
+        "Supplier"
+      ]
+    }
+  },
+  "use_cases": {
+    "processSale": {
+      "entities": [
+        "CardPayment",
+        "CashPayment",
+        "Item",
+        "Sale",
+        "SalesLineItem"
+      ],
+      "operation_ids": [
+        "ProcessSale::endSale",
+        "ProcessSale::enterItem",
+        "ProcessSale::makeCardPayment",
+        "ProcessSale::makeCashPayment",
+        "ProcessSale::makeNewSale"
+      ],
+      "observed_operation_names": [
+        "endSale",
+        "makeNewSale",
+        "makeCardPayment",
+        "enterItem",
+        "makeCashPayment"
+      ],
+      "access_issues": [],
+      "related_service": "ProcessSale",
+      "actors": [
+        "Cashier"
+      ]
+    },
+    "openCashDesk": {
+      "entities": [
+        "CashDesk"
+      ],
+      "operation_ids": [
+        "CoCoMESystem::openCashDesk"
+      ],
+      "observed_operation_names": [
+        "openCashDesk"
+      ],
+      "access_issues": [],
+      "related_service": "OpenCashDeskService",
+      "actors": [
+        "Cashier"
+      ]
+    },
+    "closeCashDesk": {
+      "entities": [
+        "CashDesk"
+      ],
+      "operation_ids": [
+        "CoCoMESystem::closeCashDesk"
+      ],
+      "observed_operation_names": [
+        "closeCashDesk"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Cashier"
+      ]
+    },
+    "orderProducts": {
+      "entities": [
+        "Item",
+        "OrderEntry",
+        "OrderProduct",
+        "Supplier"
+      ],
+      "operation_ids": [
+        "OrderProducts::chooseSupplier",
+        "OrderProducts::listAllOutOfStoreProducts",
+        "OrderProducts::makeNewOrder",
+        "OrderProducts::orderItem",
+        "OrderProducts::placeOrder"
+      ],
+      "observed_operation_names": [
+        "chooseSupplier",
+        "makeNewOrder",
+        "placeOrder",
+        "orderItem",
+        "listAllOutOfStoreProducts"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "StoreManager"
+      ]
+    },
+    "receiveOrderedProduct": {
+      "entities": [
+        "Item",
+        "OrderEntry",
+        "OrderProduct"
+      ],
+      "operation_ids": [
+        "CoCoMESystem::receiveOrderedProduct"
+      ],
+      "observed_operation_names": [
+        "receiveOrderedProduct"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "StoreManager"
+      ]
+    },
+    "showStockReports": {
+      "entities": [
+        "Item"
+      ],
+      "operation_ids": [
+        "CoCoMESystem::showStockReports"
+      ],
+      "observed_operation_names": [
+        "showStockReports"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "StoreManager"
+      ]
+    },
+    "changePrice": {
+      "entities": [
+        "Item"
+      ],
+      "operation_ids": [
+        "CoCoMESystem::changePrice"
+      ],
+      "observed_operation_names": [
+        "changePrice"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "StoreManager"
+      ]
+    },
+    "listSuppliers": {
+      "entities": [
+        "Supplier"
+      ],
+      "operation_ids": [
+        "CoCoMESystem::listSuppliers"
+      ],
+      "observed_operation_names": [
+        "listSuppliers"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "StoreManager"
+      ]
+    },
+    "openStore": {
+      "entities": [
+        "Store"
+      ],
+      "operation_ids": [
+        "CoCoMESystem::openStore"
+      ],
+      "observed_operation_names": [
+        "openStore"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "StoreManager"
+      ]
+    },
+    "closeStore": {
+      "entities": [
+        "Store"
+      ],
+      "operation_ids": [
+        "CoCoMESystem::closeStore"
+      ],
+      "observed_operation_names": [
+        "closeStore"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "StoreManager"
+      ]
+    }
+  },
+  "operations": {
+    "CoCoMESystem::changePrice": {
+      "service": "CoCoMESystem",
+      "name": "changePrice",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item"
+      ]
+    },
+    "CoCoMESystem::closeCashDesk": {
+      "service": "CoCoMESystem",
+      "name": "closeCashDesk",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CashDesk"
+      ]
+    },
+    "CoCoMESystem::closeStore": {
+      "service": "CoCoMESystem",
+      "name": "closeStore",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Store"
+      ]
+    },
+    "CoCoMESystem::listSuppliers": {
+      "service": "CoCoMESystem",
+      "name": "listSuppliers",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Supplier"
+      ]
+    },
+    "CoCoMESystem::openCashDesk": {
+      "service": "CoCoMESystem",
+      "name": "openCashDesk",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CashDesk"
+      ]
+    },
+    "CoCoMESystem::openStore": {
+      "service": "CoCoMESystem",
+      "name": "openStore",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Store"
+      ]
+    },
+    "CoCoMESystem::receiveOrderedProduct": {
+      "service": "CoCoMESystem",
+      "name": "receiveOrderedProduct",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item",
+        "OrderEntry",
+        "OrderProduct"
+      ]
+    },
+    "CoCoMESystem::showStockReports": {
+      "service": "CoCoMESystem",
+      "name": "showStockReports",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item"
+      ]
+    },
+    "ManageCashDeskCRUDService::createCashDesk": {
+      "service": "ManageCashDeskCRUDService",
+      "name": "createCashDesk",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CashDesk"
+      ]
+    },
+    "ManageCashDeskCRUDService::deleteCashDesk": {
+      "service": "ManageCashDeskCRUDService",
+      "name": "deleteCashDesk",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CashDesk"
+      ]
+    },
+    "ManageCashDeskCRUDService::modifyCashDesk": {
+      "service": "ManageCashDeskCRUDService",
+      "name": "modifyCashDesk",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CashDesk"
+      ]
+    },
+    "ManageCashDeskCRUDService::queryCashDesk": {
+      "service": "ManageCashDeskCRUDService",
+      "name": "queryCashDesk",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CashDesk"
+      ]
+    },
+    "ManageCashierCRUDService::createCashier": {
+      "service": "ManageCashierCRUDService",
+      "name": "createCashier",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Cashier"
+      ]
+    },
+    "ManageCashierCRUDService::deleteCashier": {
+      "service": "ManageCashierCRUDService",
+      "name": "deleteCashier",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Cashier"
+      ]
+    },
+    "ManageCashierCRUDService::modifyCashier": {
+      "service": "ManageCashierCRUDService",
+      "name": "modifyCashier",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Cashier"
+      ]
+    },
+    "ManageCashierCRUDService::queryCashier": {
+      "service": "ManageCashierCRUDService",
+      "name": "queryCashier",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Cashier"
+      ]
+    },
+    "ManageItemCRUDService::createItem": {
+      "service": "ManageItemCRUDService",
+      "name": "createItem",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item"
+      ]
+    },
+    "ManageItemCRUDService::deleteItem": {
+      "service": "ManageItemCRUDService",
+      "name": "deleteItem",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item"
+      ]
+    },
+    "ManageItemCRUDService::modifyItem": {
+      "service": "ManageItemCRUDService",
+      "name": "modifyItem",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item"
+      ]
+    },
+    "ManageItemCRUDService::queryItem": {
+      "service": "ManageItemCRUDService",
+      "name": "queryItem",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item"
+      ]
+    },
+    "ManageProductCatalogCRUDService::createProductCatalog": {
+      "service": "ManageProductCatalogCRUDService",
+      "name": "createProductCatalog",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "ProductCatalog"
+      ]
+    },
+    "ManageProductCatalogCRUDService::deleteProductCatalog": {
+      "service": "ManageProductCatalogCRUDService",
+      "name": "deleteProductCatalog",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "ProductCatalog"
+      ]
+    },
+    "ManageProductCatalogCRUDService::modifyProductCatalog": {
+      "service": "ManageProductCatalogCRUDService",
+      "name": "modifyProductCatalog",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "ProductCatalog"
+      ]
+    },
+    "ManageProductCatalogCRUDService::queryProductCatalog": {
+      "service": "ManageProductCatalogCRUDService",
+      "name": "queryProductCatalog",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "ProductCatalog"
+      ]
+    },
+    "ManageStoreCRUDService::createStore": {
+      "service": "ManageStoreCRUDService",
+      "name": "createStore",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Store"
+      ]
+    },
+    "ManageStoreCRUDService::deleteStore": {
+      "service": "ManageStoreCRUDService",
+      "name": "deleteStore",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Store"
+      ]
+    },
+    "ManageStoreCRUDService::modifyStore": {
+      "service": "ManageStoreCRUDService",
+      "name": "modifyStore",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Store"
+      ]
+    },
+    "ManageStoreCRUDService::queryStore": {
+      "service": "ManageStoreCRUDService",
+      "name": "queryStore",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Store"
+      ]
+    },
+    "ManageSupplierCRUDService::createSupplier": {
+      "service": "ManageSupplierCRUDService",
+      "name": "createSupplier",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Supplier"
+      ]
+    },
+    "ManageSupplierCRUDService::deleteSupplier": {
+      "service": "ManageSupplierCRUDService",
+      "name": "deleteSupplier",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Supplier"
+      ]
+    },
+    "ManageSupplierCRUDService::modifySupplier": {
+      "service": "ManageSupplierCRUDService",
+      "name": "modifySupplier",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Supplier"
+      ]
+    },
+    "ManageSupplierCRUDService::querySupplier": {
+      "service": "ManageSupplierCRUDService",
+      "name": "querySupplier",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Supplier"
+      ]
+    },
+    "OrderProducts::chooseSupplier": {
+      "service": "OrderProducts",
+      "name": "chooseSupplier",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Supplier"
+      ]
+    },
+    "OrderProducts::listAllOutOfStoreProducts": {
+      "service": "OrderProducts",
+      "name": "listAllOutOfStoreProducts",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item"
+      ]
+    },
+    "OrderProducts::makeNewOrder": {
+      "service": "OrderProducts",
+      "name": "makeNewOrder",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "OrderProduct"
+      ]
+    },
+    "OrderProducts::orderItem": {
+      "service": "OrderProducts",
+      "name": "orderItem",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item",
+        "OrderEntry"
+      ]
+    },
+    "OrderProducts::placeOrder": {
+      "service": "OrderProducts",
+      "name": "placeOrder",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "OrderEntry"
+      ]
+    },
+    "ProcessSale::endSale": {
+      "service": "ProcessSale",
+      "name": "endSale",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "SalesLineItem"
+      ]
+    },
+    "ProcessSale::enterItem": {
+      "service": "ProcessSale",
+      "name": "enterItem",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Item",
+        "SalesLineItem"
+      ]
+    },
+    "ProcessSale::makeCardPayment": {
+      "service": "ProcessSale",
+      "name": "makeCardPayment",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CardPayment"
+      ]
+    },
+    "ProcessSale::makeCashPayment": {
+      "service": "ProcessSale",
+      "name": "makeCashPayment",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CashPayment"
+      ]
+    },
+    "ProcessSale::makeNewSale": {
+      "service": "ProcessSale",
+      "name": "makeNewSale",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Sale"
+      ]
+    },
+    "ThirdPartyServices::thirdPartyCardPaymentService": {
+      "service": "ThirdPartyServices",
+      "name": "thirdPartyCardPaymentService",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    }
+  },
+  "scenario_relations": [],
+  "unsupported_scenario_relations": [],
+  "counts": {
+    "entities": 13,
+    "use_cases": 10,
+    "operations": 43,
+    "declared_operations": 43,
+    "contract_operations": 43
+  },
+  "declared_identifier_normalization_replays_exactly": false,
+  "generation_input_note": "Canonical source is the normalized model. Original generation input differs; exact declared text normalization verified. Re-evaluation does not repair possible original parser differences."
+}

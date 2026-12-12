@@ -1,0 +1,20 @@
+{
+	"mode":"jev",
+	"status":"success",
+	"policyVersion":"online-novelty-gain-history-v1",
+	"promptVersion":"novelty-gain-history-choice-v2",
+	"contextHash":"6f2f9623c671131aafe290c6a9097d5f3fb6ce3eb0006f2f461a3b0b4a5dbf04",
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/light-reading/experiment/LightReading/online-jev/guidance-jev/trials/51ce60d1c10c77c63aa16eaff8be4087e138885cae1544533b2e92254a975413/audit",
+	"observedGenerations":200,
+	"decisionCount":19,
+	"requestCount":19,
+	"fallbackCount":0,
+	"finalProbability":0.9,
+	"knownTokens":0,
+	"usageComplete":false,
+	"totalTokens":null,
+	"totalResponseMillis":14239.647668,
+	"monitoringMillis":18038.812133,
+	"controlMillis":14241.184373999999,
+	"auditMillis":73.71916800000005
+}

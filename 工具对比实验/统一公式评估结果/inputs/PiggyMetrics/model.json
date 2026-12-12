@@ -1,0 +1,493 @@
+{
+  "case": "PiggyMetrics",
+  "input_file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/input/PiggyMetrics.remodel",
+  "input_sha256": "88bcf174ce5a8d9c719dda60f8f9f3380005c52064b48bd5b213c5bb0cec7af2",
+  "native_generation_input_sha256": "88bcf174ce5a8d9c719dda60f8f9f3380005c52064b48bd5b213c5bb0cec7af2",
+  "generation_inputs_identical": true,
+  "source_snapshot": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/model-snapshot.json",
+  "source_snapshot_sha256": "7aa91617c591f467806718f5bdefaeeaf2b9d8187d1e4c21edd9fd9aab79d09a",
+  "entities": {
+    "AccountServiceAccount": {
+      "attributes": [
+        "lastSeen",
+        "name",
+        "note"
+      ],
+      "own_attributes": [
+        "lastSeen",
+        "name",
+        "note"
+      ],
+      "parent": null,
+      "references": [
+        "AccountServiceItem",
+        "AccountServiceSaving"
+      ]
+    },
+    "AccountServiceItem": {
+      "attributes": [
+        "amount",
+        "currency",
+        "icon",
+        "period",
+        "title"
+      ],
+      "own_attributes": [
+        "amount",
+        "currency",
+        "icon",
+        "period",
+        "title"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "AccountServiceSaving": {
+      "attributes": [
+        "amount",
+        "capitalization",
+        "currency",
+        "deposit",
+        "interest"
+      ],
+      "own_attributes": [
+        "amount",
+        "capitalization",
+        "currency",
+        "deposit",
+        "interest"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "AccountServiceUser": {
+      "attributes": [
+        "password",
+        "username"
+      ],
+      "own_attributes": [
+        "password",
+        "username"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "NotificationServiceNotificationSettings": {
+      "attributes": [
+        "active",
+        "frequency",
+        "lastNotified"
+      ],
+      "own_attributes": [
+        "active",
+        "frequency",
+        "lastNotified"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "NotificationServiceRecipient": {
+      "attributes": [
+        "accountName",
+        "email"
+      ],
+      "own_attributes": [
+        "accountName",
+        "email"
+      ],
+      "parent": null,
+      "references": [
+        "NotificationServiceNotificationSettings"
+      ]
+    },
+    "StatisticsServiceAccount": {
+      "attributes": [],
+      "own_attributes": [],
+      "parent": null,
+      "references": [
+        "StatisticsServiceItem",
+        "StatisticsServiceSaving"
+      ]
+    },
+    "StatisticsServiceExchangeRatesContainer": {
+      "attributes": [
+        "base",
+        "date",
+        "rates"
+      ],
+      "own_attributes": [
+        "base",
+        "date",
+        "rates"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "StatisticsServiceItem": {
+      "attributes": [
+        "amount",
+        "currency",
+        "period",
+        "title"
+      ],
+      "own_attributes": [
+        "amount",
+        "currency",
+        "period",
+        "title"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "StatisticsServiceSaving": {
+      "attributes": [
+        "amount",
+        "capitalization",
+        "currency",
+        "deposit",
+        "interest"
+      ],
+      "own_attributes": [
+        "amount",
+        "capitalization",
+        "currency",
+        "deposit",
+        "interest"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "StatisticsServiceDataPoint": {
+      "attributes": [
+        "rates",
+        "statistics"
+      ],
+      "own_attributes": [
+        "rates",
+        "statistics"
+      ],
+      "parent": null,
+      "references": [
+        "StatisticsServiceDataPointId",
+        "StatisticsServiceItemMetric"
+      ]
+    },
+    "StatisticsServiceDataPointId": {
+      "attributes": [
+        "account",
+        "date"
+      ],
+      "own_attributes": [
+        "account",
+        "date"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "StatisticsServiceItemMetric": {
+      "attributes": [
+        "amount",
+        "title"
+      ],
+      "own_attributes": [
+        "amount",
+        "title"
+      ],
+      "parent": null,
+      "references": []
+    }
+  },
+  "use_cases": {
+    "AccountServiceAccountServiceImpl": {
+      "entities": [
+        "AccountServiceAccount",
+        "AccountServiceItem",
+        "AccountServiceSaving",
+        "AccountServiceUser",
+        "StatisticsServiceAccount",
+        "StatisticsServiceDataPoint",
+        "StatisticsServiceDataPointId",
+        "StatisticsServiceExchangeRatesContainer",
+        "StatisticsServiceItem",
+        "StatisticsServiceItemMetric",
+        "StatisticsServiceSaving"
+      ],
+      "operation_ids": [
+        "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplCreate",
+        "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplFindByName",
+        "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplSaveChanges"
+      ],
+      "observed_operation_names": [
+        "AccountServiceAccountServiceImplSaveChanges",
+        "AccountServiceAccountServiceImplCreate",
+        "AccountServiceAccountServiceImplFindByName"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "AccountServiceRole"
+      ]
+    },
+    "NotificationServiceEmailServiceImpl": {
+      "entities": [
+        "NotificationServiceRecipient"
+      ],
+      "operation_ids": [
+        "NotificationServiceEmailServiceImpl::NotificationServiceEmailServiceImplSend"
+      ],
+      "observed_operation_names": [
+        "NotificationServiceEmailServiceImplSend"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "NotificationServiceRole"
+      ]
+    },
+    "NotificationServiceNotificationServiceImpl": {
+      "entities": [
+        "AccountServiceAccount",
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ],
+      "operation_ids": [
+        "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendBackupNotifications",
+        "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendRemindNotifications"
+      ],
+      "observed_operation_names": [
+        "NotificationServiceNotificationServiceImplSendRemindNotifications",
+        "NotificationServiceNotificationServiceImplSendBackupNotifications"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "NotificationServiceRole"
+      ]
+    },
+    "NotificationServiceRecipientServiceImpl": {
+      "entities": [
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ],
+      "operation_ids": [
+        "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindByAccountName",
+        "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindReadyToNotify",
+        "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplMarkNotified",
+        "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplSave"
+      ],
+      "observed_operation_names": [
+        "NotificationServiceRecipientServiceImplSave",
+        "NotificationServiceRecipientServiceImplFindByAccountName",
+        "NotificationServiceRecipientServiceImplMarkNotified",
+        "NotificationServiceRecipientServiceImplFindReadyToNotify"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "NotificationServiceRole"
+      ]
+    },
+    "StatisticsServiceExchangeRatesServiceImpl": {
+      "entities": [
+        "StatisticsServiceExchangeRatesContainer"
+      ],
+      "operation_ids": [
+        "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplConvert",
+        "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplGetCurrentRates"
+      ],
+      "observed_operation_names": [
+        "StatisticsServiceExchangeRatesServiceImplConvert",
+        "StatisticsServiceExchangeRatesServiceImplGetCurrentRates"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "StatisticsServiceRole"
+      ]
+    },
+    "StatisticsServiceStatisticsServiceImpl": {
+      "entities": [
+        "StatisticsServiceAccount",
+        "StatisticsServiceDataPoint",
+        "StatisticsServiceDataPointId",
+        "StatisticsServiceExchangeRatesContainer",
+        "StatisticsServiceItem",
+        "StatisticsServiceItemMetric",
+        "StatisticsServiceSaving"
+      ],
+      "operation_ids": [
+        "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplFindByAccountName",
+        "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplSave"
+      ],
+      "observed_operation_names": [
+        "StatisticsServiceStatisticsServiceImplFindByAccountName",
+        "StatisticsServiceStatisticsServiceImplSave"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "StatisticsServiceRole"
+      ]
+    }
+  },
+  "operations": {
+    "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplCreate": {
+      "service": "AccountServiceAccountServiceImpl",
+      "name": "AccountServiceAccountServiceImplCreate",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "AccountServiceAccount",
+        "AccountServiceSaving",
+        "AccountServiceUser"
+      ]
+    },
+    "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplFindByName": {
+      "service": "AccountServiceAccountServiceImpl",
+      "name": "AccountServiceAccountServiceImplFindByName",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "AccountServiceAccount"
+      ]
+    },
+    "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplSaveChanges": {
+      "service": "AccountServiceAccountServiceImpl",
+      "name": "AccountServiceAccountServiceImplSaveChanges",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "AccountServiceAccount",
+        "AccountServiceItem",
+        "AccountServiceSaving",
+        "StatisticsServiceAccount",
+        "StatisticsServiceDataPoint",
+        "StatisticsServiceDataPointId",
+        "StatisticsServiceExchangeRatesContainer",
+        "StatisticsServiceItem",
+        "StatisticsServiceItemMetric",
+        "StatisticsServiceSaving"
+      ]
+    },
+    "NotificationServiceEmailServiceImpl::NotificationServiceEmailServiceImplSend": {
+      "service": "NotificationServiceEmailServiceImpl",
+      "name": "NotificationServiceEmailServiceImplSend",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "NotificationServiceRecipient"
+      ]
+    },
+    "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendBackupNotifications": {
+      "service": "NotificationServiceNotificationServiceImpl",
+      "name": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "AccountServiceAccount",
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ]
+    },
+    "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendRemindNotifications": {
+      "service": "NotificationServiceNotificationServiceImpl",
+      "name": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ]
+    },
+    "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindByAccountName": {
+      "service": "NotificationServiceRecipientServiceImpl",
+      "name": "NotificationServiceRecipientServiceImplFindByAccountName",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "NotificationServiceRecipient"
+      ]
+    },
+    "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindReadyToNotify": {
+      "service": "NotificationServiceRecipientServiceImpl",
+      "name": "NotificationServiceRecipientServiceImplFindReadyToNotify",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "NotificationServiceRecipient"
+      ]
+    },
+    "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplMarkNotified": {
+      "service": "NotificationServiceRecipientServiceImpl",
+      "name": "NotificationServiceRecipientServiceImplMarkNotified",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ]
+    },
+    "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplSave": {
+      "service": "NotificationServiceRecipientServiceImpl",
+      "name": "NotificationServiceRecipientServiceImplSave",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "NotificationServiceNotificationSettings",
+        "NotificationServiceRecipient"
+      ]
+    },
+    "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplConvert": {
+      "service": "StatisticsServiceExchangeRatesServiceImpl",
+      "name": "StatisticsServiceExchangeRatesServiceImplConvert",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "StatisticsServiceExchangeRatesContainer"
+      ]
+    },
+    "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplGetCurrentRates": {
+      "service": "StatisticsServiceExchangeRatesServiceImpl",
+      "name": "StatisticsServiceExchangeRatesServiceImplGetCurrentRates",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "StatisticsServiceExchangeRatesContainer"
+      ]
+    },
+    "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplFindByAccountName": {
+      "service": "StatisticsServiceStatisticsServiceImpl",
+      "name": "StatisticsServiceStatisticsServiceImplFindByAccountName",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "StatisticsServiceDataPoint",
+        "StatisticsServiceDataPointId"
+      ]
+    },
+    "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplSave": {
+      "service": "StatisticsServiceStatisticsServiceImpl",
+      "name": "StatisticsServiceStatisticsServiceImplSave",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "StatisticsServiceAccount",
+        "StatisticsServiceDataPoint",
+        "StatisticsServiceDataPointId",
+        "StatisticsServiceExchangeRatesContainer",
+        "StatisticsServiceItem",
+        "StatisticsServiceItemMetric",
+        "StatisticsServiceSaving"
+      ]
+    }
+  },
+  "scenario_relations": [],
+  "unsupported_scenario_relations": [],
+  "counts": {
+    "entities": 13,
+    "use_cases": 6,
+    "operations": 14,
+    "declared_operations": 14,
+    "contract_operations": 14
+  }
+}

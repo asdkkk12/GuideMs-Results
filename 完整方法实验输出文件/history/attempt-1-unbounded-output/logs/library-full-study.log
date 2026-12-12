@@ -1,0 +1,11 @@
+START calibrate
+DONE calibrate
+START select
+Traceback (most recent call last):
+  File "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/scripts/run-guidance-study.py", line 158, in <module>
+    main()
+  File "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/scripts/run-guidance-study.py", line 108, in main
+    command('select',cli+['select',str(config_path),'--system',case])
+  File "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/scripts/run-guidance-study.py", line 90, in command
+    raise RuntimeError(name+' failed: '+str(log))
+RuntimeError: select failed: /Users/yuanyaowu/Desktop/新实验/library/logs/select.log

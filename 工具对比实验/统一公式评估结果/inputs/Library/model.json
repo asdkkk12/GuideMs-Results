@@ -1,0 +1,985 @@
+{
+  "case": "Library",
+  "input_file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Library/input/library.remodel",
+  "input_sha256": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79",
+  "native_generation_input_sha256": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79",
+  "generation_inputs_identical": true,
+  "source_snapshot": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Library/UnifyMS_LLM_JEV_loss05_isolated0_10seeds_20261110/model-snapshot.json",
+  "source_snapshot_sha256": "56232c31136c06c815736bbfdf7c3cc1387719cf16465cfed22ac51d7bb25983",
+  "entities": {
+    "User": {
+      "attributes": [
+        "BorrowStatus",
+        "Email",
+        "Faculty",
+        "LoanedNumber",
+        "Name",
+        "OverDueFee",
+        "Password",
+        "Sex",
+        "SuspensionDays",
+        "UserID"
+      ],
+      "own_attributes": [
+        "BorrowStatus",
+        "Email",
+        "Faculty",
+        "LoanedNumber",
+        "Name",
+        "OverDueFee",
+        "Password",
+        "Sex",
+        "SuspensionDays",
+        "UserID"
+      ],
+      "parent": null,
+      "references": [
+        "Loan",
+        "RecommendBook",
+        "Reserve"
+      ]
+    },
+    "Student": {
+      "attributes": [
+        "BorrowStatus",
+        "Email",
+        "Faculty",
+        "LoanedNumber",
+        "Major",
+        "Name",
+        "OverDueFee",
+        "Password",
+        "Programme",
+        "RegistrationStatus",
+        "Sex",
+        "SuspensionDays",
+        "UserID"
+      ],
+      "own_attributes": [
+        "Major",
+        "Programme",
+        "RegistrationStatus"
+      ],
+      "parent": "User",
+      "references": [
+        "User"
+      ]
+    },
+    "Faculty": {
+      "attributes": [
+        "BorrowStatus",
+        "Email",
+        "Faculty",
+        "LoanedNumber",
+        "Name",
+        "OverDueFee",
+        "Password",
+        "Position",
+        "Sex",
+        "Status",
+        "SuspensionDays",
+        "UserID"
+      ],
+      "own_attributes": [
+        "Position",
+        "Status"
+      ],
+      "parent": "User",
+      "references": [
+        "User"
+      ]
+    },
+    "Book": {
+      "attributes": [
+        "Author",
+        "CallNo",
+        "CopyNum",
+        "Description",
+        "Edition",
+        "ISBn",
+        "Publisher",
+        "Title"
+      ],
+      "own_attributes": [
+        "Author",
+        "CallNo",
+        "CopyNum",
+        "Description",
+        "Edition",
+        "ISBn",
+        "Publisher",
+        "Title"
+      ],
+      "parent": null,
+      "references": [
+        "BookCopy",
+        "Subject"
+      ]
+    },
+    "Subject": {
+      "attributes": [
+        "Name"
+      ],
+      "own_attributes": [
+        "Name"
+      ],
+      "parent": null,
+      "references": [
+        "Subject"
+      ]
+    },
+    "BookCopy": {
+      "attributes": [
+        "Barcode",
+        "IsReserved",
+        "Location",
+        "Status"
+      ],
+      "own_attributes": [
+        "Barcode",
+        "IsReserved",
+        "Location",
+        "Status"
+      ],
+      "parent": null,
+      "references": [
+        "Book",
+        "Loan",
+        "Reserve"
+      ]
+    },
+    "Loan": {
+      "attributes": [
+        "DueDate",
+        "IsReturned",
+        "LoanDate",
+        "OverDue10Days",
+        "OverDue17Days",
+        "OverDue31Days",
+        "OverDue3Days",
+        "OverDueFee",
+        "RenewDate",
+        "RenewedTimes",
+        "ReturnDate"
+      ],
+      "own_attributes": [
+        "DueDate",
+        "IsReturned",
+        "LoanDate",
+        "OverDue10Days",
+        "OverDue17Days",
+        "OverDue31Days",
+        "OverDue3Days",
+        "OverDueFee",
+        "RenewDate",
+        "RenewedTimes",
+        "ReturnDate"
+      ],
+      "parent": null,
+      "references": [
+        "BookCopy",
+        "Librarian",
+        "User"
+      ]
+    },
+    "Reserve": {
+      "attributes": [
+        "IsReserveClosed",
+        "ReserveDate"
+      ],
+      "own_attributes": [
+        "IsReserveClosed",
+        "ReserveDate"
+      ],
+      "parent": null,
+      "references": [
+        "BookCopy",
+        "User"
+      ]
+    },
+    "RecommendBook": {
+      "attributes": [
+        "Author",
+        "CallNo",
+        "CopyNum",
+        "Description",
+        "Edition",
+        "ISBn",
+        "Publisher",
+        "RecommendDate",
+        "Title"
+      ],
+      "own_attributes": [
+        "RecommendDate"
+      ],
+      "parent": "Book",
+      "references": [
+        "Book",
+        "User"
+      ]
+    },
+    "Administrator": {
+      "attributes": [
+        "AdminID",
+        "Password",
+        "UserName"
+      ],
+      "own_attributes": [
+        "AdminID",
+        "Password",
+        "UserName"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "Librarian": {
+      "attributes": [
+        "LibrarianID",
+        "Name",
+        "Password"
+      ],
+      "own_attributes": [
+        "LibrarianID",
+        "Name",
+        "Password"
+      ],
+      "parent": null,
+      "references": []
+    }
+  },
+  "use_cases": {
+    "searchBook": {
+      "entities": [
+        "Book",
+        "BookCopy",
+        "Subject"
+      ],
+      "operation_ids": [
+        "SearchBook::searchBookByAuthor",
+        "SearchBook::searchBookByBarCode",
+        "SearchBook::searchBookByISBN",
+        "SearchBook::searchBookBySubject",
+        "SearchBook::searchBookByTitle"
+      ],
+      "observed_operation_names": [
+        "searchBookByAuthor",
+        "searchBookByTitle",
+        "searchBookByISBN",
+        "searchBookBySubject",
+        "searchBookByBarCode"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Faculty",
+        "Student",
+        "User"
+      ]
+    },
+    "listBookHistory": {
+      "entities": [
+        "Loan",
+        "RecommendBook",
+        "Reserve",
+        "User"
+      ],
+      "operation_ids": [
+        "ListBookHistory::listBorrowHistory",
+        "ListBookHistory::listHodingBook",
+        "ListBookHistory::listOverDueBook",
+        "ListBookHistory::listRecommendBook",
+        "ListBookHistory::listReservationBook"
+      ],
+      "observed_operation_names": [
+        "listReservationBook",
+        "listRecommendBook",
+        "listBorrowHistory",
+        "listHodingBook",
+        "listOverDueBook"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Faculty",
+        "Student",
+        "User"
+      ]
+    },
+    "makeReservation": {
+      "entities": [
+        "BookCopy",
+        "Reserve",
+        "User"
+      ],
+      "operation_ids": [
+        "LibraryManagementSystem::makeReservation"
+      ],
+      "observed_operation_names": [
+        "makeReservation"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Faculty",
+        "Student",
+        "User"
+      ]
+    },
+    "recommendBook": {
+      "entities": [
+        "RecommendBook",
+        "User"
+      ],
+      "operation_ids": [
+        "LibraryManagementSystem::recommendBook"
+      ],
+      "observed_operation_names": [
+        "recommendBook"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Faculty",
+        "Student",
+        "User"
+      ]
+    },
+    "cancelReservation": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Faculty",
+        "Student",
+        "User"
+      ]
+    },
+    "listRecommendBook": {
+      "entities": [
+        "RecommendBook",
+        "User"
+      ],
+      "operation_ids": [
+        "ListBookHistory::listRecommendBook"
+      ],
+      "observed_operation_names": [
+        "listRecommendBook"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Administrator"
+      ]
+    },
+    "borrowBook": {
+      "entities": [
+        "BookCopy",
+        "Faculty",
+        "Loan",
+        "Reserve",
+        "Student",
+        "User"
+      ],
+      "operation_ids": [
+        "LibraryManagementSystem::borrowBook"
+      ],
+      "observed_operation_names": [
+        "borrowBook"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Librarian"
+      ]
+    },
+    "renewBook": {
+      "entities": [
+        "BookCopy",
+        "Faculty",
+        "Loan",
+        "Student",
+        "User"
+      ],
+      "operation_ids": [
+        "LibraryManagementSystem::renewBook"
+      ],
+      "observed_operation_names": [
+        "renewBook"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Librarian"
+      ]
+    },
+    "payOverDueFee": {
+      "entities": [
+        "Loan",
+        "User"
+      ],
+      "operation_ids": [
+        "LibraryManagementSystem::payOverDueFee"
+      ],
+      "observed_operation_names": [
+        "payOverDueFee"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Librarian"
+      ]
+    },
+    "returnBook": {
+      "entities": [
+        "BookCopy",
+        "Loan",
+        "Reserve"
+      ],
+      "operation_ids": [
+        "LibraryManagementSystem::returnBook"
+      ],
+      "observed_operation_names": [
+        "returnBook"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Librarian"
+      ]
+    },
+    "checkOverDueandComputeOverDueFee": {
+      "entities": [
+        "Loan"
+      ],
+      "operation_ids": [
+        "LibraryManagementSystem::checkOverDueandComputeOverDueFee"
+      ],
+      "observed_operation_names": [
+        "checkOverDueandComputeOverDueFee"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Scheduler"
+      ]
+    },
+    "dueSoonNotification": {
+      "entities": [
+        "Loan",
+        "User"
+      ],
+      "operation_ids": [
+        "LibraryManagementSystem::dueSoonNotification"
+      ],
+      "observed_operation_names": [
+        "dueSoonNotification"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Scheduler"
+      ]
+    },
+    "countDownSuspensionDay": {
+      "entities": [
+        "User"
+      ],
+      "operation_ids": [
+        "LibraryManagementSystem::countDownSuspensionDay"
+      ],
+      "observed_operation_names": [
+        "countDownSuspensionDay"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Scheduler"
+      ]
+    },
+    "sendNotificationEmail": {
+      "entities": [],
+      "operation_ids": [
+        "ThirdPartServices::sendNotificationEmail"
+      ],
+      "observed_operation_names": [
+        "sendNotificationEmail"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ThirdPartSystem"
+      ]
+    }
+  },
+  "operations": {
+    "LibraryManagementSystem::addBookCopy": {
+      "service": "LibraryManagementSystem",
+      "name": "addBookCopy",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "LibraryManagementSystem::borrowBook": {
+      "service": "LibraryManagementSystem",
+      "name": "borrowBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "BookCopy",
+        "Faculty",
+        "Loan",
+        "Reserve",
+        "Student",
+        "User"
+      ]
+    },
+    "LibraryManagementSystem::cannelReservation": {
+      "service": "LibraryManagementSystem",
+      "name": "cannelReservation",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "BookCopy",
+        "Reserve",
+        "User"
+      ]
+    },
+    "LibraryManagementSystem::checkOverDueandComputeOverDueFee": {
+      "service": "LibraryManagementSystem",
+      "name": "checkOverDueandComputeOverDueFee",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan"
+      ]
+    },
+    "LibraryManagementSystem::countDownSuspensionDay": {
+      "service": "LibraryManagementSystem",
+      "name": "countDownSuspensionDay",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "User"
+      ]
+    },
+    "LibraryManagementSystem::deleteBookCopy": {
+      "service": "LibraryManagementSystem",
+      "name": "deleteBookCopy",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "LibraryManagementSystem::dueSoonNotification": {
+      "service": "LibraryManagementSystem",
+      "name": "dueSoonNotification",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan",
+        "User"
+      ]
+    },
+    "LibraryManagementSystem::makeReservation": {
+      "service": "LibraryManagementSystem",
+      "name": "makeReservation",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "BookCopy",
+        "Reserve",
+        "User"
+      ]
+    },
+    "LibraryManagementSystem::payOverDueFee": {
+      "service": "LibraryManagementSystem",
+      "name": "payOverDueFee",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan",
+        "User"
+      ]
+    },
+    "LibraryManagementSystem::queryBookCopy": {
+      "service": "LibraryManagementSystem",
+      "name": "queryBookCopy",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "LibraryManagementSystem::recommendBook": {
+      "service": "LibraryManagementSystem",
+      "name": "recommendBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "RecommendBook",
+        "User"
+      ]
+    },
+    "LibraryManagementSystem::renewBook": {
+      "service": "LibraryManagementSystem",
+      "name": "renewBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "BookCopy",
+        "Faculty",
+        "Loan",
+        "Student",
+        "User"
+      ]
+    },
+    "LibraryManagementSystem::returnBook": {
+      "service": "LibraryManagementSystem",
+      "name": "returnBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "BookCopy",
+        "Loan",
+        "Reserve"
+      ]
+    },
+    "ListBookHistory::listBorrowHistory": {
+      "service": "ListBookHistory",
+      "name": "listBorrowHistory",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan",
+        "User"
+      ]
+    },
+    "ListBookHistory::listHodingBook": {
+      "service": "ListBookHistory",
+      "name": "listHodingBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan",
+        "User"
+      ]
+    },
+    "ListBookHistory::listOverDueBook": {
+      "service": "ListBookHistory",
+      "name": "listOverDueBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan",
+        "User"
+      ]
+    },
+    "ListBookHistory::listRecommendBook": {
+      "service": "ListBookHistory",
+      "name": "listRecommendBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "RecommendBook",
+        "User"
+      ]
+    },
+    "ListBookHistory::listReservationBook": {
+      "service": "ListBookHistory",
+      "name": "listReservationBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Reserve",
+        "User"
+      ]
+    },
+    "ManageBookCRUDService::createBook": {
+      "service": "ManageBookCRUDService",
+      "name": "createBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "ManageBookCRUDService::deleteBook": {
+      "service": "ManageBookCRUDService",
+      "name": "deleteBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "ManageBookCRUDService::modifyBook": {
+      "service": "ManageBookCRUDService",
+      "name": "modifyBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "ManageBookCRUDService::queryBook": {
+      "service": "ManageBookCRUDService",
+      "name": "queryBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "ManageBookCopyCRUDService::addBookCopy": {
+      "service": "ManageBookCopyCRUDService",
+      "name": "addBookCopy",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "BookCopy"
+      ]
+    },
+    "ManageBookCopyCRUDService::deleteBookCopy": {
+      "service": "ManageBookCopyCRUDService",
+      "name": "deleteBookCopy",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "BookCopy"
+      ]
+    },
+    "ManageBookCopyCRUDService::modifyBookCopy": {
+      "service": "ManageBookCopyCRUDService",
+      "name": "modifyBookCopy",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "BookCopy"
+      ]
+    },
+    "ManageBookCopyCRUDService::queryBookCopy": {
+      "service": "ManageBookCopyCRUDService",
+      "name": "queryBookCopy",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "BookCopy"
+      ]
+    },
+    "ManageLibrarianCRUDService::createLibrarian": {
+      "service": "ManageLibrarianCRUDService",
+      "name": "createLibrarian",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Librarian"
+      ]
+    },
+    "ManageLibrarianCRUDService::deleteLibrarian": {
+      "service": "ManageLibrarianCRUDService",
+      "name": "deleteLibrarian",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Librarian"
+      ]
+    },
+    "ManageLibrarianCRUDService::modifyLibrarian": {
+      "service": "ManageLibrarianCRUDService",
+      "name": "modifyLibrarian",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Librarian"
+      ]
+    },
+    "ManageLibrarianCRUDService::queryLibrarian": {
+      "service": "ManageLibrarianCRUDService",
+      "name": "queryLibrarian",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Librarian"
+      ]
+    },
+    "ManageSubjectCRUDService::createSubject": {
+      "service": "ManageSubjectCRUDService",
+      "name": "createSubject",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Subject"
+      ]
+    },
+    "ManageSubjectCRUDService::deleteSubject": {
+      "service": "ManageSubjectCRUDService",
+      "name": "deleteSubject",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Subject"
+      ]
+    },
+    "ManageSubjectCRUDService::modifySubject": {
+      "service": "ManageSubjectCRUDService",
+      "name": "modifySubject",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Subject"
+      ]
+    },
+    "ManageSubjectCRUDService::querySubject": {
+      "service": "ManageSubjectCRUDService",
+      "name": "querySubject",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Subject"
+      ]
+    },
+    "ManageUserCRUDService::createFaculty": {
+      "service": "ManageUserCRUDService",
+      "name": "createFaculty",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Faculty",
+        "User"
+      ]
+    },
+    "ManageUserCRUDService::createStudent": {
+      "service": "ManageUserCRUDService",
+      "name": "createStudent",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Faculty",
+        "Student",
+        "User"
+      ]
+    },
+    "ManageUserCRUDService::createUser": {
+      "service": "ManageUserCRUDService",
+      "name": "createUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Faculty",
+        "User"
+      ]
+    },
+    "ManageUserCRUDService::deleteUser": {
+      "service": "ManageUserCRUDService",
+      "name": "deleteUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "User"
+      ]
+    },
+    "ManageUserCRUDService::modifyFaculty": {
+      "service": "ManageUserCRUDService",
+      "name": "modifyFaculty",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Faculty"
+      ]
+    },
+    "ManageUserCRUDService::modifyStudent": {
+      "service": "ManageUserCRUDService",
+      "name": "modifyStudent",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Faculty",
+        "Student"
+      ]
+    },
+    "ManageUserCRUDService::modifyUser": {
+      "service": "ManageUserCRUDService",
+      "name": "modifyUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Faculty",
+        "User"
+      ]
+    },
+    "ManageUserCRUDService::queryUser": {
+      "service": "ManageUserCRUDService",
+      "name": "queryUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "User"
+      ]
+    },
+    "SearchBook::searchBookByAuthor": {
+      "service": "SearchBook",
+      "name": "searchBookByAuthor",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "SearchBook::searchBookByBarCode": {
+      "service": "SearchBook",
+      "name": "searchBookByBarCode",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "BookCopy"
+      ]
+    },
+    "SearchBook::searchBookByISBN": {
+      "service": "SearchBook",
+      "name": "searchBookByISBN",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "SearchBook::searchBookBySubject": {
+      "service": "SearchBook",
+      "name": "searchBookBySubject",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "Subject"
+      ]
+    },
+    "SearchBook::searchBookByTitle": {
+      "service": "SearchBook",
+      "name": "searchBookByTitle",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "ThirdPartServices::sendNotificationEmail": {
+      "service": "ThirdPartServices",
+      "name": "sendNotificationEmail",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    }
+  },
+  "scenario_relations": [],
+  "unsupported_scenario_relations": [],
+  "counts": {
+    "entities": 11,
+    "use_cases": 14,
+    "operations": 48,
+    "declared_operations": 48,
+    "contract_operations": 45
+  }
+}

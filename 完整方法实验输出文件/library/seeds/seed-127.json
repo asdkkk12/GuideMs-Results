@@ -1,0 +1,111 @@
+{
+  "id": "127",
+  "seed": 127,
+  "variant": "127",
+  "solution": {
+    "chromosome": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "metrics": [
+      -0.0,
+      0.1146,
+      0.0209,
+      1.0,
+      0.2309
+    ],
+    "objectives": [
+      0.0,
+      0.1146,
+      0.0209,
+      0.0,
+      0.2309
+    ],
+    "serviceCount": 2,
+    "services": [
+      {
+        "id": 0,
+        "useCases": [
+          "searchBook",
+          "listBookHistory",
+          "makeReservation",
+          "recommendBook",
+          "cancelReservation",
+          "listRecommendBook",
+          "borrowBook",
+          "renewBook",
+          "payOverDueFee",
+          "returnBook",
+          "checkOverDueandComputeOverDueFee",
+          "dueSoonNotification",
+          "countDownSuspensionDay"
+        ],
+        "entities": [
+          "User",
+          "Student",
+          "Faculty",
+          "Book",
+          "Subject",
+          "BookCopy",
+          "Loan",
+          "Reserve",
+          "RecommendBook",
+          "Administrator",
+          "Librarian"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": []
+      },
+      {
+        "id": 1,
+        "useCases": [
+          "sendNotificationEmail"
+        ],
+        "entities": [],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": []
+      }
+    ],
+    "valid": true
+  },
+  "rawPaperMetrics": [
+    0.0,
+    0.11462208151958841,
+    0.020881542699724517,
+    1.0,
+    0.23087820751418883
+  ],
+  "geneValidity": true,
+  "forcedEntityGroupsValid": true,
+
+  "reportedMetrics": {
+    "IFN": -0.0,
+    "CHD": 0.1146,
+    "CMQ": 0.0209,
+    "Instability": 1.0,
+    "UCM": 0.2309
+  }
+}

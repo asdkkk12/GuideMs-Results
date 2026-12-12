@@ -1,0 +1,14 @@
+{
+  "status": "filtered",
+  "case": "piggyMetrics",
+  "formalRuns": 40,
+  "calibrationRuns": 4,
+  "independentlyReevaluated": 40,
+  "EDRecomputed": 40,
+  "maskSnapshotsChecked": 40,
+  "meanAndStdChecks": 28,
+  "rankingChecks": 6,
+  "pairedSeedsChecked": true,
+  "inputUnchanged": true,
+  "resultDependentRetries": false
+}

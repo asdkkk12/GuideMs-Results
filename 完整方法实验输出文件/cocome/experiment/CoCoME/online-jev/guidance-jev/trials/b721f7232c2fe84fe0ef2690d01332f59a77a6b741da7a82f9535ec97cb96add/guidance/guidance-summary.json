@@ -1,0 +1,30 @@
+{
+	"version":"nominal-10gen-llm-consistency-batch-v1",
+	"mode":"jev",
+	"contextHash":"dfbfbb5fc7c5b4de3494005ee24c4f2b6111d63052f7ef006410ac26c8ac3667",
+	"windowCount":19,
+	"candidateEvaluations":87,
+	"guidanceMillis":816359.3575820001,
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/cocome/experiment/CoCoME/online-jev/guidance-jev/trials/b721f7232c2fe84fe0ef2690d01332f59a77a6b741da7a82f9535ec97cb96add/guidance",
+	"llm":{
+		"requestCount":73,
+		"failureCount":2,
+		"localBudgetRejectedCount":0,
+		"knownTokens":387235,
+		"usageComplete":false,
+		"responseMillis":810867.6527429997,
+		"totalTokens":null
+	},
+	"jev":{
+		"requestCount":7,
+		"failureCount":0,
+		"localBudgetRejectedCount":0,
+		"knownTokens":0,
+		"usageComplete":false,
+		"responseMillis":5178.2244980000005,
+		"totalTokens":null
+	},
+	"selectedCount":2,
+	"retainedCount":2,
+	"retentionRate":1.0
+}

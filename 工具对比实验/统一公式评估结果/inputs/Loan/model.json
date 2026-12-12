@@ -1,0 +1,682 @@
+{
+  "case": "Loan",
+  "input_file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Loan/input/loan.remodel",
+  "input_sha256": "e666fbd5bb2b797d77a1bbdcc6731e1caf0dd99ed28dc3e29c5f79877ba563fa",
+  "native_generation_input_sha256": "e666fbd5bb2b797d77a1bbdcc6731e1caf0dd99ed28dc3e29c5f79877ba563fa",
+  "generation_inputs_identical": true,
+  "source_snapshot": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Loan/unifyms/model-snapshot.json",
+  "source_snapshot_sha256": "59957ffbaf2c4bc81ea8b909bae510d536dc3c0c40a975b49cf01b394649610b",
+  "entities": {
+    "LoanRequest": {
+      "attributes": [
+        "CheckingAccountNumber",
+        "CreditReferences",
+        "CreditScore",
+        "Email",
+        "Income",
+        "LoanAmount",
+        "LoanPurpose",
+        "Name",
+        "PhoneNumber",
+        "PostalAddress",
+        "RequestID",
+        "SecurityNumber",
+        "Status",
+        "WorkReferences",
+        "ZipCode"
+      ],
+      "own_attributes": [
+        "CheckingAccountNumber",
+        "CreditReferences",
+        "CreditScore",
+        "Email",
+        "Income",
+        "LoanAmount",
+        "LoanPurpose",
+        "Name",
+        "PhoneNumber",
+        "PostalAddress",
+        "RequestID",
+        "SecurityNumber",
+        "Status",
+        "WorkReferences",
+        "ZipCode"
+      ],
+      "parent": null,
+      "references": [
+        "ApprovalLetter",
+        "CheckingAccount",
+        "CreditHistory",
+        "Loan",
+        "LoanAgreement",
+        "LoanTerm"
+      ]
+    },
+    "Loan": {
+      "attributes": [
+        "CurrentOverDueDate",
+        "EndDate",
+        "IsPaidinFull",
+        "LoanID",
+        "RePaymentDays",
+        "RemainAmountToPay",
+        "RepaymentAmount",
+        "StartDate",
+        "Status"
+      ],
+      "own_attributes": [
+        "CurrentOverDueDate",
+        "EndDate",
+        "IsPaidinFull",
+        "LoanID",
+        "RePaymentDays",
+        "RemainAmountToPay",
+        "RepaymentAmount",
+        "StartDate",
+        "Status"
+      ],
+      "parent": null,
+      "references": [
+        "LoanAccount",
+        "LoanRequest"
+      ]
+    },
+    "LoanTerm": {
+      "attributes": [
+        "Content",
+        "ItemID"
+      ],
+      "own_attributes": [
+        "Content",
+        "ItemID"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "CheckingAccount": {
+      "attributes": [
+        "Balance",
+        "Status"
+      ],
+      "own_attributes": [
+        "Balance",
+        "Status"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "CreditHistory": {
+      "attributes": [
+        "BadDebits",
+        "OutstandingDebt"
+      ],
+      "own_attributes": [
+        "BadDebits",
+        "OutstandingDebt"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "LoanAccount": {
+      "attributes": [
+        "Balance",
+        "LoanAccountID",
+        "Status"
+      ],
+      "own_attributes": [
+        "Balance",
+        "LoanAccountID",
+        "Status"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "ApprovalLetter": {
+      "attributes": [
+        "Content"
+      ],
+      "own_attributes": [
+        "Content"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "LoanAgreement": {
+      "attributes": [
+        "Content"
+      ],
+      "own_attributes": [
+        "Content"
+      ],
+      "parent": null,
+      "references": []
+    }
+  },
+  "use_cases": {
+    "evaluateLoanRequest": {
+      "entities": [
+        "LoanRequest",
+        "LoanTerm"
+      ],
+      "operation_ids": [
+        "EvaluateLoanRequest::addLoanTerm",
+        "EvaluateLoanRequest::approveLoanRequest",
+        "EvaluateLoanRequest::checkCreditHistory",
+        "EvaluateLoanRequest::chooseOneForReview",
+        "EvaluateLoanRequest::listAvaiableLoanTerm",
+        "EvaluateLoanRequest::listTenLoanRequest",
+        "EvaluateLoanRequest::reviewCheckingAccount"
+      ],
+      "observed_operation_names": [
+        "addLoanTerm",
+        "approveLoanRequest",
+        "chooseOneForReview",
+        "checkCreditHistory",
+        "listTenLoanRequest",
+        "listAvaiableLoanTerm",
+        "reviewCheckingAccount"
+      ],
+      "access_issues": [],
+      "related_service": "EvaluateLoanRequest",
+      "actors": [
+        "LoanOfficer"
+      ]
+    },
+    "manageLoanTerm": {
+      "entities": [
+        "LoanTerm"
+      ],
+      "operation_ids": [
+        "ManageLoanTermCRUDService::createLoanTerm",
+        "ManageLoanTermCRUDService::deleteLoanTerm",
+        "ManageLoanTermCRUDService::modifyLoanTerm",
+        "ManageLoanTermCRUDService::queryLoanTerm"
+      ],
+      "observed_operation_names": [
+        "queryLoanTerm",
+        "createLoanTerm",
+        "modifyLoanTerm",
+        "deleteLoanTerm"
+      ],
+      "access_issues": [],
+      "related_service": "ManageLoanTermCRUDService",
+      "actors": [
+        "LoanOfficer"
+      ]
+    },
+    "enterValidatedCreditReferences": {
+      "entities": [
+        "LoanRequest"
+      ],
+      "operation_ids": [
+        "EnterValidatedCreditReferences::chooseLoanRequest",
+        "EnterValidatedCreditReferences::listSubmitedLoanRequest",
+        "EnterValidatedCreditReferences::markRequestValid"
+      ],
+      "observed_operation_names": [
+        "markRequestValid",
+        "listSubmitedLoanRequest",
+        "chooseLoanRequest"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "LoanAssistant"
+      ]
+    },
+    "generateLoanLetterAndAgreement": {
+      "entities": [
+        "ApprovalLetter",
+        "Loan",
+        "LoanAgreement",
+        "LoanRequest"
+      ],
+      "operation_ids": [
+        "GenerateLoanLetterAndAgreement::emailToAppliant",
+        "GenerateLoanLetterAndAgreement::generateLoanAgreement",
+        "GenerateLoanLetterAndAgreement::genereateApprovalLetter",
+        "GenerateLoanLetterAndAgreement::listApprovalRequest",
+        "GenerateLoanLetterAndAgreement::printLoanAgreement"
+      ],
+      "observed_operation_names": [
+        "generateLoanAgreement",
+        "emailToAppliant",
+        "printLoanAgreement",
+        "listApprovalRequest",
+        "genereateApprovalLetter"
+      ],
+      "access_issues": [],
+      "related_service": "GenerateLoanLetterAndAgreement",
+      "actors": [
+        "LoanClerk"
+      ]
+    },
+    "bookNewLoan": {
+      "entities": [
+        "Loan",
+        "LoanAccount",
+        "LoanRequest"
+      ],
+      "operation_ids": [
+        "LoanProcessingSystemSystem::bookNewLoan"
+      ],
+      "observed_operation_names": [
+        "bookNewLoan"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "LoanClerk"
+      ]
+    },
+    "loanPayment": {
+      "entities": [
+        "Loan"
+      ],
+      "operation_ids": [
+        "LoanProcessingSystemSystem::loanPayment"
+      ],
+      "observed_operation_names": [
+        "loanPayment"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "LoanClerk"
+      ]
+    },
+    "closeOutLoan": {
+      "entities": [
+        "Loan"
+      ],
+      "operation_ids": [
+        "LoanProcessingSystemSystem::closeOutLoan"
+      ],
+      "observed_operation_names": [
+        "closeOutLoan"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "LoanClerk"
+      ]
+    },
+    "generateStandardPaymentNotice": {
+      "entities": [
+        "Loan"
+      ],
+      "operation_ids": [
+        "LoanProcessingSystemSystem::generateStandardPaymentNotice"
+      ],
+      "observed_operation_names": [
+        "generateStandardPaymentNotice"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Scheduler"
+      ]
+    },
+    "generateLateNotice": {
+      "entities": [
+        "Loan"
+      ],
+      "operation_ids": [
+        "LoanProcessingSystemSystem::generateLateNotice"
+      ],
+      "observed_operation_names": [
+        "generateLateNotice"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Scheduler"
+      ]
+    },
+    "submitLoanRequest": {
+      "entities": [
+        "CheckingAccount",
+        "CreditHistory",
+        "LoanRequest"
+      ],
+      "operation_ids": [
+        "SubmitLoanRequest::accountStatusRequest",
+        "SubmitLoanRequest::calculateScore",
+        "SubmitLoanRequest::creditRequest",
+        "SubmitLoanRequest::enterLoanInformation"
+      ],
+      "observed_operation_names": [
+        "creditRequest",
+        "accountStatusRequest",
+        "calculateScore",
+        "enterLoanInformation"
+      ],
+      "access_issues": [],
+      "related_service": "SubmitLoanRequest",
+      "actors": [
+        "Applicant"
+      ]
+    }
+  },
+  "operations": {
+    "EnterValidatedCreditReferences::chooseLoanRequest": {
+      "service": "EnterValidatedCreditReferences",
+      "name": "chooseLoanRequest",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "EnterValidatedCreditReferences::listSubmitedLoanRequest": {
+      "service": "EnterValidatedCreditReferences",
+      "name": "listSubmitedLoanRequest",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "EnterValidatedCreditReferences::markRequestValid": {
+      "service": "EnterValidatedCreditReferences",
+      "name": "markRequestValid",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "EvaluateLoanRequest::addLoanTerm": {
+      "service": "EvaluateLoanRequest",
+      "name": "addLoanTerm",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest",
+        "LoanTerm"
+      ]
+    },
+    "EvaluateLoanRequest::approveLoanRequest": {
+      "service": "EvaluateLoanRequest",
+      "name": "approveLoanRequest",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "EvaluateLoanRequest::checkCreditHistory": {
+      "service": "EvaluateLoanRequest",
+      "name": "checkCreditHistory",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "EvaluateLoanRequest::chooseOneForReview": {
+      "service": "EvaluateLoanRequest",
+      "name": "chooseOneForReview",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "EvaluateLoanRequest::listAvaiableLoanTerm": {
+      "service": "EvaluateLoanRequest",
+      "name": "listAvaiableLoanTerm",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanTerm"
+      ]
+    },
+    "EvaluateLoanRequest::listTenLoanRequest": {
+      "service": "EvaluateLoanRequest",
+      "name": "listTenLoanRequest",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "EvaluateLoanRequest::reviewCheckingAccount": {
+      "service": "EvaluateLoanRequest",
+      "name": "reviewCheckingAccount",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "GenerateLoanLetterAndAgreement::emailToAppliant": {
+      "service": "GenerateLoanLetterAndAgreement",
+      "name": "emailToAppliant",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan",
+        "LoanRequest"
+      ]
+    },
+    "GenerateLoanLetterAndAgreement::generateLoanAgreement": {
+      "service": "GenerateLoanLetterAndAgreement",
+      "name": "generateLoanAgreement",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan",
+        "LoanAgreement",
+        "LoanRequest"
+      ]
+    },
+    "GenerateLoanLetterAndAgreement::genereateApprovalLetter": {
+      "service": "GenerateLoanLetterAndAgreement",
+      "name": "genereateApprovalLetter",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "ApprovalLetter",
+        "LoanRequest"
+      ]
+    },
+    "GenerateLoanLetterAndAgreement::listApprovalRequest": {
+      "service": "GenerateLoanLetterAndAgreement",
+      "name": "listApprovalRequest",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "GenerateLoanLetterAndAgreement::printLoanAgreement": {
+      "service": "GenerateLoanLetterAndAgreement",
+      "name": "printLoanAgreement",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "LoanProcessingSystemSystem::bookNewLoan": {
+      "service": "LoanProcessingSystemSystem",
+      "name": "bookNewLoan",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan",
+        "LoanAccount",
+        "LoanRequest"
+      ]
+    },
+    "LoanProcessingSystemSystem::closeOutLoan": {
+      "service": "LoanProcessingSystemSystem",
+      "name": "closeOutLoan",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan"
+      ]
+    },
+    "LoanProcessingSystemSystem::generateLateNotice": {
+      "service": "LoanProcessingSystemSystem",
+      "name": "generateLateNotice",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan"
+      ]
+    },
+    "LoanProcessingSystemSystem::generateStandardPaymentNotice": {
+      "service": "LoanProcessingSystemSystem",
+      "name": "generateStandardPaymentNotice",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan"
+      ]
+    },
+    "LoanProcessingSystemSystem::listBookedLoans": {
+      "service": "LoanProcessingSystemSystem",
+      "name": "listBookedLoans",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "LoanProcessingSystemSystem::loanPayment": {
+      "service": "LoanProcessingSystemSystem",
+      "name": "loanPayment",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Loan"
+      ]
+    },
+    "ManageLoanTermCRUDService::createLoanTerm": {
+      "service": "ManageLoanTermCRUDService",
+      "name": "createLoanTerm",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanTerm"
+      ]
+    },
+    "ManageLoanTermCRUDService::deleteLoanTerm": {
+      "service": "ManageLoanTermCRUDService",
+      "name": "deleteLoanTerm",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanTerm"
+      ]
+    },
+    "ManageLoanTermCRUDService::modifyLoanTerm": {
+      "service": "ManageLoanTermCRUDService",
+      "name": "modifyLoanTerm",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanTerm"
+      ]
+    },
+    "ManageLoanTermCRUDService::queryLoanTerm": {
+      "service": "ManageLoanTermCRUDService",
+      "name": "queryLoanTerm",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanTerm"
+      ]
+    },
+    "SubmitLoanRequest::accountStatusRequest": {
+      "service": "SubmitLoanRequest",
+      "name": "accountStatusRequest",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CheckingAccount",
+        "LoanRequest"
+      ]
+    },
+    "SubmitLoanRequest::calculateScore": {
+      "service": "SubmitLoanRequest",
+      "name": "calculateScore",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "SubmitLoanRequest::creditRequest": {
+      "service": "SubmitLoanRequest",
+      "name": "creditRequest",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "CreditHistory",
+        "LoanRequest"
+      ]
+    },
+    "SubmitLoanRequest::enterLoanInformation": {
+      "service": "SubmitLoanRequest",
+      "name": "enterLoanInformation",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "LoanRequest"
+      ]
+    },
+    "ThirdPartyServices::createLoanAccount": {
+      "service": "ThirdPartyServices",
+      "name": "createLoanAccount",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ThirdPartyServices::getCheckingAccountStatus": {
+      "service": "ThirdPartyServices",
+      "name": "getCheckingAccountStatus",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ThirdPartyServices::getCreditHistory": {
+      "service": "ThirdPartyServices",
+      "name": "getCreditHistory",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ThirdPartyServices::print": {
+      "service": "ThirdPartyServices",
+      "name": "print",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ThirdPartyServices::sendEmail": {
+      "service": "ThirdPartyServices",
+      "name": "sendEmail",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ThirdPartyServices::transferFunds": {
+      "service": "ThirdPartyServices",
+      "name": "transferFunds",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    }
+  },
+  "scenario_relations": [],
+  "unsupported_scenario_relations": [],
+  "counts": {
+    "entities": 8,
+    "use_cases": 10,
+    "operations": 35,
+    "declared_operations": 35,
+    "contract_operations": 35
+  }
+}

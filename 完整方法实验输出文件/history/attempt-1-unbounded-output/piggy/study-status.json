@@ -1,0 +1,37 @@
+{
+  "status": "failed",
+  "started": "2026-12-03T16:13:38.428929+08:00",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "arms": [
+    "jev"
+  ],
+  "lossTolerance": 0.5,
+  "workers": 2,
+  "stages": [
+    {
+      "name": "calibrate",
+      "status": "success",
+      "seconds": 5.615368290999999,
+      "log": "/Users/yuanyaowu/Desktop/新实验/piggy/logs/calibrate.log"
+    },
+    {
+      "name": "select",
+      "status": "failed",
+      "seconds": 0.6111439169999997,
+      "log": "/Users/yuanyaowu/Desktop/新实验/piggy/logs/select.log"
+    }
+  ],
+  "runs": [],
+  "error": "RuntimeError: select failed: /Users/yuanyaowu/Desktop/新实验/piggy/logs/select.log"
+}

@@ -1,0 +1,216 @@
+{
+  "source_sha256": "ea351f34e84f80608396be88552199eaadf18e39a5778f1738b8adbd4cc49530",
+  "parsed_services": 12,
+  "parsed_entities": 12,
+  "parsed_usecases": 12,
+  "declared_operations": 30,
+  "methods": {
+    "microminer": {
+      "operations_complete_unique": true,
+      "MS_Num": 12,
+      "provided_interface_distribution": [
+        3,
+        4,
+        5,
+        3,
+        2,
+        1,
+        1,
+        1,
+        4,
+        3,
+        1,
+        2
+      ]
+    },
+    "monoembed": {
+      "operations_complete_unique": true,
+      "MS_Num": 5,
+      "provided_interface_distribution": [
+        15,
+        10,
+        4,
+        0,
+        1
+      ]
+    },
+    "servicecutter": {
+      "operations_complete_unique": true,
+      "MS_Num": 5,
+      "provided_interface_distribution": [
+        0,
+        24,
+        1,
+        5,
+        0
+      ],
+      "native_nanoentities_complete_unique": true,
+      "native_nanoentities": 109,
+      "requested_clusters": null,
+      "algorithm": "Chinese Whispers",
+      "actual_engine_clusters": 5
+    },
+    "unifyms": {
+      "runs": 10,
+      "unique_seeds": 10,
+      "jev_requests": 1,
+      "fixed_config": {
+        "crossP": 0.25,
+        "crossoverProbability": 0.9,
+        "evaluationBudget": 0,
+        "generations": 600,
+        "id": "C5",
+        "populationSize": 1000,
+        "seed": 11
+      },
+      "native_entities": [
+        "Book",
+        "BookAuthor",
+        "BookChapter",
+        "DataDictionary",
+        "IndexBanner",
+        "IndexBannerItem",
+        "IndexBooklist",
+        "IndexBooklistItem",
+        "IndexPageConfig",
+        "User",
+        "UserBookshelf",
+        "UserLikeSee"
+      ],
+      "per_run": [
+        {
+          "seed": 101,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 0.0,
+          "Instability_recomputed": 1.0,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        },
+        {
+          "seed": 103,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 0.0,
+          "Instability_recomputed": 1.0,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        },
+        {
+          "seed": 107,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 1.6,
+          "Instability_recomputed": 0.8,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        },
+        {
+          "seed": 109,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 1.2,
+          "Instability_recomputed": 0.8,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        },
+        {
+          "seed": 113,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 0.0,
+          "Instability_recomputed": 1.0,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        },
+        {
+          "seed": 127,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 1.6,
+          "Instability_recomputed": 0.8,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        },
+        {
+          "seed": 131,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 0.0,
+          "Instability_recomputed": 1.0,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        },
+        {
+          "seed": 137,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 1.6,
+          "Instability_recomputed": 0.8,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        },
+        {
+          "seed": 139,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 1.2,
+          "Instability_recomputed": 0.8,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        },
+        {
+          "seed": 149,
+          "native_membership_complete_unique": true,
+          "IFN_recomputed": 0.0,
+          "Instability_recomputed": 1.0,
+          "effective_budget": 1802000,
+          "evaluations": 1801000,
+          "completed_generations": 600
+        }
+      ]
+    }
+  },
+  "ucm_revision": {
+    "version": "original-experiment-values-preserved",
+    "restored_at": "2026-12-03T11:17:31.147649+08:00",
+    "methods": {
+      "microminer": {
+        "UCM": 0.06363636363636366,
+        "status": "original_experiment_value_preserved"
+      },
+      "monoembed": {
+        "UCM": 0.06363636363636366,
+        "status": "original_experiment_value_preserved"
+      },
+      "servicecutter": {
+        "UCM": 0.06363636363636366,
+        "status": "original_experiment_value_preserved"
+      }
+    },
+    "corrected_evaluator_retained": true
+  },
+  "diagnostic_ucm_revision": {
+    "version": "partition-aware-ucm-v1",
+    "methods": {
+      "microminer": {
+        "status": "complete_model_projection",
+        "resolved_use_cases": 12,
+        "total_use_cases": 12,
+        "UCM": -0.18998939362795803
+      },
+      "monoembed": {
+        "status": "complete_model_projection",
+        "resolved_use_cases": 12,
+        "total_use_cases": 12,
+        "UCM": 0.0885020614077017
+      },
+      "servicecutter": {
+        "status": "complete_model_projection",
+        "resolved_use_cases": 12,
+        "total_use_cases": 12,
+        "UCM": 0.22277809478132263
+      }
+    }
+  }
+}

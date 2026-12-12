@@ -1,0 +1,30 @@
+{
+	"version":"nominal-10gen-llm-consistency-batch-v1",
+	"mode":"jev",
+	"contextHash":"9c52ac64718ae1c219f4a93864189608b5a21478740a2306215e08f9f0f7410b",
+	"windowCount":9,
+	"candidateEvaluations":23,
+	"guidanceMillis":234309.09591699997,
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/trials/21192cb27f9c9fddf097a545a0537960f1aeef33d0354c90bc95161065f3b680/guidance",
+	"llm":{
+		"requestCount":23,
+		"failureCount":6,
+		"localBudgetRejectedCount":0,
+		"knownTokens":88891,
+		"usageComplete":false,
+		"responseMillis":231570.150666,
+		"totalTokens":null
+	},
+	"jev":{
+		"requestCount":6,
+		"failureCount":0,
+		"localBudgetRejectedCount":0,
+		"knownTokens":0,
+		"usageComplete":false,
+		"responseMillis":2543.738584,
+		"totalTokens":null
+	},
+	"selectedCount":3,
+	"retainedCount":3,
+	"retentionRate":1.0
+}

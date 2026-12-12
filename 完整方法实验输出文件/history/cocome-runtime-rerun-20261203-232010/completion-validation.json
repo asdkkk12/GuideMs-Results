@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "cases": 8,
+  "formalRuns": 80,
+  "currentCaseCount": 8,
+  "currentFormalRunCount": 80,
+  "freshRerunCases": [
+    "library",
+    "java-online-taxi"
+  ],
+  "freshRerunCount": 20,
+  "otherCaseCount": 6,
+  "otherFormalRunCount": 60,
+  "otherCaseRawHashesUnchanged": true,
+  "otherCaseSummarySectionsUnchanged": true,
+  "rerunEDCalculated": false,
+  "batchId": "two-case-rerun-20261203-221815"
+}

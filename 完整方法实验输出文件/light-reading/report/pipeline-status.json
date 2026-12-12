@@ -1,0 +1,15 @@
+{
+  "case": "LightReading",
+  "input": "/Users/yuanyaowu/Desktop/新实验/light-reading/input/light-reading.remodel",
+  "mode": "report",
+  "stages": [
+    {
+      "stage": "export-visualize-report",
+      "status": "success",
+      "seconds": 0.20988683299999997
+    }
+  ],
+  "status": "success",
+  "report": "/Users/yuanyaowu/Desktop/新实验/light-reading/report/analysis.md",
+  "elapsedSeconds": 0.21000708299999998
+}

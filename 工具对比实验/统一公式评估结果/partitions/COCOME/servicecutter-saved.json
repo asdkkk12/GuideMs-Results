@@ -1,0 +1,219 @@
+{
+  "method": "servicecutter",
+  "run_id": "saved",
+  "service_count": 5,
+  "owners": {
+    "entities": {
+      "CashDesk": [
+        0
+      ],
+      "Cashier": [
+        0
+      ],
+      "Item": [
+        0
+      ],
+      "OrderEntry": [
+        0
+      ],
+      "Payment": [
+        0
+      ],
+      "ProductCatalog": [
+        0
+      ],
+      "Sale": [
+        0
+      ],
+      "SalesLineItem": [
+        0
+      ],
+      "Store": [
+        0
+      ],
+      "OrderProduct": [
+        1
+      ],
+      "Supplier": [
+        1
+      ],
+      "CardPayment": [
+        3
+      ],
+      "CashPayment": [
+        4
+      ]
+    },
+    "use_cases": {
+      "processSale": [
+        0
+      ],
+      "openCashDesk": [
+        0
+      ],
+      "closeCashDesk": [
+        0
+      ],
+      "orderProducts": [
+        0
+      ],
+      "receiveOrderedProduct": [
+        0
+      ],
+      "showStockReports": [
+        0
+      ],
+      "changePrice": [
+        0
+      ],
+      "listSuppliers": [
+        0
+      ],
+      "openStore": [
+        0
+      ],
+      "closeStore": [
+        0
+      ]
+    },
+    "operations": {
+      "CoCoMESystem::changePrice": [
+        0
+      ],
+      "CoCoMESystem::closeCashDesk": [
+        0
+      ],
+      "CoCoMESystem::closeStore": [
+        0
+      ],
+      "CoCoMESystem::listSuppliers": [
+        0
+      ],
+      "CoCoMESystem::openCashDesk": [
+        0
+      ],
+      "CoCoMESystem::openStore": [
+        0
+      ],
+      "CoCoMESystem::receiveOrderedProduct": [
+        0
+      ],
+      "CoCoMESystem::showStockReports": [
+        0
+      ],
+      "ManageCashDeskCRUDService::createCashDesk": [
+        0
+      ],
+      "ManageCashDeskCRUDService::deleteCashDesk": [
+        0
+      ],
+      "ManageCashDeskCRUDService::modifyCashDesk": [
+        0
+      ],
+      "ManageCashDeskCRUDService::queryCashDesk": [
+        0
+      ],
+      "ManageCashierCRUDService::createCashier": [
+        0
+      ],
+      "ManageCashierCRUDService::deleteCashier": [
+        0
+      ],
+      "ManageCashierCRUDService::modifyCashier": [
+        0
+      ],
+      "ManageCashierCRUDService::queryCashier": [
+        0
+      ],
+      "ManageItemCRUDService::createItem": [
+        0
+      ],
+      "ManageItemCRUDService::deleteItem": [
+        0
+      ],
+      "ManageItemCRUDService::modifyItem": [
+        0
+      ],
+      "ManageItemCRUDService::queryItem": [
+        0
+      ],
+      "ManageProductCatalogCRUDService::createProductCatalog": [
+        0
+      ],
+      "ManageProductCatalogCRUDService::deleteProductCatalog": [
+        0
+      ],
+      "ManageProductCatalogCRUDService::modifyProductCatalog": [
+        0
+      ],
+      "ManageProductCatalogCRUDService::queryProductCatalog": [
+        0
+      ],
+      "ManageStoreCRUDService::createStore": [
+        0
+      ],
+      "ManageStoreCRUDService::deleteStore": [
+        0
+      ],
+      "ManageStoreCRUDService::modifyStore": [
+        0
+      ],
+      "ManageStoreCRUDService::queryStore": [
+        0
+      ],
+      "ManageSupplierCRUDService::createSupplier": [
+        0
+      ],
+      "ManageSupplierCRUDService::deleteSupplier": [
+        0
+      ],
+      "ManageSupplierCRUDService::modifySupplier": [
+        0
+      ],
+      "ManageSupplierCRUDService::querySupplier": [
+        0
+      ],
+      "OrderProducts::chooseSupplier": [
+        0
+      ],
+      "OrderProducts::listAllOutOfStoreProducts": [
+        0
+      ],
+      "OrderProducts::makeNewOrder": [
+        0
+      ],
+      "OrderProducts::orderItem": [
+        0
+      ],
+      "OrderProducts::placeOrder": [
+        0
+      ],
+      "ProcessSale::endSale": [
+        0
+      ],
+      "ProcessSale::enterItem": [
+        0
+      ],
+      "ProcessSale::makeCardPayment": [
+        0
+      ],
+      "ProcessSale::makeCashPayment": [
+        0
+      ],
+      "ProcessSale::makeNewSale": [
+        0
+      ],
+      "ThirdPartyServices::thirdPartyCardPaymentService": [
+        0
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/COCOME/servicecutter/decomposition.json",
+    "sha256": "4c38695bcf9957e0ce195f5854bc4e985f5df653f95769db2328a81974c753b2",
+    "saved_partition_retained": true,
+    "no_entity_hardening_or_completion": true,
+    "operation_ownership": "explicit operation partition if present; otherwise saved source-service ownership",
+    "uc_ownership": "saved UC owner > explicit relatedService > unanimous observed operation ownership; no voting or fallback"
+  }
+}

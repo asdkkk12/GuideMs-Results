@@ -1,0 +1,37 @@
+{
+  "status": "failed",
+  "started": "2026-12-03T16:15:18.072683+08:00",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "arms": [
+    "jev"
+  ],
+  "lossTolerance": 0.5,
+  "workers": 2,
+  "stages": [
+    {
+      "name": "calibrate",
+      "status": "success",
+      "seconds": 15.793124375000001,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/calibrate.log"
+    },
+    {
+      "name": "select",
+      "status": "failed",
+      "seconds": 0.969363542,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/select.log"
+    }
+  ],
+  "runs": [],
+  "error": "RuntimeError: select failed: /Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/select.log"
+}

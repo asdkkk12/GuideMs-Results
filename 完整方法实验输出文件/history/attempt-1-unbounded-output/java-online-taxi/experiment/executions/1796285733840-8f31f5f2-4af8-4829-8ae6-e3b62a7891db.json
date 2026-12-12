@@ -1,0 +1,21 @@
+{
+	"command":"calibrate",
+	"profile":"formal",
+	"binding":"b98d86005efe2e0f2f8ad02e7cc5b751f7b77d31eb717c716fcf4c2f7842c4eb",
+	"systems":[
+		{
+			"system":"JavaOnlineTaxi",
+			"status":"success",
+			"elapsedMillis":15607.829542
+		}
+	],
+	"events":[
+		{
+			"stage":"calibrate",
+			"system":"JavaOnlineTaxi",
+			"status":"success",
+			"elapsedMillis":15606.377291
+		}
+	],
+	"endToEndMillis":15607.845792
+}

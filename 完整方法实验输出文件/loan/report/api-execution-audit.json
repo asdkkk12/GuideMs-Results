@@ -1,0 +1,30 @@
+{
+  "case": "loan",
+  "batchId": "three-case-rerun-20261203-213012",
+  "calls": {
+    "generator": {
+      "success": 400,
+      "records": 526,
+      "failed": 126
+    },
+    "selection": {
+      "success": 0,
+      "records": 25,
+      "failed": 25
+    }
+  },
+  "onlineControl": {
+    "requestCount": 190,
+    "fallbackCount": 0
+  },
+  "windows": 190,
+  "selected": 13,
+  "retained": 10,
+  "failures": {
+    "generator: 403 IOException: HTTP 403": 118,
+    "selection: None ": 25,
+    "generator: 200 IOException: invalid completion content": 1,
+    "generator: 429 IOException: HTTP 429": 6,
+    "generator: 500 IOException: HTTP 500": 1
+  }
+}

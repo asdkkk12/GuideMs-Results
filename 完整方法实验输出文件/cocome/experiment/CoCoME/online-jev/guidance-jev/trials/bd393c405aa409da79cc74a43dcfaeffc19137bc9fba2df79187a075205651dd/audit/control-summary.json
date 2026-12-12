@@ -1,0 +1,20 @@
+{
+	"mode":"jev",
+	"status":"success",
+	"policyVersion":"online-novelty-gain-history-v1",
+	"promptVersion":"novelty-gain-history-choice-v2",
+	"contextHash":"c203e2f262b092cd1799073bc0711eec33bd4bce54e7da00215cead545327f4b",
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/cocome/experiment/CoCoME/online-jev/guidance-jev/trials/bd393c405aa409da79cc74a43dcfaeffc19137bc9fba2df79187a075205651dd/audit",
+	"observedGenerations":200,
+	"decisionCount":19,
+	"requestCount":19,
+	"fallbackCount":0,
+	"finalProbability":0.85,
+	"knownTokens":0,
+	"usageComplete":false,
+	"totalTokens":null,
+	"totalResponseMillis":10965.345415000002,
+	"monitoringMillis":46826.56220299999,
+	"controlMillis":10966.750289999998,
+	"auditMillis":86.88017000000004
+}

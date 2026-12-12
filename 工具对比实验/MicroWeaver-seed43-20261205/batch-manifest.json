@@ -1,0 +1,13 @@
+{
+  "seed": 43,
+  "solverSeed": 43,
+  "filesSha256": {
+    "report.html": "05d7350344418ed3f9ac31d137342b81cf1767df2a043e277f7d141e52de1c45",
+    "summary.json": "7b32741ce776bcb16ecf28cf709428e421ca4e046b407ae9150ceeb8a074675b",
+    "comparison.csv": "6fc639816d239a8b283712a2100832dbb5380e4480321c56a5300b04568ce249",
+    "spring/unified-comparison/package-manifest.json": "2690bb97e16f3aa2680dc61e36727621386e10667f764119e4bfaea7c3f22594",
+    "piggymetrics/unified-comparison/package-manifest.json": "d2958830179dc87eaf05cdb4f1595c44a27911a911b22d9fc81876c7bd88dd63",
+    "light-reading/unified-comparison/package-manifest.json": "bae664085df9dc561a532c17a7c0cbd6c3af07bb606ffdfce10d13c465573456",
+    "java-online-taxi/unified-comparison/package-manifest.json": "de49600e89747010b5ced5adfb4450815ec1a4da64360b2c18549c3660a51a61"
+  }
+}

@@ -1,0 +1,712 @@
+[
+  {
+    "case": "cocome",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 160,
+      "generations": 200,
+      "crossoverProbability": 0.9,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 519,
+      "generationAttempted": 519,
+      "generationSuccess": 395,
+      "generationFailed": 124,
+      "candidateSelectionRecords": 12,
+      "candidateSelectionFailed": 12
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 1,
+      "decisionCount": 190
+    },
+    "selected": 2,
+    "retained": 1,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 124
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 12
+      }
+    ]
+  },
+  {
+    "case": "trainticket",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 400,
+      "generations": 200,
+      "crossoverProbability": 0.9,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 458,
+      "generationAttempted": 458,
+      "generationSuccess": 311,
+      "generationFailed": 147,
+      "candidateSelectionRecords": 15,
+      "candidateSelectionFailed": 15
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 0,
+      "decisionCount": 190
+    },
+    "selected": 5,
+    "retained": 4,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 113
+      },
+      {
+        "module": "generation",
+        "httpStatus": "200",
+        "error": "IOException: invalid completion content",
+        "count": 32
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 15
+      },
+      {
+        "module": "generation",
+        "httpStatus": "None",
+        "error": "ExecutionException: java.net.SocketException: Unexpected end of file from server",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "case": "piggy",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 140,
+      "generations": 100,
+      "crossoverProbability": 0.5,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 90,
+    "calls": {
+      "generationRecords": 233,
+      "generationAttempted": 233,
+      "generationSuccess": 167,
+      "candidateSelectionRecords": 27,
+      "candidateSelectionFailed": 27,
+      "generationFailed": 66
+    },
+    "onlineControl": {
+      "requestCount": 90,
+      "fallbackCount": 0,
+      "decisionCount": 90
+    },
+    "selected": 16,
+    "retained": 9,
+    "failures": [
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 27
+      },
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 66
+      }
+    ]
+  },
+  {
+    "case": "spring",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 400,
+      "generations": 100,
+      "crossoverProbability": 0.5,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 90,
+    "calls": {
+      "generationRecords": 216,
+      "generationAttempted": 216,
+      "generationSuccess": 158,
+      "generationFailed": 58,
+      "candidateSelectionRecords": 19,
+      "candidateSelectionFailed": 19
+    },
+    "onlineControl": {
+      "requestCount": 90,
+      "fallbackCount": 2,
+      "decisionCount": 90
+    },
+    "selected": 6,
+    "retained": 6,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 56
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 19
+      },
+      {
+        "module": "generation",
+        "httpStatus": "200",
+        "error": "IOException: invalid completion content",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "case": "light-reading",
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "sampleCount": 10,
+    "configuration": {
+      "populationSize": 160,
+      "generations": 200,
+      "crossoverProbability": 0.9,
+      "crossP": 0.25
+    },
+    "allSeedsSameParameters": true,
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 509,
+      "generationAttempted": 509,
+      "generationFailed": 106,
+      "generationSuccess": 403,
+      "candidateSelectionRecords": 43,
+      "candidateSelectionFailed": 43
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 6,
+      "decisionCount": 190
+    },
+    "selected": 26,
+    "retained": 23,
+    "failures": [
+      {
+        "module": "generation",
+        "httpStatus": "403",
+        "error": "IOException: HTTP 403",
+        "count": 106
+      },
+      {
+        "module": "candidateSelection",
+        "httpStatus": "None",
+        "error": "",
+        "count": 43
+      }
+    ]
+  },
+  {
+    "case": "loan",
+    "batchId": "three-case-rerun-20261203-213012",
+    "sampleCount": 10,
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "configuration": {
+      "crossP": 0.25,
+      "crossoverProbability": 0.9,
+      "evaluationBudget": 0,
+      "generations": 200,
+      "id": "C5",
+      "populationSize": 140,
+      "populationSizing": "input-aware",
+      "populationSizingEvidence": {
+        "D": 18,
+        "E": 8,
+        "E_eff": 8,
+        "N": 140,
+        "N_raw": 123.43333333333334,
+        "O": 35,
+        "S_E": 0.20416666666666666,
+        "S_O": 0.0,
+        "U": 10,
+        "c_o": {
+          "addLoanTerm": 1,
+          "approveLoanRequest": 1,
+          "creditRequest": 1,
+          "listBookedLoans": 0,
+          "getCreditHistory": 0,
+          "accountStatusRequest": 1,
+          "enterLoanInformation": 1,
+          "emailToAppliant": 1,
+          "generateStandardPaymentNotice": 1,
+          "listTenLoanRequest": 1,
+          "listAvaiableLoanTerm": 1,
+          "listApprovalRequest": 1,
+          "chooseLoanRequest": 1,
+          "genereateApprovalLetter": 1,
+          "queryLoanTerm": 0,
+          "sendEmail": 0,
+          "closeOutLoan": 1,
+          "createLoanTerm": 0,
+          "getCheckingAccountStatus": 0,
+          "bookNewLoan": 1,
+          "checkCreditHistory": 1,
+          "printLoanAgreement": 1,
+          "loanPayment": 1,
+          "markRequestValid": 1,
+          "modifyLoanTerm": 0,
+          "createLoanAccount": 0,
+          "listSubmitedLoanRequest": 1,
+          "reviewCheckingAccount": 1,
+          "generateLateNotice": 1,
+          "print": 0,
+          "transferFunds": 0,
+          "calculateScore": 1,
+          "chooseOneForReview": 1,
+          "deleteLoanTerm": 0,
+          "generateLoanAgreement": 1
+        },
+        "d_g": [
+          5,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "entityGroups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ]
+        ],
+        "source": "组会报告 (3).pdf, pages 1–2",
+        "version": "input-aware-population-v1"
+      },
+      "seed": 11
+    },
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 526,
+      "generationSuccess": 400,
+      "generationFailed": 126,
+      "candidateSelectionRecords": 25,
+      "candidateSelectionSuccess": 0,
+      "candidateSelectionFailed": 25
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 0
+    },
+    "selected": 13,
+    "retained": 10,
+    "failures": {
+      "generator: 403 IOException: HTTP 403": 118,
+      "selection: None ": 25,
+      "generator: 200 IOException: invalid completion content": 1,
+      "generator: 429 IOException: HTTP 429": 6,
+      "generator: 500 IOException: HTTP 500": 1
+    }
+  },
+  {
+    "case": "library",
+    "batchId": "two-case-rerun-20261203-221815",
+    "sampleCount": 10,
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "configuration": {
+      "crossP": 0.25,
+      "crossoverProbability": 0.9,
+      "evaluationBudget": 0,
+      "generations": 200,
+      "id": "C5",
+      "populationSize": 180,
+      "populationSizing": "input-aware",
+      "populationSizingEvidence": {
+        "D": 22,
+        "E": 11,
+        "E_eff": 8,
+        "N": 180,
+        "N_raw": 160.7238095238095,
+        "O": 45,
+        "S_E": 0.5057539682539682,
+        "S_O": 0.011111111111111112,
+        "U": 14,
+        "c_o": {
+          "createSubject": 0,
+          "countDownSuspensionDay": 1,
+          "modifyBookCopy": 0,
+          "searchBookByTitle": 1,
+          "modifySubject": 0,
+          "checkOverDueandComputeOverDueFee": 1,
+          "modifyStudent": 0,
+          "listReservationBook": 1,
+          "createBook": 0,
+          "deleteBook": 0,
+          "modifyUser": 0,
+          "borrowBook": 1,
+          "returnBook": 1,
+          "listRecommendBook": 2,
+          "queryBook": 0,
+          "renewBook": 1,
+          "modifyFaculty": 0,
+          "payOverDueFee": 1,
+          "listBorrowHistory": 1,
+          "searchBookBySubject": 1,
+          "createFaculty": 0,
+          "addBookCopy": 0,
+          "deleteBookCopy": 0,
+          "listOverDueBook": 1,
+          "queryLibrarian": 0,
+          "createLibrarian": 0,
+          "recommendBook": 1,
+          "modifyLibrarian": 0,
+          "searchBookByISBN": 1,
+          "sendNotificationEmail": 1,
+          "cannelReservation": 0,
+          "modifyBook": 0,
+          "dueSoonNotification": 1,
+          "makeReservation": 1,
+          "searchBookByAuthor": 1,
+          "deleteSubject": 0,
+          "querySubject": 0,
+          "deleteUser": 0,
+          "listHodingBook": 1,
+          "createStudent": 0,
+          "createUser": 0,
+          "queryBookCopy": 0,
+          "searchBookByBarCode": 1,
+          "deleteLibrarian": 0,
+          "queryUser": 0
+        },
+        "d_g": [
+          9,
+          4,
+          1,
+          5,
+          7,
+          4,
+          0,
+          0
+        ],
+        "entityGroups": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ]
+        ],
+        "source": "组会报告 (3).pdf, pages 1–2",
+        "version": "input-aware-population-v1"
+      },
+      "seed": 11
+    },
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 687,
+      "generationSuccess": 655,
+      "generationFailed": 32,
+      "candidateSelectionRecords": 55,
+      "candidateSelectionSuccess": 55,
+      "candidateSelectionFailed": 0
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 0
+    },
+    "selected": 18,
+    "retained": 12,
+    "failures": {
+      "generator: 429 IOException: HTTP 429": 32
+    }
+  },
+  {
+    "case": "java-online-taxi",
+    "batchId": "two-case-rerun-20261203-221815",
+    "sampleCount": 10,
+    "seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "configuration": {
+      "crossP": 0.25,
+      "crossoverProbability": 0.9,
+      "evaluationBudget": 0,
+      "generations": 200,
+      "id": "C5",
+      "populationSize": 260,
+      "populationSizing": "input-aware",
+      "populationSizingEvidence": {
+        "D": 39,
+        "E": 8,
+        "E_eff": 8,
+        "N": 260,
+        "N_raw": 248.0625,
+        "O": 49,
+        "S_E": 0.53125,
+        "S_O": 0.0,
+        "U": 31,
+        "c_o": {
+          "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode": 1,
+          "ServiceDriverUserDriverUserServiceTestGetDriverUser": 1,
+          "ServiceMapTrackServiceAdd": 1,
+          "ServiceDriverUserDriverCarBindingRelationshipServiceBind": 1,
+          "ApiBossDriverUserServiceAddDriverUser": 1,
+          "ApiBossDriverCarBindingRelationshipServiceBind": 1,
+          "ApiDriverUserServiceUpdateUser": 1,
+          "ApiBossCarServiceAddCar": 1,
+          "ApiPassengerTokenServiceRefreshToken": 1,
+          "ServicePricePriceServiceGetPrice": 1,
+          "ServiceMapTerminalClientTrsearch": 1,
+          "ServicePassengerUserUserServiceGetUserByPhone": 1,
+          "ApiPassengerForecastPriceServiceForecastPrice": 1,
+          "ServiceDriverUserDriverUserServiceAddDriverUser": 1,
+          "ApiBossDriverUserServiceUpdateDriverUser": 1,
+          "ServiceDriverUserDriverUserServiceGetDriverUserByPhone": 1,
+          "ServiceMapMapDicDistrictClientDicDistrict": 1,
+          "ServicePricePriceServiceCalculatePrice": 1,
+          "ServiceMapTerminalServiceAdd": 1,
+          "ServiceMapTerminalClientAdd": 1,
+          "ServiceMapDirectionServiceDriving": 1,
+          "ApiPassengerVerifyCodeServiceVerifyCodeCheck": 1,
+          "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus": 1,
+          "ServiceMapDicDistrictServiceInitDicDistrict": 1,
+          "ApiDriverPointServiceUpload": 1,
+          "ServiceMapServiceClientAdd": 1,
+          "ServiceMapServiceMapServiceAdd": 1,
+          "ServicePricePriceServiceForecastPrice": 1,
+          "ServiceOrderOrderInfoServiceAdd": 1,
+          "ServiceDriverUserDriverUserServiceUpdateDriverUser": 1,
+          "ServiceMapPointClientUpload": 1,
+          "ApiDriverVerifyCodeServiceVerifyCodeCheck": 1,
+          "ApiBossDriverCarBindingRelationshipServiceUnbind": 1,
+          "ApiPassengerUserServiceGetUserByAccessToken": 1,
+          "ServiceMapDicDistrictServiceGenerateLevel": 1,
+          "ApiPassengerOrderServiceAdd": 1,
+          "ApiPassengerVerifyCodeServiceVerifyCodeGet": 1,
+          "ServiceMapTrackClientAdd": 1,
+          "ServiceDriverUserCarServiceAddCar": 1,
+          "ServiceMapDicDistrictServiceInsertDicDistrict": 1,
+          "ServiceMapTerminalClientAroundsearch": 1,
+          "ServiceMapTerminalServiceTrsearch": 1,
+          "ServiceMapPointServiceUpload": 1,
+          "ServicePassengerUserUserServiceLoginOrRegisterUser": 1,
+          "ServiceMapTerminalServiceAroundsearch": 1,
+          "ServiceMapMapDirectionClientDirection": 1,
+          "ServiceVerifycodeVerifyCodeServiceGenerateCode": 1,
+          "ServiceDriverUserCarServiceGetCarById": 1,
+          "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind": 1
+        },
+        "d_g": [
+          3,
+          1,
+          2,
+          4,
+          3,
+          3,
+          2,
+          2
+        ],
+        "entityGroups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ]
+        ],
+        "source": "组会报告 (3).pdf, pages 1–2",
+        "version": "input-aware-population-v1"
+      },
+      "seed": 11
+    },
+    "guidanceWindows": 190,
+    "calls": {
+      "generationRecords": 532,
+      "generationSuccess": 462,
+      "generationFailed": 70,
+      "candidateSelectionRecords": 49,
+      "candidateSelectionSuccess": 49,
+      "candidateSelectionFailed": 0
+    },
+    "onlineControl": {
+      "requestCount": 190,
+      "fallbackCount": 0
+    },
+    "selected": 19,
+    "retained": 19,
+    "failures": {
+      "generator: None ExecutionException: java.net.SocketTimeoutException: Read timed out": 2,
+      "generator: 200 IOException: invalid completion content": 46,
+      "generator: None TimeoutException: null": 5,
+      "generator: 429 IOException: HTTP 429": 17
+    }
+  }
+]

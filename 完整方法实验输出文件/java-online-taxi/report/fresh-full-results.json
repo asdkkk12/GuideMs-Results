@@ -1,0 +1,234 @@
+{
+  "schema": "full-five-metrics-rerun-v1",
+  "case": "java-online-taxi",
+  "batchId": "two-case-rerun-20261203-221815",
+  "sampleCount": 10,
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "selectedConfig": "C5",
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "inputHash": "970acf9f42c1daed1596f693c35ee1ccaa0fd5cf0b0f7013309add7ac177e1c3",
+  "normalization": {
+    "max": [
+      4.75,
+      -0.0065,
+      0.0717,
+      -0.0,
+      0.0553
+    ],
+    "min": [
+      -0.0,
+      -0.4212,
+      -0.2472,
+      -0.8,
+      -0.2649
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1,
+      1.1,
+      1.1
+    ],
+    "zeroSpan": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "edCalculated": false,
+  "aggregates": {
+    "MS_Num": {
+      "mean": 13.3,
+      "sampleSD": 1.7029386365926402
+    },
+    "IFN": {
+      "mean": 1.3992900000000001,
+      "sampleSD": 0.20862906184049346
+    },
+    "CHD": {
+      "mean": 0.24837,
+      "sampleSD": 0.04822145787924708
+    },
+    "Instability": {
+      "mean": 0.38373,
+      "sampleSD": 0.024894312157153046
+    },
+    "UCM": {
+      "mean": 0.18578,
+      "sampleSD": 0.06030101897056872
+    },
+    "CMQ": {
+      "mean": 0.19738,
+      "sampleSD": 0.055486250549122526
+    },
+    "HV": {
+      "mean": 0.5239747021188336,
+      "sampleSD": 0.04048434527706671
+    }
+  },
+  "runs": [
+    {
+      "seed": 101,
+      "MS_Num": 12,
+      "HV": 0.49762624246843135,
+      "evaluations": 156284,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-101.json",
+      "sha256": "3c8d6bcbc4d277492b18930f0c1f7d8fb8c0cf331e21348ae633fdf7e119dfca",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.5833,
+      "CHD": 0.249,
+      "CMQ": 0.2472,
+      "Instability": 0.375,
+      "UCM": 0.0852
+    },
+    {
+      "seed": 103,
+      "MS_Num": 14,
+      "HV": 0.5278971465442744,
+      "evaluations": 156300,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-103.json",
+      "sha256": "40bab59beb718537564da41d61ee3e54cd1677dd9716517e8639fcb448fda97b",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.2857,
+      "CHD": 0.2599,
+      "CMQ": 0.1666,
+      "Instability": 0.3452,
+      "UCM": 0.2131
+    },
+    {
+      "seed": 107,
+      "MS_Num": 13,
+      "HV": 0.4693557065818017,
+      "evaluations": 156297,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-107.json",
+      "sha256": "b23b7759330c4cb093a613669d0bf9114a41e6584186002d91a9d91005502b7d",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.3077,
+      "CHD": 0.193,
+      "CMQ": 0.1098,
+      "Instability": 0.4231,
+      "UCM": 0.2059
+    },
+    {
+      "seed": 109,
+      "MS_Num": 14,
+      "HV": 0.48034405336517066,
+      "evaluations": 156297,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-109.json",
+      "sha256": "73ea231bf735b5b8ccfa652b7d5b7e691b590540a2c92781ffd16291bddf90e5",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.4286,
+      "CHD": 0.2873,
+      "CMQ": 0.1666,
+      "Instability": 0.369,
+      "UCM": 0.1882
+    },
+    {
+      "seed": 113,
+      "MS_Num": 12,
+      "HV": 0.5654905914406928,
+      "evaluations": 156277,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-113.json",
+      "sha256": "bb17c41dbefc86e90e03303be2e65b4cd8d970143d52893f46caec7dce84535e",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.6667,
+      "CHD": 0.2936,
+      "CMQ": 0.2472,
+      "Instability": 0.4167,
+      "UCM": 0.1389
+    },
+    {
+      "seed": 127,
+      "MS_Num": 13,
+      "HV": 0.5476090112665689,
+      "evaluations": 156313,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-127.json",
+      "sha256": "d0d68311518cb7482374972a9ed35052eb8d250adcab12581eaef053b918ddfe",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.0769,
+      "CHD": 0.1989,
+      "CMQ": 0.1282,
+      "Instability": 0.3846,
+      "UCM": 0.2382
+    },
+    {
+      "seed": 131,
+      "MS_Num": 12,
+      "HV": 0.5959529837273667,
+      "evaluations": 156295,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-131.json",
+      "sha256": "4c22549e0626f5758713d8854d67cd8bdf94ad774cb8452e1e44f04f45f5a00a",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.4167,
+      "CHD": 0.317,
+      "CMQ": 0.2472,
+      "Instability": 0.375,
+      "UCM": 0.1877
+    },
+    {
+      "seed": 137,
+      "MS_Num": 16,
+      "HV": 0.5435927174868393,
+      "evaluations": 156289,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-137.json",
+      "sha256": "6965f4dcce6006fda5cb666923b6d7e74a26b71cb0c9c4a7d822d7ec0becbbfe",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.1875,
+      "CHD": 0.225,
+      "CMQ": 0.1666,
+      "Instability": 0.375,
+      "UCM": 0.2954
+    },
+    {
+      "seed": 139,
+      "MS_Num": 16,
+      "HV": 0.48782985229445713,
+      "evaluations": 156311,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-139.json",
+      "sha256": "b3add1413852b64773651218a7fab01d5f49fda3bf07e769e5dee463db9fa1fb",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.3125,
+      "CHD": 0.1762,
+      "CMQ": 0.2472,
+      "Instability": 0.3646,
+      "UCM": 0.1864
+    },
+    {
+      "seed": 149,
+      "MS_Num": 11,
+      "HV": 0.5240487160127328,
+      "evaluations": 156302,
+      "completedGenerations": 200,
+      "runFile": "java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-149.json",
+      "sha256": "771b3b4a54a64bc00003fea4cc33f7eb38aa3ea10c0a02d07d958a31d62ff47a",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 1.7273,
+      "CHD": 0.2838,
+      "CMQ": 0.2472,
+      "Instability": 0.4091,
+      "UCM": 0.1188
+    }
+  ]
+}

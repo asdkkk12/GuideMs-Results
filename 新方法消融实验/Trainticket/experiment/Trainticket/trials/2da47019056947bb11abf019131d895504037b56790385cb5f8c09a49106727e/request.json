@@ -1,0 +1,14 @@
+{
+	"input":"/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/trainticket-four-arm-20261127/shared/Trainticket.remodel",
+	"inputHash":"50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3",
+	"config":{
+		"crossP":0.5,
+		"crossoverProbability":0.7,
+		"evaluationBudget":0,
+		"generations":200,
+		"id":"C2",
+		"populationSize":100,
+		"seed":11
+	},
+	"taskKey":"2da47019056947bb11abf019131d895504037b56790385cb5f8c09a49106727e"
+}

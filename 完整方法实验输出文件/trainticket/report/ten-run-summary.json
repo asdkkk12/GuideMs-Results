@@ -1,0 +1,689 @@
+{
+  "sampleCount": 10,
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "arm": "jev",
+  "lossTolerance": 0.5,
+  "inputHash": "50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3",
+  "implementationHash": "4bf85d59a09ff146c90d7dc26f446d379181df7f28ba3afa1ec56a77f3f1154b",
+  "offlineChoice": "C5",
+  "initialConfiguration": {
+    "crossP": 0.25,
+    "crossoverProbability": 0.9,
+    "evaluationBudget": 0,
+    "generations": 200,
+    "id": "C5",
+    "populationSize": 400,
+    "populationSizing": "input-aware",
+    "populationSizingEvidence": {
+      "D": 108,
+      "E": 58,
+      "E_eff": 58,
+      "N": 400,
+      "N_raw": 487.0099616858238,
+      "O": 24,
+      "S_E": 0.06360153256704981,
+      "S_O": 0.0,
+      "U": 50,
+      "c_o": {
+        "getLeftTicketOfInterval": 1,
+        "cancelTicket": 1,
+        "getQuickestRoutes": 1,
+        "order_create_success": 1,
+        "drawBack": 1,
+        "getByQuickest": 0,
+        "getCheapestRoutes": 1,
+        "getTransferResult": 1,
+        "pay": 1,
+        "executeTicket": 1,
+        "preserve": 1,
+        "queryForTravel": 1,
+        "distributeSeat": 1,
+        "securityInfoCheck": 1,
+        "getMinStopRoutes": 0,
+        "order_cancel_success": 1,
+        "payDifference": 1,
+        "getByMinStation": 1,
+        "order_changed_success": 1,
+        "getByCheapest": 0,
+        "rebook": 1,
+        "excuteOrder": 0,
+        "getPriceByWeightAndRegion": 1,
+        "preserve_success": 1
+      },
+      "d_g": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "entityGroups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          18
+        ],
+        [
+          19
+        ],
+        [
+          20
+        ],
+        [
+          21
+        ],
+        [
+          22
+        ],
+        [
+          23
+        ],
+        [
+          24
+        ],
+        [
+          25
+        ],
+        [
+          26
+        ],
+        [
+          27
+        ],
+        [
+          28
+        ],
+        [
+          29
+        ],
+        [
+          30
+        ],
+        [
+          31
+        ],
+        [
+          32
+        ],
+        [
+          33
+        ],
+        [
+          34
+        ],
+        [
+          35
+        ],
+        [
+          36
+        ],
+        [
+          37
+        ],
+        [
+          38
+        ],
+        [
+          39
+        ],
+        [
+          40
+        ],
+        [
+          41
+        ],
+        [
+          42
+        ],
+        [
+          43
+        ],
+        [
+          44
+        ],
+        [
+          45
+        ],
+        [
+          46
+        ],
+        [
+          47
+        ],
+        [
+          48
+        ],
+        [
+          49
+        ],
+        [
+          50
+        ],
+        [
+          51
+        ],
+        [
+          52
+        ],
+        [
+          53
+        ],
+        [
+          54
+        ],
+        [
+          55
+        ],
+        [
+          56
+        ],
+        [
+          57
+        ]
+      ],
+      "source": "组会报告 (3).pdf, pages 1–2",
+      "version": "input-aware-population-v1"
+    },
+    "seed": 11
+  },
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "metrics": {
+    "IFN": {
+      "mean": 5.35973,
+      "sampleStandardDeviation": 1.6048826457961898,
+      "minimum": 4.16,
+      "maximum": 9.2857
+    },
+    "CHD": {
+      "mean": 0.07699,
+      "sampleStandardDeviation": 0.04784236732344158,
+      "minimum": 0.0263,
+      "maximum": 0.1872
+    },
+    "CMQ": {
+      "mean": 0.05169,
+      "sampleStandardDeviation": 0.02145550693360047,
+      "minimum": 0.0237,
+      "maximum": 0.0841
+    },
+    "Instability": {
+      "mean": 0.38912,
+      "sampleStandardDeviation": 0.05605716923126088,
+      "minimum": 0.2877,
+      "maximum": 0.4734
+    },
+    "UCM": {
+      "mean": 0.09281,
+      "sampleStandardDeviation": 0.035795016723312506,
+      "minimum": 0.0101,
+      "maximum": 0.1437
+    }
+  },
+  "serviceCount": {
+    "mean": 18.7,
+    "sampleStandardDeviation": 5.4984846397287805,
+    "minimum": 7,
+    "maximum": 25
+  },
+  "hv": {
+    "mean": 0.30440345614782194,
+    "sampleStandardDeviation": 0.01779276159593482,
+    "minimum": 0.27328777429051865,
+    "maximum": 0.33386986698793
+  },
+  "evaluations": {
+    "mean": 240422.7,
+    "sampleStandardDeviation": 6.219146064997813,
+    "minimum": 240410,
+    "maximum": 240431
+  },
+  "totalEvaluations": 2404227,
+  "extraCandidateEvaluations": 227,
+  "windows": 190,
+  "proposals": 410,
+  "eligibleCandidates": 32,
+  "selectedCount": 5,
+  "retainedCount": 4,
+  "retentionRate": 0.8,
+  "rejections": {
+    "TARGET_NOT_STRICTLY_IMPROVED_AT_STORED_PRECISION": 195,
+    "Missing/extra element IDs": 19,
+    "Invalid service assignment": 32,
+    "Duplicate/base partition": 81,
+    "Candidate must be object": 38,
+    "Expected integer existing service for uc:25": 4,
+    "Service count changed/empty service": 1,
+    "Expected integer existing service for uc:16": 1,
+    "Expected integer existing service for uc:12": 1,
+    "Expected integer existing service for uc:11": 1,
+    "Expected integer existing service for uc:26": 2,
+    "Expected integer existing service for uc:22": 1,
+    "Invalid candidate schema/base/id": 2
+  },
+  "skippedWindows": {
+    "GENERATION_FAILED": 147,
+    "NO_ELIGIBLE_IMPROVEMENT": 32
+  },
+  "shortfalls": {
+    "CHD": 183,
+    "CMQ": 7
+  },
+  "probabilityActions": {
+    "KEEP": 182,
+    "DECREASE": 8
+  },
+  "llm": {
+    "requestCount": 458,
+    "failureCount": 147,
+    "totalTokens": null
+  },
+  "selectionJev": {
+    "requestCount": 15,
+    "failureCount": 0,
+    "localBudgetRejectedCount": 0,
+    "totalTokens": null
+  },
+  "probabilityJev": {
+    "requestCount": 190,
+    "fallbackCount": 0,
+    "totalTokens": null
+  },
+  "runs": [
+    {
+      "seed": 101,
+      "configuration": "C5",
+      "serviceCount": 20,
+      "IFN": 4.75,
+      "CHD": 0.0525,
+      "CMQ": 0.0562,
+      "Instability": 0.4159,
+      "UCM": 0.1036,
+      "hv": 0.3088984293178706,
+      "evaluations": 240410,
+      "completedGenerations": 200,
+      "candidateEvaluations": 10,
+      "selectedCount": 0,
+      "retainedCount": 0,
+      "llmRequests": 40,
+      "llmFailures": 17,
+      "selectionRequests": 0,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-101.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-101/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-101/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-101/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-101/trainticket-usecases.svg"
+    },
+    {
+      "seed": 103,
+      "configuration": "C5",
+      "serviceCount": 18,
+      "IFN": 5.4444,
+      "CHD": 0.0961,
+      "CMQ": 0.0253,
+      "Instability": 0.3604,
+      "UCM": 0.1087,
+      "hv": 0.30498083079410604,
+      "evaluations": 240421,
+      "completedGenerations": 200,
+      "candidateEvaluations": 21,
+      "selectedCount": 0,
+      "retainedCount": 0,
+      "llmRequests": 42,
+      "llmFailures": 14,
+      "selectionRequests": 2,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-103.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-103/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-103/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-103/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-103/trainticket-usecases.svg"
+    },
+    {
+      "seed": 107,
+      "configuration": "C5",
+      "serviceCount": 23,
+      "IFN": 4.3043,
+      "CHD": 0.0498,
+      "CMQ": 0.0841,
+      "Instability": 0.4468,
+      "UCM": 0.1437,
+      "hv": 0.32544811888647984,
+      "evaluations": 240430,
+      "completedGenerations": 200,
+      "candidateEvaluations": 30,
+      "selectedCount": 2,
+      "retainedCount": 2,
+      "llmRequests": 52,
+      "llmFailures": 16,
+      "selectionRequests": 4,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-107.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-107/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-107/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-107/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-107/trainticket-usecases.svg"
+    },
+    {
+      "seed": 109,
+      "configuration": "C5",
+      "serviceCount": 22,
+      "IFN": 4.4545,
+      "CHD": 0.0263,
+      "CMQ": 0.069,
+      "Instability": 0.3258,
+      "UCM": 0.119,
+      "hv": 0.27328777429051865,
+      "evaluations": 240417,
+      "completedGenerations": 200,
+      "candidateEvaluations": 17,
+      "selectedCount": 0,
+      "retainedCount": 0,
+      "llmRequests": 43,
+      "llmFailures": 15,
+      "selectionRequests": 0,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-109.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-109/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-109/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-109/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-109/trainticket-usecases.svg"
+    },
+    {
+      "seed": 113,
+      "configuration": "C5",
+      "serviceCount": 18,
+      "IFN": 5.2222,
+      "CHD": 0.0689,
+      "CMQ": 0.0488,
+      "Instability": 0.4105,
+      "UCM": 0.1005,
+      "hv": 0.29787984965484876,
+      "evaluations": 240420,
+      "completedGenerations": 200,
+      "candidateEvaluations": 20,
+      "selectedCount": 3,
+      "retainedCount": 2,
+      "llmRequests": 39,
+      "llmFailures": 15,
+      "selectionRequests": 4,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-113.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-113/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-113/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-113/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-113/trainticket-usecases.svg"
+    },
+    {
+      "seed": 127,
+      "configuration": "C5",
+      "serviceCount": 12,
+      "IFN": 6.9167,
+      "CHD": 0.1251,
+      "CMQ": 0.0237,
+      "Instability": 0.422,
+      "UCM": 0.0619,
+      "hv": 0.30360418283999846,
+      "evaluations": 240423,
+      "completedGenerations": 200,
+      "candidateEvaluations": 23,
+      "selectedCount": 0,
+      "retainedCount": 0,
+      "llmRequests": 44,
+      "llmFailures": 16,
+      "selectionRequests": 1,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-127.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-127/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-127/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-127/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-127/trainticket-usecases.svg"
+    },
+    {
+      "seed": 131,
+      "configuration": "C5",
+      "serviceCount": 7,
+      "IFN": 9.2857,
+      "CHD": 0.1872,
+      "CMQ": 0.0352,
+      "Instability": 0.4734,
+      "UCM": 0.0101,
+      "hv": 0.3059465445422568,
+      "evaluations": 240424,
+      "completedGenerations": 200,
+      "candidateEvaluations": 24,
+      "selectedCount": 0,
+      "retainedCount": 0,
+      "llmRequests": 49,
+      "llmFailures": 14,
+      "selectionRequests": 1,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-131.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-131/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-131/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-131/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-131/trainticket-usecases.svg"
+    },
+    {
+      "seed": 137,
+      "configuration": "C5",
+      "serviceCount": 25,
+      "IFN": 4.16,
+      "CHD": 0.0547,
+      "CMQ": 0.061,
+      "Instability": 0.3788,
+      "UCM": 0.0972,
+      "hv": 0.2822303515073322,
+      "evaluations": 240431,
+      "completedGenerations": 200,
+      "candidateEvaluations": 31,
+      "selectedCount": 0,
+      "retainedCount": 0,
+      "llmRequests": 53,
+      "llmFailures": 14,
+      "selectionRequests": 1,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-137.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-137/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-137/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-137/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-137/trainticket-usecases.svg"
+    },
+    {
+      "seed": 139,
+      "configuration": "C5",
+      "serviceCount": 19,
+      "IFN": 4.8421,
+      "CHD": 0.067,
+      "CMQ": 0.0359,
+      "Instability": 0.3699,
+      "UCM": 0.0939,
+      "hv": 0.33386986698793,
+      "evaluations": 240427,
+      "completedGenerations": 200,
+      "candidateEvaluations": 27,
+      "selectedCount": 0,
+      "retainedCount": 0,
+      "llmRequests": 49,
+      "llmFailures": 13,
+      "selectionRequests": 0,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-139.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-139/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-139/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-139/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-139/trainticket-usecases.svg"
+    },
+    {
+      "seed": 149,
+      "configuration": "C5",
+      "serviceCount": 23,
+      "IFN": 4.2174,
+      "CHD": 0.0423,
+      "CMQ": 0.0777,
+      "Instability": 0.2877,
+      "UCM": 0.0895,
+      "hv": 0.30788861265687784,
+      "evaluations": 240424,
+      "completedGenerations": 200,
+      "candidateEvaluations": 24,
+      "selectedCount": 0,
+      "retainedCount": 0,
+      "llmRequests": 47,
+      "llmFailures": 13,
+      "selectionRequests": 2,
+      "selectionFailures": 0,
+      "selectionLocalBudgetRejections": 0,
+      "probabilityRequests": 19,
+      "probabilityFallbacks": 0,
+      "sourceFile": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-149.json",
+      "req": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-149/trainticket.req",
+      "html": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-149/trainticket-merm.html",
+      "domainSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-149/trainticket-domain.svg",
+      "useCasesSvg": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/visualizations/seed-149/trainticket-usecases.svg"
+    }
+  ]
+}

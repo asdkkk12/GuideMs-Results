@@ -1,0 +1,21 @@
+{
+	"command":"calibrate",
+	"profile":"formal",
+	"binding":"41951fc5de509b07ffe1d4a459308a02d3e04a7b319427200aaf445ff7a38382",
+	"systems":[
+		{
+			"system":"LightReading",
+			"status":"success",
+			"elapsedMillis":8465.597166
+		}
+	],
+	"events":[
+		{
+			"stage":"calibrate",
+			"system":"LightReading",
+			"status":"success",
+			"elapsedMillis":8464.272291
+		}
+	],
+	"endToEndMillis":8465.607708
+}

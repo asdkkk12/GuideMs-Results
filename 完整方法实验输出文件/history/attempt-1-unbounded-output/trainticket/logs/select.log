@@ -1,0 +1,5 @@
+Trainticket: select (formal)
+Trainticket: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/selection-jev.json
+Exception in thread "main" java.lang.IllegalStateException: Some systems failed; see /Users/yuanyaowu/Desktop/新实验/trainticket/experiment/executions/1796285618339-3b10f464-96ef-4a71-a39d-ccab9c6a85d1.json
+	at tuning.TuningCli.execute(TuningCli.java:70)
+	at tuning.TuningCli.main(TuningCli.java:40)

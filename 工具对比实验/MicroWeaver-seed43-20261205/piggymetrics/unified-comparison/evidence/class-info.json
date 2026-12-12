@@ -1,0 +1,1290 @@
+{
+  "notification-service|io.spring2go.piggymetrics.notification.client.AccountServiceClient": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.client.AccountServiceClient",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/client/AccountServiceClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.CatAnnotation"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract String getAccount(@PathVariable(\"accountName\") String accountName)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.client.ExchangeRatesClient": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.client.ExchangeRatesClient",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/client/ExchangeRatesClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.CatAnnotation",
+      "statistics-service|io.spring2go.piggymetrics.statistics.client.ExchangeRatesClientFallback",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.ExchangeRatesContainer"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract ExchangeRatesContainer getRates(@RequestParam(\"base\") Currency base)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.ExchangeRatesContainer": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.ExchangeRatesContainer",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/ExchangeRatesContainer.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public LocalDate getDate()",
+      "public void setDate(LocalDate date)",
+      "public Currency getBase()",
+      "public void setBase(Currency base)",
+      "public Map<String, BigDecimal> getRates()",
+      "public void setRates(Map<String, BigDecimal> rates)",
+      "public String toString()"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.domain.Saving": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.domain.Saving",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Saving.java",
+    "typeKind": "class",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.domain.Currency"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public BigDecimal getAmount()",
+      "public void setAmount(BigDecimal amount)",
+      "public Currency getCurrency()",
+      "public void setCurrency(Currency currency)",
+      "public BigDecimal getInterest()",
+      "public void setInterest(BigDecimal interest)",
+      "public Boolean getDeposit()",
+      "public void setDeposit(Boolean deposit)",
+      "public Boolean getCapitalization()",
+      "public void setCapitalization(Boolean capitalization)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.CatAopService": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.CatAopService",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/CatAopService.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public Object aroundMethod(ProceedingJoinPoint pjp)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.domain.Frequency": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.domain.Frequency",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/Frequency.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public int getDays()",
+      "public static Frequency withDays(int days)"
+    ]
+  },
+  "gateway|io.spring2go.piggymetrics.gateway.filter.ValidateTokenFilter": {
+    "qualifiedName": "gateway|io.spring2go.piggymetrics.gateway.filter.ValidateTokenFilter",
+    "filePath": "gateway/src/main/java/io/spring2go/piggymetrics/gateway/filter/ValidateTokenFilter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "gateway|io.spring2go.piggymetrics.gateway.filter.ValidationConfig"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public boolean shouldFilter()",
+      "public Object run() throws ZuulException",
+      "public String filterType()",
+      "public int filterOrder()"
+    ]
+  },
+  "gateway|io.spring2go.cathelper.CatHttpConstants": {
+    "qualifiedName": "gateway|io.spring2go.cathelper.CatHttpConstants",
+    "filePath": "gateway/src/main/java/io/spring2go/cathelper/CatHttpConstants.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.CatAnnotation": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.CatAnnotation",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/CatAnnotation.java",
+    "typeKind": "annotation",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "registry|io.spring2go.cathelper.CatContext": {
+    "qualifiedName": "registry|io.spring2go.cathelper.CatContext",
+    "filePath": "registry/src/main/java/io/spring2go/cathelper/CatContext.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void addProperty(String key, String value)",
+      "public String getProperty(String key)"
+    ]
+  },
+  "registry|io.spring2go.cathelper.CatServletFilter": {
+    "qualifiedName": "registry|io.spring2go.cathelper.CatServletFilter",
+    "filePath": "registry/src/main/java/io/spring2go/cathelper/CatServletFilter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "registry|io.spring2go.cathelper.CatContext",
+      "registry|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void init(FilterConfig filterConfig) throws ServletException",
+      "public void doFilter(ServletRequest servletRequest, ServletResponse servletResponse, FilterChain filterChain) throws IOException, ServletException",
+      "public void destroy()"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationSettings": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationSettings",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/NotificationSettings.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Frequency"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public Boolean getActive()",
+      "public void setActive(Boolean active)",
+      "public Frequency getFrequency()",
+      "public void setFrequency(Frequency frequency)",
+      "public Date getLastNotified()",
+      "public void setLastNotified(Date lastNotified)"
+    ]
+  },
+  "gateway|io.spring2go.piggymetrics.gateway.GatewayApplication": {
+    "qualifiedName": "gateway|io.spring2go.piggymetrics.gateway.GatewayApplication",
+    "filePath": "gateway/src/main/java/io/spring2go/piggymetrics/gateway/GatewayApplication.java",
+    "typeKind": "class",
+    "dependencies": [
+      "gateway|io.spring2go.cathelper.CatRestInterceptor"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)",
+      "public RestTemplate restTemplate()"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.repository.converter.DataPointIdReaderConverter": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.repository.converter.DataPointIdReaderConverter",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/repository/converter/DataPointIdReaderConverter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPointId"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public DataPointId convert(DBObject object)"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.service.AccountService": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.service.AccountService",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/service/AccountService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.domain.Account",
+      "account-service|io.spring2go.piggymetrics.account.domain.User"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract Account findByName(String accountName)",
+      " abstract Account create(User user)",
+      " abstract void saveChanges(String name, Account update)"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.service.AccountServiceImpl": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.service.AccountServiceImpl",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/service/AccountServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.CatAnnotation",
+      "account-service|io.spring2go.piggymetrics.account.client.StatisticsServiceClient",
+      "account-service|io.spring2go.piggymetrics.account.client.UserServiceClient",
+      "account-service|io.spring2go.piggymetrics.account.domain.Account",
+      "account-service|io.spring2go.piggymetrics.account.domain.Currency",
+      "account-service|io.spring2go.piggymetrics.account.domain.Saving",
+      "account-service|io.spring2go.piggymetrics.account.domain.User",
+      "account-service|io.spring2go.piggymetrics.account.repository.AccountRepository",
+      "account-service|io.spring2go.piggymetrics.account.service.AccountService"
+    ],
+    "extendsAndImplements": [
+      "account-service|io.spring2go.piggymetrics.account.service.AccountService"
+    ],
+    "javaDoc": "",
+    "methods": [
+      "public Account findByName(String accountName)",
+      "public Account create(User user)",
+      "public void saveChanges(String name, Account update)"
+    ]
+  },
+  "gateway|io.spring2go.piggymetrics.gateway.CatFilterConfigure": {
+    "qualifiedName": "gateway|io.spring2go.piggymetrics.gateway.CatFilterConfigure",
+    "filePath": "gateway/src/main/java/io/spring2go/piggymetrics/gateway/CatFilterConfigure.java",
+    "typeKind": "class",
+    "dependencies": [
+      "gateway|io.spring2go.cathelper.CatServletFilter"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public FilterRegistrationBean catFilter()"
+    ]
+  },
+  "registry|io.spring2go.piggymetrics.registry.RegistryApplication": {
+    "qualifiedName": "registry|io.spring2go.piggymetrics.registry.RegistryApplication",
+    "filePath": "registry/src/main/java/io/spring2go/piggymetrics/registry/RegistryApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "statistics-service|io.spring2go.cathelper.CatContext": {
+    "qualifiedName": "statistics-service|io.spring2go.cathelper.CatContext",
+    "filePath": "statistics-service/src/main/java/io/spring2go/cathelper/CatContext.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void addProperty(String key, String value)",
+      "public String getProperty(String key)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.service.NotificationService": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.service.NotificationService",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/NotificationService.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract void sendBackupNotifications()",
+      " abstract void sendRemindNotifications()"
+    ]
+  },
+  "account-service|io.spring2go.cathelper.CatServletFilter": {
+    "qualifiedName": "account-service|io.spring2go.cathelper.CatServletFilter",
+    "filePath": "account-service/src/main/java/io/spring2go/cathelper/CatServletFilter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "account-service|io.spring2go.cathelper.CatContext",
+      "account-service|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void init(FilterConfig filterConfig) throws ServletException",
+      "public void doFilter(ServletRequest servletRequest, ServletResponse servletResponse, FilterChain filterChain) throws IOException, ServletException",
+      "public void destroy()"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.repository.converter.FrequencyWriterConverter": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.repository.converter.FrequencyWriterConverter",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/repository/converter/FrequencyWriterConverter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Frequency"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public Integer convert(Frequency frequency)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.service.NotificationServiceImpl": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.service.NotificationServiceImpl",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/NotificationServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.CatAnnotation",
+      "notification-service|io.spring2go.piggymetrics.notification.client.AccountServiceClient",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationType",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient",
+      "notification-service|io.spring2go.piggymetrics.notification.service.EmailService",
+      "notification-service|io.spring2go.piggymetrics.notification.service.NotificationService",
+      "notification-service|io.spring2go.piggymetrics.notification.service.RecipientService"
+    ],
+    "extendsAndImplements": [
+      "notification-service|io.spring2go.piggymetrics.notification.service.NotificationService"
+    ],
+    "javaDoc": "",
+    "methods": [
+      "public void sendBackupNotifications()",
+      "public void sendRemindNotifications()"
+    ]
+  },
+  "notification-service|io.spring2go.cathelper.CatHttpConstants": {
+    "qualifiedName": "notification-service|io.spring2go.cathelper.CatHttpConstants",
+    "filePath": "notification-service/src/main/java/io/spring2go/cathelper/CatHttpConstants.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsService": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsService",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/StatisticsService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Account",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPoint"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract List<DataPoint> findByAccountName(String accountName)",
+      " abstract DataPoint save(String accountName, Account account)"
+    ]
+  },
+  "registry|io.spring2go.cathelper.CatHttpConstants": {
+    "qualifiedName": "registry|io.spring2go.cathelper.CatHttpConstants",
+    "filePath": "registry/src/main/java/io/spring2go/cathelper/CatHttpConstants.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.NotificationServiceApplication": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.NotificationServiceApplication",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/NotificationServiceApplication.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.repository.converter.FrequencyReaderConverter",
+      "notification-service|io.spring2go.piggymetrics.notification.repository.converter.FrequencyWriterConverter"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.controller.RecipientController": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.controller.RecipientController",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/controller/RecipientController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient",
+      "notification-service|io.spring2go.piggymetrics.notification.service.RecipientService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public Object getCurrentNotificationsSettings(@RequestHeader(\"X-S2G-USERNAME\") String accountName)",
+      "public Object saveCurrentNotificationsSettings(@RequestHeader(\"X-S2G-USERNAME\") String accountName, @Valid @RequestBody Recipient recipient)"
+    ]
+  },
+  "gateway|io.spring2go.cathelper.CatContext": {
+    "qualifiedName": "gateway|io.spring2go.cathelper.CatContext",
+    "filePath": "gateway/src/main/java/io/spring2go/cathelper/CatContext.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void addProperty(String key, String value)",
+      "public String getProperty(String key)"
+    ]
+  },
+  "gateway|io.spring2go.cathelper.CatServletFilter": {
+    "qualifiedName": "gateway|io.spring2go.cathelper.CatServletFilter",
+    "filePath": "gateway/src/main/java/io/spring2go/cathelper/CatServletFilter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "gateway|io.spring2go.cathelper.CatContext",
+      "gateway|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void init(FilterConfig filterConfig) throws ServletException",
+      "public void doFilter(ServletRequest servletRequest, ServletResponse servletResponse, FilterChain filterChain) throws IOException, ServletException",
+      "public void destroy()"
+    ]
+  },
+  "account-service|io.spring2go.cathelper.CatRestInterceptor": {
+    "qualifiedName": "account-service|io.spring2go.cathelper.CatRestInterceptor",
+    "filePath": "account-service/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java",
+    "typeKind": "class",
+    "dependencies": [
+      "account-service|io.spring2go.cathelper.CatContext",
+      "account-service|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ClientHttpResponse intercept(HttpRequest request, byte[] body, ClientHttpRequestExecution execution) throws IOException"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.CatAnnotation": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.CatAnnotation",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/CatAnnotation.java",
+    "typeKind": "annotation",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "registry|io.spring2go.cathelper.CatRestInterceptor": {
+    "qualifiedName": "registry|io.spring2go.cathelper.CatRestInterceptor",
+    "filePath": "registry/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java",
+    "typeKind": "class",
+    "dependencies": [
+      "registry|io.spring2go.cathelper.CatContext",
+      "registry|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ClientHttpResponse intercept(HttpRequest request, byte[] body, ClientHttpRequestExecution execution) throws IOException"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.CatFilterConfigure": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.CatFilterConfigure",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/CatFilterConfigure.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.cathelper.CatServletFilter"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public FilterRegistrationBean catFilter()"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/ExchangeRatesServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.CatAnnotation",
+      "statistics-service|io.spring2go.piggymetrics.statistics.client.ExchangeRatesClient",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.ExchangeRatesContainer",
+      "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesService"
+    ],
+    "extendsAndImplements": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesService"
+    ],
+    "javaDoc": "",
+    "methods": [
+      "public Map<Currency, BigDecimal> getCurrentRates()",
+      "public BigDecimal convert(Currency from, Currency to, BigDecimal amount)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.ItemMetric": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.ItemMetric",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/ItemMetric.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "Represents normalized {@link com.piggymetrics.statistics.domain.Item} object\nwith {@link Currency#getBase()} currency and {@link TimePeriod#getBase()} time period\n",
+    "methods": [
+      "public String getTitle()",
+      "public BigDecimal getAmount()",
+      "public boolean equals(Object o)",
+      "public int hashCode()"
+    ]
+  },
+  "notification-service|io.spring2go.cathelper.CatContext": {
+    "qualifiedName": "notification-service|io.spring2go.cathelper.CatContext",
+    "filePath": "notification-service/src/main/java/io/spring2go/cathelper/CatContext.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void addProperty(String key, String value)",
+      "public String getProperty(String key)"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.CatAnnotation": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.CatAnnotation",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/CatAnnotation.java",
+    "typeKind": "annotation",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.service.EmailService": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.service.EmailService",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/EmailService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationType",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract void send(NotificationType type, Recipient recipient, String attachment) throws MessagingException, IOException"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.domain.TimePeriod": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.domain.TimePeriod",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/TimePeriod.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/StatisticsServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.CatAnnotation",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Account",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Item",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Saving",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.TimePeriod",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPoint",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPointId",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.ItemMetric",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.StatisticMetric",
+      "statistics-service|io.spring2go.piggymetrics.statistics.repository.DataPointRepository",
+      "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesService",
+      "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsService"
+    ],
+    "extendsAndImplements": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsService"
+    ],
+    "javaDoc": "",
+    "methods": [
+      "public List<DataPoint> findByAccountName(String accountName)",
+      "public DataPoint save(String accountName, Account account)",
+      "private Map<StatisticMetric, BigDecimal> createStatisticMetrics(Set<ItemMetric> incomes, Set<ItemMetric> expenses, Saving saving)",
+      "private ItemMetric createItemMetric(Item item)"
+    ]
+  },
+  "gateway|io.spring2go.piggymetrics.gateway.filter.CatHeaderFilter": {
+    "qualifiedName": "gateway|io.spring2go.piggymetrics.gateway.filter.CatHeaderFilter",
+    "filePath": "gateway/src/main/java/io/spring2go/piggymetrics/gateway/filter/CatHeaderFilter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "gateway|io.spring2go.cathelper.CatContext",
+      "gateway|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public boolean shouldFilter()",
+      "public Object run()",
+      "public String filterType()",
+      "public int filterOrder()"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.domain.Item": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.domain.Item",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Item.java",
+    "typeKind": "class",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.domain.Currency",
+      "account-service|io.spring2go.piggymetrics.account.domain.TimePeriod"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String getTitle()",
+      "public void setTitle(String title)",
+      "public BigDecimal getAmount()",
+      "public void setAmount(BigDecimal amount)",
+      "public Currency getCurrency()",
+      "public void setCurrency(Currency currency)",
+      "public TimePeriod getPeriod()",
+      "public void setPeriod(TimePeriod period)",
+      "public String getIcon()",
+      "public void setIcon(String icon)"
+    ]
+  },
+  "gateway|io.spring2go.piggymetrics.gateway.filter.ValidationConfig": {
+    "qualifiedName": "gateway|io.spring2go.piggymetrics.gateway.filter.ValidationConfig",
+    "filePath": "gateway/src/main/java/io/spring2go/piggymetrics/gateway/filter/ValidationConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String getClientCredentials()",
+      "public void setClientCredentials(String creds)",
+      "public String getTokenIntrospectEndpoint()",
+      "public void setTokenIntrospectEndpoint(String endpoint)",
+      "public String getBase64Credentials()",
+      "public void initBase64Creds()"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Currency.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static Currency getBase()"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.domain.Account": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.domain.Account",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Account.java",
+    "typeKind": "class",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.domain.Saving"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String getName()",
+      "public void setName(String name)",
+      "public Date getLastSeen()",
+      "public void setLastSeen(Date lastSeen)",
+      "public List<Item> getIncomes()",
+      "public void setIncomes(List<Item> incomes)",
+      "public List<Item> getExpenses()",
+      "public void setExpenses(List<Item> expenses)",
+      "public Saving getSaving()",
+      "public void setSaving(Saving saving)",
+      "public String getNote()",
+      "public void setNote(String note)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.service.RecipientService": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.service.RecipientService",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/RecipientService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationType",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract Recipient findByAccountName(String accountName)",
+      " abstract List<Recipient> findReadyToNotify(NotificationType type)",
+      " abstract Recipient save(String accountName, Recipient recipient)",
+      " abstract void markNotified(NotificationType type, Recipient recipient)"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.controller.AccountController": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.controller.AccountController",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/controller/AccountController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.domain.Account",
+      "account-service|io.spring2go.piggymetrics.account.domain.User",
+      "account-service|io.spring2go.piggymetrics.account.service.AccountService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public Account getAccountByName(@PathVariable String name)",
+      "public Account getCurrentAccount(@RequestHeader(\"X-S2G-USERNAME\") String userName)",
+      "public void saveCurrentAccount(@RequestHeader(\"X-S2G-USERNAME\") String userName, @Valid @RequestBody Account account)",
+      "public Account createNewAccount(@Valid @RequestBody User user)"
+    ]
+  },
+  "gateway|io.spring2go.cathelper.CatRestInterceptor": {
+    "qualifiedName": "gateway|io.spring2go.cathelper.CatRestInterceptor",
+    "filePath": "gateway/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java",
+    "typeKind": "class",
+    "dependencies": [
+      "gateway|io.spring2go.cathelper.CatContext",
+      "gateway|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ClientHttpResponse intercept(HttpRequest request, byte[] body, ClientHttpRequestExecution execution) throws IOException"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.CatFilterConfigure": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.CatFilterConfigure",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/CatFilterConfigure.java",
+    "typeKind": "class",
+    "dependencies": [
+      "account-service|io.spring2go.cathelper.CatServletFilter"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public FilterRegistrationBean catFilter()"
+    ]
+  },
+  "notification-service|io.spring2go.cathelper.CatServletFilter": {
+    "qualifiedName": "notification-service|io.spring2go.cathelper.CatServletFilter",
+    "filePath": "notification-service/src/main/java/io/spring2go/cathelper/CatServletFilter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.cathelper.CatContext",
+      "notification-service|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void init(FilterConfig filterConfig) throws ServletException",
+      "public void doFilter(ServletRequest servletRequest, ServletResponse servletResponse, FilterChain filterChain) throws IOException, ServletException",
+      "public void destroy()"
+    ]
+  },
+  "notification-service|io.spring2go.cathelper.CatRestInterceptor": {
+    "qualifiedName": "notification-service|io.spring2go.cathelper.CatRestInterceptor",
+    "filePath": "notification-service/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.cathelper.CatContext",
+      "notification-service|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ClientHttpResponse intercept(HttpRequest request, byte[] body, ClientHttpRequestExecution execution) throws IOException"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.repository.AccountRepository": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.repository.AccountRepository",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/repository/AccountRepository.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.domain.Account"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract Account findByName(String name)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.controller.StatisticsController": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.controller.StatisticsController",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/controller/StatisticsController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Account",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPoint",
+      "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public List<DataPoint> getCurrentAccountStatistics(@RequestHeader(\"X-S2G-USERNAME\") String accountName)",
+      "public List<DataPoint> getStatisticsByAccountName(@PathVariable String accountName)",
+      "public void saveAccountStatistics(@PathVariable String accountName, @Valid @RequestBody Account account)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.service.RecipientServiceImpl": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.service.RecipientServiceImpl",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/RecipientServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.CatAnnotation",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationSettings",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationType",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient",
+      "notification-service|io.spring2go.piggymetrics.notification.repository.RecipientRepository",
+      "notification-service|io.spring2go.piggymetrics.notification.service.RecipientService"
+    ],
+    "extendsAndImplements": [
+      "notification-service|io.spring2go.piggymetrics.notification.service.RecipientService"
+    ],
+    "javaDoc": "",
+    "methods": [
+      "public Recipient findByAccountName(String accountName)",
+      "public Recipient save(String accountName, Recipient recipient)",
+      "public List<Recipient> findReadyToNotify(NotificationType type)",
+      "public void markNotified(NotificationType type, Recipient recipient)"
+    ]
+  },
+  "account-service|io.spring2go.cathelper.CatContext": {
+    "qualifiedName": "account-service|io.spring2go.cathelper.CatContext",
+    "filePath": "account-service/src/main/java/io/spring2go/cathelper/CatContext.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void addProperty(String key, String value)",
+      "public String getProperty(String key)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.StatisticsApplication": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.StatisticsApplication",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/StatisticsApplication.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.repository.converter.DataPointIdReaderConverter",
+      "statistics-service|io.spring2go.piggymetrics.statistics.repository.converter.DataPointIdWriterConverter"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.client.StatisticsServiceClient": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.client.StatisticsServiceClient",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/client/StatisticsServiceClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.CatAnnotation",
+      "account-service|io.spring2go.piggymetrics.account.client.StatisticsServiceClientFallback",
+      "account-service|io.spring2go.piggymetrics.account.domain.Account"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract void updateStatistics(@PathVariable(\"accountName\") String accountName, Account account)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.repository.RecipientRepository": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.repository.RecipientRepository",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/repository/RecipientRepository.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.CatAnnotation",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract Recipient findByAccountName(String name)",
+      " abstract List<Recipient> findReadyForBackup()",
+      " abstract List<Recipient> findReadyForRemind()"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/Recipient.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String getAccountName()",
+      "public void setAccountName(String accountName)",
+      "public String getEmail()",
+      "public void setEmail(String email)",
+      "public Map<NotificationType, NotificationSettings> getScheduledNotifications()",
+      "public void setScheduledNotifications(Map<NotificationType, NotificationSettings> scheduledNotifications)",
+      "public String toString()"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationType": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationType",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/NotificationType.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String getSubject()",
+      "public String getText()",
+      "public String getAttachment()"
+    ]
+  },
+  "statistics-service|io.spring2go.cathelper.CatHttpConstants": {
+    "qualifiedName": "statistics-service|io.spring2go.cathelper.CatHttpConstants",
+    "filePath": "statistics-service/src/main/java/io/spring2go/cathelper/CatHttpConstants.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.repository.converter.DataPointIdWriterConverter": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.repository.converter.DataPointIdWriterConverter",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/repository/converter/DataPointIdWriterConverter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPointId"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public DBObject convert(DataPointId id)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.CatFilterConfigure": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.CatFilterConfigure",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/CatFilterConfigure.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.cathelper.CatServletFilter"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public FilterRegistrationBean catFilter()"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPoint": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPoint",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/DataPoint.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPointId"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "Represents daily time series data point containing\ncurrent account state\n",
+    "methods": [
+      "public DataPointId getId()",
+      "public void setId(DataPointId id)",
+      "public Set<ItemMetric> getIncomes()",
+      "public void setIncomes(Set<ItemMetric> incomes)",
+      "public Set<ItemMetric> getExpenses()",
+      "public void setExpenses(Set<ItemMetric> expenses)",
+      "public Map<StatisticMetric, BigDecimal> getStatistics()",
+      "public void setStatistics(Map<StatisticMetric, BigDecimal> statistics)",
+      "public Map<Currency, BigDecimal> getRates()",
+      "public void setRates(Map<Currency, BigDecimal> rates)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.StatisticMetric": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.StatisticMetric",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/StatisticMetric.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "account-service|io.spring2go.piggymetrics.account.CatAopService": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.CatAopService",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/CatAopService.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public Object aroundMethod(ProceedingJoinPoint pjp)"
+    ]
+  },
+  "registry|io.spring2go.piggymetrics.registry.CatFilterConfigure": {
+    "qualifiedName": "registry|io.spring2go.piggymetrics.registry.CatFilterConfigure",
+    "filePath": "registry/src/main/java/io/spring2go/piggymetrics/registry/CatFilterConfigure.java",
+    "typeKind": "class",
+    "dependencies": [
+      "registry|io.spring2go.cathelper.CatServletFilter"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public FilterRegistrationBean catFilter()"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.controller.ErrorHandler": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.controller.ErrorHandler",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/controller/ErrorHandler.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void processValidationError(IllegalArgumentException e)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.Item": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.Item",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Item.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.TimePeriod"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String getTitle()",
+      "public void setTitle(String title)",
+      "public BigDecimal getAmount()",
+      "public void setAmount(BigDecimal amount)",
+      "public Currency getCurrency()",
+      "public void setCurrency(Currency currency)",
+      "public TimePeriod getPeriod()",
+      "public void setPeriod(TimePeriod period)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.CatAopService": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.CatAopService",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/CatAopService.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public Object aroundMethod(ProceedingJoinPoint pjp)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.repository.DataPointRepository": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.repository.DataPointRepository",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/repository/DataPointRepository.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.CatAnnotation"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract List<DataPoint> findByIdAccount(String account)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.service.EmailServiceImpl": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.service.EmailServiceImpl",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/EmailServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.CatAnnotation",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationType",
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient",
+      "notification-service|io.spring2go.piggymetrics.notification.service.EmailService"
+    ],
+    "extendsAndImplements": [
+      "notification-service|io.spring2go.piggymetrics.notification.service.EmailService"
+    ],
+    "javaDoc": "",
+    "methods": [
+      "public void send(NotificationType type, Recipient recipient, String attachment) throws MessagingException, IOException"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.Account": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.Account",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Account.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Saving"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public List<Item> getIncomes()",
+      "public void setIncomes(List<Item> incomes)",
+      "public List<Item> getExpenses()",
+      "public void setExpenses(List<Item> expenses)",
+      "public Saving getSaving()",
+      "public void setSaving(Saving saving)"
+    ]
+  },
+  "statistics-service|io.spring2go.cathelper.CatServletFilter": {
+    "qualifiedName": "statistics-service|io.spring2go.cathelper.CatServletFilter",
+    "filePath": "statistics-service/src/main/java/io/spring2go/cathelper/CatServletFilter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.cathelper.CatContext",
+      "statistics-service|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public void init(FilterConfig filterConfig) throws ServletException",
+      "public void doFilter(ServletRequest servletRequest, ServletResponse servletResponse, FilterChain filterChain) throws IOException, ServletException",
+      "public void destroy()"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.client.UserServiceClient": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.client.UserServiceClient",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/client/UserServiceClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.CatAnnotation"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract void createUser(@RequestParam(\"username\") String username, @RequestParam(\"password\") String password)"
+    ]
+  },
+  "notification-service|io.spring2go.piggymetrics.notification.repository.converter.FrequencyReaderConverter": {
+    "qualifiedName": "notification-service|io.spring2go.piggymetrics.notification.repository.converter.FrequencyReaderConverter",
+    "filePath": "notification-service/src/main/java/io/spring2go/piggymetrics/notification/repository/converter/FrequencyReaderConverter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "notification-service|io.spring2go.piggymetrics.notification.domain.Frequency"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public Frequency convert(Integer days)"
+    ]
+  },
+  "account-service|io.spring2go.cathelper.CatHttpConstants": {
+    "qualifiedName": "account-service|io.spring2go.cathelper.CatHttpConstants",
+    "filePath": "account-service/src/main/java/io/spring2go/cathelper/CatHttpConstants.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.TimePeriod": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.TimePeriod",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/TimePeriod.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public BigDecimal getBaseRatio()",
+      "public static TimePeriod getBase()"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.domain.Currency": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.domain.Currency",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Currency.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static Currency getDefault()"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.client.StatisticsServiceClientFallback": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.client.StatisticsServiceClientFallback",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/client/StatisticsServiceClientFallback.java",
+    "typeKind": "class",
+    "dependencies": [
+      "account-service|io.spring2go.piggymetrics.account.client.StatisticsServiceClient",
+      "account-service|io.spring2go.piggymetrics.account.domain.Account"
+    ],
+    "extendsAndImplements": [
+      "account-service|io.spring2go.piggymetrics.account.client.StatisticsServiceClient"
+    ],
+    "javaDoc": "",
+    "methods": [
+      "public void updateStatistics(String accountName, Account account)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesService": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesService",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/ExchangeRatesService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      " abstract Map<Currency, BigDecimal> getCurrentRates()",
+      " abstract BigDecimal convert(Currency from, Currency to, BigDecimal amount)"
+    ]
+  },
+  "statistics-service|io.spring2go.cathelper.CatRestInterceptor": {
+    "qualifiedName": "statistics-service|io.spring2go.cathelper.CatRestInterceptor",
+    "filePath": "statistics-service/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.cathelper.CatContext",
+      "statistics-service|io.spring2go.cathelper.CatHttpConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ClientHttpResponse intercept(HttpRequest request, byte[] body, ClientHttpRequestExecution execution) throws IOException"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPointId": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPointId",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/DataPointId.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String getAccount()",
+      "public Date getDate()",
+      "public String toString()"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.client.ExchangeRatesClientFallback": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.client.ExchangeRatesClientFallback",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/client/ExchangeRatesClientFallback.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.client.ExchangeRatesClient",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency",
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.ExchangeRatesContainer"
+    ],
+    "extendsAndImplements": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.client.ExchangeRatesClient"
+    ],
+    "javaDoc": "",
+    "methods": [
+      "public ExchangeRatesContainer getRates(Currency base)"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.AccountApplication": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.AccountApplication",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/AccountApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "statistics-service|io.spring2go.piggymetrics.statistics.domain.Saving": {
+    "qualifiedName": "statistics-service|io.spring2go.piggymetrics.statistics.domain.Saving",
+    "filePath": "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Saving.java",
+    "typeKind": "class",
+    "dependencies": [
+      "statistics-service|io.spring2go.piggymetrics.statistics.domain.Currency"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public BigDecimal getAmount()",
+      "public void setAmount(BigDecimal amount)",
+      "public Currency getCurrency()",
+      "public void setCurrency(Currency currency)",
+      "public BigDecimal getInterest()",
+      "public void setInterest(BigDecimal interest)",
+      "public Boolean getDeposit()",
+      "public void setDeposit(Boolean deposit)",
+      "public Boolean getCapitalization()",
+      "public void setCapitalization(Boolean capitalization)"
+    ]
+  },
+  "account-service|io.spring2go.piggymetrics.account.domain.User": {
+    "qualifiedName": "account-service|io.spring2go.piggymetrics.account.domain.User",
+    "filePath": "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/User.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String getUsername()",
+      "public void setUsername(String username)",
+      "public String getPassword()",
+      "public void setPassword(String password)"
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "version": "partition-aware-ucm-v1",
+  "updated_at": "2026-12-03T11:09:53.035707+08:00",
+  "definition": "mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE within services) - mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE across services); distinct unordered pairs; empty pair-set mean=0",
+  "model": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Spring/input/Spring.remodel",
+  "model_sha256": "11b712b6f27c990ddb86be946ceb57f0e1dd4b4cbc2787089db4df647bacfa02",
+  "changes": {
+    "protocol/compute_airms_metrics.py": {
+      "previous_sha256": "9884cba3b79daef9a7a2f2aa9b2ab5abd4b3b8692aa9f65af8217258d57a7bff",
+      "sha256": "2bf230042f3bdbf0cd0f6f9bb57a10fc510f1de4dfa5c81f16a937f790d299c4"
+    },
+    "protocol/ucm_metrics.py": {
+      "previous_sha256": null,
+      "sha256": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f"
+    },
+    "microminer/metrics.json": {
+      "previous_sha256": "049e1851a5ddf47e12072db24d8830da656896b28d4685ef119fba743054f66d",
+      "sha256": "049e1851a5ddf47e12072db24d8830da656896b28d4685ef119fba743054f66d",
+      "superseded_corrected_sha256": "09fdf2c46b2d63d84efc631bf5f09a5cbbee9e85f7af7530857a9133452c37f5",
+      "original_restored": true
+    },
+    "monoembed/metrics.json": {
+      "previous_sha256": "029624193d747e8e7119db18933ce3b6d5a5880bf3c693d25a02a550638e656e",
+      "sha256": "029624193d747e8e7119db18933ce3b6d5a5880bf3c693d25a02a550638e656e",
+      "superseded_corrected_sha256": "1661b49935e4f495817e982b2441bf058111016ea60adf96820d636d1dae677b",
+      "original_restored": true
+    },
+    "servicecutter/metrics.json": {
+      "previous_sha256": "5e19a22d60d42d155df36f5d857fb2885e77280214315314ebcae4cb9d44fbac",
+      "sha256": "5e19a22d60d42d155df36f5d857fb2885e77280214315314ebcae4cb9d44fbac",
+      "superseded_corrected_sha256": "9d168b074a5cd446ed001a55c09277e2600ab52e904ad34383c94fd6b4ed2c78",
+      "original_restored": true
+    },
+    "manifest.json": {
+      "previous_sha256": "d206b7e95149059e769e7c79baaa9f407a88291729aaf9fe6d008b0c7a19217e",
+      "sha256": "f936d830c9a62a520e63be867a5f3fee6521fa737cc0cbb05e4c4db47bc10e37"
+    },
+    "validation.json": {
+      "previous_sha256": "a90840d76b36afc995328b7551f8b4c516c46d4e3f915df37477dc2c65dfff15",
+      "sha256": "95ff22e0c53147831184b4d1f52b51f760a504ebf52074ab75943a340d74dbb8"
+    }
+  },
+  "results": [
+    {
+      "case": "Spring",
+      "method": "microminer",
+      "previous_UCM": 0.02088578088578093,
+      "UCM": 0.02088578088578093,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 59,
+      "total_use_cases": 66,
+      "issues": {
+        "ShopGoodsShopGoodsApiGoodsSkuImageServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopGoodsShopGoodsApiGoodsSkuStockServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopGoodsShopGoodsApiGoodsSkuTagServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopManageDashboardServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopSellerShopSellerApiSellerLoginServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopSellerShopSellerApiSellerSubscribeServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopUserShopUserApiAreaServiceImpl": [
+          "unknown_service_level_entity_access"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    },
+    {
+      "case": "Spring",
+      "method": "monoembed",
+      "previous_UCM": 0.02088578088578093,
+      "UCM": 0.02088578088578093,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 59,
+      "total_use_cases": 66,
+      "issues": {
+        "ShopGoodsShopGoodsApiGoodsSkuImageServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopGoodsShopGoodsApiGoodsSkuStockServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopGoodsShopGoodsApiGoodsSkuTagServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopManageDashboardServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopSellerShopSellerApiSellerLoginServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopSellerShopSellerApiSellerSubscribeServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopUserShopUserApiAreaServiceImpl": [
+          "unknown_service_level_entity_access"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    },
+    {
+      "case": "Spring",
+      "method": "servicecutter",
+      "previous_UCM": 0.02088578088578093,
+      "UCM": 0.02088578088578093,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 59,
+      "total_use_cases": 66,
+      "issues": {
+        "ShopGoodsShopGoodsApiGoodsSkuImageServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopGoodsShopGoodsApiGoodsSkuStockServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopGoodsShopGoodsApiGoodsSkuTagServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopManageDashboardServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopSellerShopSellerApiSellerLoginServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopSellerShopSellerApiSellerSubscribeServiceImpl": [
+          "unknown_service_level_entity_access"
+        ],
+        "ShopUserShopUserApiAreaServiceImpl": [
+          "unknown_service_level_entity_access"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    }
+  ],
+  "scope": "Corrected evaluator retained; all current baseline metrics restored byte-for-byte to the original experiment. No changes to UnifyMS, decompositions or Markdown.",
+  "no_api_calls": true,
+  "no_decomposition_changes": true,
+  "active_result_policy": "original_experiment_values_preserved",
+  "original_results_restored_at": "2026-12-03T11:17:31.147649+08:00",
+  "recomputed_results_role": "historical_diagnostic_only_not_active_results"
+}

@@ -1,0 +1,22 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"62e1280287cd0bc01dd95a0f318aba1610b13afeb310ca289be5a1c59bc68159",
+	"systems":[
+		{
+			"system":"CoCoME",
+			"status":"failed",
+			"error":"java.io.IOException: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/cocome/experiment/CoCoME/selection-jev.json",
+			"elapsedMillis":683.54375
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"CoCoME",
+			"status":"failed",
+			"elapsedMillis":681.6525
+		}
+	],
+	"endToEndMillis":683.558208
+}

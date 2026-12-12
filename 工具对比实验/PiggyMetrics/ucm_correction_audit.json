@@ -1,0 +1,87 @@
+{
+  "version": "partition-aware-ucm-v1",
+  "updated_at": "2026-12-03T11:09:53.035707+08:00",
+  "definition": "mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE within services) - mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE across services); distinct unordered pairs; empty pair-set mean=0",
+  "model": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/input/PiggyMetrics.remodel",
+  "model_sha256": "88bcf174ce5a8d9c719dda60f8f9f3380005c52064b48bd5b213c5bb0cec7af2",
+  "changes": {
+    "protocol/compute_airms_metrics.py": {
+      "previous_sha256": "9884cba3b79daef9a7a2f2aa9b2ab5abd4b3b8692aa9f65af8217258d57a7bff",
+      "sha256": "2bf230042f3bdbf0cd0f6f9bb57a10fc510f1de4dfa5c81f16a937f790d299c4"
+    },
+    "protocol/ucm_metrics.py": {
+      "previous_sha256": null,
+      "sha256": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f"
+    },
+    "microminer/metrics.json": {
+      "previous_sha256": "5d8406c93ac2bb3f902a834a4105b795772679c607008422c26be6d735f1af5a",
+      "sha256": "5d8406c93ac2bb3f902a834a4105b795772679c607008422c26be6d735f1af5a",
+      "superseded_corrected_sha256": "2225d7e0236d47a07bdd6c58e4c3102ba3246937d2cfbaefb1f2a53d8bdcf03a",
+      "original_restored": true
+    },
+    "monoembed/metrics.json": {
+      "previous_sha256": "9d90f7e1d5dcdfae52f1e3ea9571ac6c53da4763e0bf75d191d26bef8a8d92ab",
+      "sha256": "9d90f7e1d5dcdfae52f1e3ea9571ac6c53da4763e0bf75d191d26bef8a8d92ab",
+      "superseded_corrected_sha256": "173faf957acd3c984c690c7237e38ea082571ed41efe837f124e2e5e8f22758f",
+      "original_restored": true
+    },
+    "servicecutter/metrics.json": {
+      "previous_sha256": "27dd7fb36679b69363750b5b76b0e037af6431ee461b0beea4149c0684ed1b61",
+      "sha256": "27dd7fb36679b69363750b5b76b0e037af6431ee461b0beea4149c0684ed1b61",
+      "superseded_corrected_sha256": "14a969358ccbf782d7ed10cb404a7ba3101af52d6f84db83a16e6214bd63b008",
+      "original_restored": true
+    },
+    "manifest.json": {
+      "previous_sha256": "db1e03915ac1de600e6dea4e1466478386094fd6e306f14f47342a26fac6a9e1",
+      "sha256": "4a0ba5bdcf26f2c5f60137f433787dda4d0b57ba4d119a4d652ce2f4a865707f"
+    },
+    "validation.json": {
+      "previous_sha256": "df25d4c036bdfe38b890e4a9888b3d1847f7e6526345609eef18b666efc0a851",
+      "sha256": "3a4bac6a3f2e3cb64db7ec2a386fad1aa01ac1b95d6fc3994960d581db0964f0"
+    }
+  },
+  "results": [
+    {
+      "case": "PiggyMetrics",
+      "method": "microminer",
+      "previous_UCM": 0.05333333333333334,
+      "UCM": 0.05333333333333334,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 6,
+      "total_use_cases": 6,
+      "issues": {},
+      "diagnostic_corrected_UCM": -0.17840770466880182,
+      "diagnostic_status": "complete_model_projection"
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "monoembed",
+      "previous_UCM": 0.05333333333333334,
+      "UCM": 0.05333333333333334,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 6,
+      "total_use_cases": 6,
+      "issues": {},
+      "diagnostic_corrected_UCM": 0.4218418094559353,
+      "diagnostic_status": "complete_model_projection"
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "servicecutter",
+      "previous_UCM": 0.05333333333333334,
+      "UCM": 0.05333333333333334,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 6,
+      "total_use_cases": 6,
+      "issues": {},
+      "diagnostic_corrected_UCM": 0.16807367183159283,
+      "diagnostic_status": "complete_model_projection"
+    }
+  ],
+  "scope": "Corrected evaluator retained; all current baseline metrics restored byte-for-byte to the original experiment. No changes to UnifyMS, decompositions or Markdown.",
+  "no_api_calls": true,
+  "no_decomposition_changes": true,
+  "active_result_policy": "original_experiment_values_preserved",
+  "original_results_restored_at": "2026-12-03T11:17:31.147649+08:00",
+  "recomputed_results_role": "historical_diagnostic_only_not_active_results"
+}

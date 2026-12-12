@@ -1,0 +1,15 @@
+{
+  "case": "JavaOnlineTaxi",
+  "input": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/input/java-online-taxi.remodel",
+  "mode": "report",
+  "stages": [
+    {
+      "stage": "export-visualize-report",
+      "status": "success",
+      "seconds": 0.40251595799999995
+    }
+  ],
+  "status": "success",
+  "report": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/report/analysis.md",
+  "elapsedSeconds": 0.402624875
+}

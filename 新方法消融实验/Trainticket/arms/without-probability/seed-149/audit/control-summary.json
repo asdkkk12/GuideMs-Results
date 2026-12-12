@@ -1,0 +1,20 @@
+{
+	"mode":"off",
+	"status":"success",
+	"policyVersion":"online-novelty-gain-history-v1",
+	"promptVersion":"novelty-gain-history-choice-v2",
+	"contextHash":"e555400946e006737308404ddf20739a287c966a966a03574de1c755cc662500",
+	"auditDirectory":"/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/trainticket-four-arm-20261127/arms/without-probability/seed-149/audit",
+	"observedGenerations":100,
+	"decisionCount":9,
+	"requestCount":0,
+	"fallbackCount":0,
+	"finalProbability":0.5,
+	"knownTokens":0,
+	"usageComplete":true,
+	"totalTokens":0,
+	"totalResponseMillis":0.0,
+	"monitoringMillis":49539.169662000015,
+	"controlMillis":0.0,
+	"auditMillis":35.086244
+}

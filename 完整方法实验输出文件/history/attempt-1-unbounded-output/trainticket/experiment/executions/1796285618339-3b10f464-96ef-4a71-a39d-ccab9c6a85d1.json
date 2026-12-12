@@ -1,0 +1,22 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"1894796cafcb57d274a4127d3907a159516addda794f93e33b9f810ab93d4111",
+	"systems":[
+		{
+			"system":"Trainticket",
+			"status":"failed",
+			"error":"java.io.IOException: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/selection-jev.json",
+			"elapsedMillis":779.772834
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"Trainticket",
+			"status":"failed",
+			"elapsedMillis":777.636167
+		}
+	],
+	"endToEndMillis":779.783708
+}

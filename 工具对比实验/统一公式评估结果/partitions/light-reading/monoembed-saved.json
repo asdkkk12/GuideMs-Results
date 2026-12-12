@@ -1,0 +1,183 @@
+{
+  "method": "monoembed",
+  "run_id": "saved",
+  "service_count": 5,
+  "owners": {
+    "entities": {
+      "IndexBooklist": [
+        1
+      ],
+      "User": [
+        2
+      ],
+      "UserBookshelf": [
+        2
+      ],
+      "UserLikeSee": [
+        2
+      ],
+      "Book": [
+        3
+      ],
+      "BookAuthor": [
+        3
+      ],
+      "BookChapter": [
+        3
+      ],
+      "DataDictionary": [
+        3
+      ],
+      "IndexBanner": [
+        4
+      ],
+      "IndexBannerItem": [
+        4
+      ],
+      "IndexBooklistItem": [
+        4
+      ],
+      "IndexPageConfig": [
+        4
+      ]
+    },
+    "use_cases": {
+      "ReadingCloudAccountUserBookshelfServiceImpl": [
+        0
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl": [
+        2
+      ],
+      "ReadingCloudAccountUserServiceImpl": [
+        0
+      ],
+      "ReadingCloudBookBookChapterServiceImpl": [
+        0
+      ],
+      "ReadingCloudBookBookServiceImpl": [
+        0
+      ],
+      "ReadingCloudBookDataDictionaryServiceImpl": [
+        0
+      ],
+      "ReadingCloudHomepageBookCenterServiceImpl": [
+        0
+      ],
+      "ReadingCloudHomepageIndexBannerServiceImpl": [
+        4
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl": [
+        1
+      ],
+      "ReadingCloudHomepageIndexBooklistServiceImpl": [
+        1
+      ],
+      "ReadingCloudHomepageIndexPageConfigServiceImpl": [
+        1
+      ],
+      "ReadingCloudHomepageSearchServiceImpl": [
+        1
+      ]
+    },
+    "operations": {
+      "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplGetUserBookshelf": [
+        0
+      ],
+      "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplSyncUserBookshelf": [
+        0
+      ],
+      "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplUserBookshelfExistBook": [
+        0
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplGetBookLikesCount": [
+        2
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplGetUserLikeBookList": [
+        2
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplLikeSeeClick": [
+        2
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplUserLikeThisBook": [
+        2
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplLogin": [
+        0
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplLogout": [
+        0
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplRegister": [
+        0
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplUpdate": [
+        0
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplUpdatePassword": [
+        0
+      ],
+      "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplGetBookChapterListByBookId": [
+        0
+      ],
+      "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplGetChapterById": [
+        0
+      ],
+      "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplReadChapter": [
+        0
+      ],
+      "ReadingCloudBookBookServiceImpl::ReadingCloudBookBookServiceImplGetBookById": [
+        0
+      ],
+      "ReadingCloudBookBookServiceImpl::ReadingCloudBookBookServiceImplGetBookDetails": [
+        0
+      ],
+      "ReadingCloudBookDataDictionaryServiceImpl::ReadingCloudBookDataDictionaryServiceImplGetDictionarys": [
+        0
+      ],
+      "ReadingCloudHomepageBookCenterServiceImpl::ReadingCloudHomepageBookCenterServiceImplGetBookById": [
+        0
+      ],
+      "ReadingCloudHomepageIndexBannerServiceImpl::ReadingCloudHomepageIndexBannerServiceImplGetBannerVO": [
+        4
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistExchange": [
+        1
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistOrderBooks": [
+        1
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistPagingBooks": [
+        1
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistRandomBooks": [
+        1
+      ],
+      "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistById": [
+        1
+      ],
+      "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistVO": [
+        1
+      ],
+      "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetRandomIndexBooklistVO": [
+        1
+      ],
+      "ReadingCloudHomepageIndexPageConfigServiceImpl::ReadingCloudHomepageIndexPageConfigServiceImplGetIndexPageByType": [
+        1
+      ],
+      "ReadingCloudHomepageSearchServiceImpl::ReadingCloudHomepageSearchServiceImplGetHotSearchWordList": [
+        1
+      ],
+      "ReadingCloudHomepageSearchServiceImpl::ReadingCloudHomepageSearchServiceImplGetSearchResultBooks": [
+        1
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/light-reading/monoembed/decomposition.json",
+    "sha256": "43c4ff20b7cf005f09289a28e7cd7536576eb2e8367e1083bcf0fd30761865f4",
+    "saved_partition_retained": true,
+    "no_entity_hardening_or_completion": true,
+    "operation_ownership": "explicit operation partition if present; otherwise saved source-service ownership",
+    "uc_ownership": "saved UC owner > explicit relatedService > unanimous observed operation ownership; no voting or fallback"
+  }
+}

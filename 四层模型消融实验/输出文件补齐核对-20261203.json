@@ -1,0 +1,94 @@
+{
+  "checkedAt": "2026-12-03T15:47:42.807960+08:00",
+  "status": "filtered",
+  "restoredMissingCompanionFiles": [
+    {
+      "source": "/var/folders/6p/yvkzxb8965d2pv8t4pdvqhs40000gn/T/unifyms-cocome1-replace-nub97uyj/cocome1/report.md",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/cocome1/report.md",
+      "sha256": "aea64524abafbbc92d9fceed47019c9a84c746c22ae8d2d7123644a6f4b25318"
+    },
+    {
+      "source": "/var/folders/6p/yvkzxb8965d2pv8t4pdvqhs40000gn/T/unifyms-cocome1-replace-nub97uyj/cocome1/selected-ten.csv",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/cocome1/selected-ten.csv",
+      "sha256": "795598cbdbf706926c7ae688fede1e65edad5ca5cae1c60524de224fec904c97"
+    },
+    {
+      "source": "/var/folders/6p/yvkzxb8965d2pv8t4pdvqhs40000gn/T/unifyms-cocome1-replace-nub97uyj/cocome1/protocol.json",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/cocome1/protocol.json",
+      "sha256": "d3dda58c704f356fc6aad6e100e95aeb749d7296e75379e2a61e7cce24ee5923"
+    },
+    {
+      "source": "/var/folders/6p/yvkzxb8965d2pv8t4pdvqhs40000gn/T/unifyms-Library1-publish-2aegcc20/Library1/report.md",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/Library1/report.md",
+      "sha256": "2b782670c3d0584c9e2e14c6677d7fb98cca009b4160feb51ba9b2d40633ca3c"
+    },
+    {
+      "source": "/var/folders/6p/yvkzxb8965d2pv8t4pdvqhs40000gn/T/unifyms-Library1-publish-2aegcc20/Library1/selected-ten.csv",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/Library1/selected-ten.csv",
+      "sha256": "35cae88b842f62ea3987d9c4d607af8d7914ef6af15fe0b4612960289adffd93"
+    },
+    {
+      "source": "/var/folders/6p/yvkzxb8965d2pv8t4pdvqhs40000gn/T/unifyms-Library1-publish-2aegcc20/Library1/protocol.json",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/Library1/protocol.json",
+      "sha256": "96be693e966065d242b662ac33c6971730105a052250caa3ac59c423887deda8"
+    },
+    {
+      "source": "/var/folders/6p/yvkzxb8965d2pv8t4pdvqhs40000gn/T/unifyms-loan1-publish-1876orb8/loan1/selected-ten.csv",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/loan1/selected-ten.csv",
+      "sha256": "d1b9216dae4244356a67106810284badef9ca5278455d0f5d6ad2470a98ce947"
+    },
+    {
+      "source": "/var/folders/6p/yvkzxb8965d2pv8t4pdvqhs40000gn/T/unifyms-loan1-publish-1876orb8/loan1/protocol.json",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/loan1/protocol.json",
+      "sha256": "bff906e0d9953ddeeb66b680ddbb73a3e9a37eac432e93818a88fd23fccd96cc"
+    }
+  ],
+  "originalFormalRunsSupplemented": 120,
+  "cases": [
+    {
+      "folder": "cocome1",
+      "case": "COCOME",
+      "source": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/cocome-input-layers-rerun-20261130-225548",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/cocome1/原始五组消融输出",
+      "originalRuns": 40,
+      "originalGroupCounts": {
+        "without-usecases": 10,
+        "without-entities": 10,
+        "without-operations": 10,
+        "without-actors": 10
+      },
+      "selectedRuns": 10,
+      "inputSha256": "b0d36476c404b6692ddd7ceb82089cde7388e2804d26b2580cdf89e06e075f1c"
+    },
+    {
+      "folder": "Library1",
+      "case": "library",
+      "source": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/library-input-layers-20261130-230041",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/Library1/原始五组消融输出",
+      "originalRuns": 40,
+      "originalGroupCounts": {
+        "without-usecases": 10,
+        "without-entities": 10,
+        "without-operations": 10,
+        "without-actors": 10
+      },
+      "selectedRuns": 10,
+      "inputSha256": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79"
+    },
+    {
+      "folder": "loan1",
+      "case": "loan",
+      "source": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/loan-input-layers-20261130-230516",
+      "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/loan1/原始五组消融输出",
+      "originalRuns": 40,
+      "originalGroupCounts": {
+        "without-usecases": 10,
+        "without-entities": 10,
+        "without-operations": 10,
+        "without-actors": 10
+      },
+      "selectedRuns": 10,
+      "inputSha256": "d2571e3c889b921a0a10548a2f6ba554e203059de7fc08f3efa2020fd492aed5"
+    }
+  ]
+}

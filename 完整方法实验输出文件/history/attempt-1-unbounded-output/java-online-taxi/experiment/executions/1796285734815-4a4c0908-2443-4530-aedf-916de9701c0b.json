@@ -1,0 +1,22 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"b98d86005efe2e0f2f8ad02e7cc5b751f7b77d31eb717c716fcf4c2f7842c4eb",
+	"systems":[
+		{
+			"system":"JavaOnlineTaxi",
+			"status":"failed",
+			"error":"java.io.IOException: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/selection-jev.json",
+			"elapsedMillis":749.859916
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"JavaOnlineTaxi",
+			"status":"failed",
+			"elapsedMillis":748.030333
+		}
+	],
+	"endToEndMillis":749.890375
+}

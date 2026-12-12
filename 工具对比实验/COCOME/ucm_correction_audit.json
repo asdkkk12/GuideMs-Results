@@ -1,0 +1,99 @@
+{
+  "version": "partition-aware-ucm-v1",
+  "updated_at": "2026-12-03T11:09:53.035707+08:00",
+  "definition": "mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE within services) - mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE across services); distinct unordered pairs; empty pair-set mean=0",
+  "model": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/COCOME/input/cocome.remodel",
+  "model_sha256": "b3d2432b76cf0aecc30888d89b57a2c3071d5059b3e447a984cdc4f521e43a79",
+  "changes": {
+    "protocol/compute_airms_metrics.py": {
+      "previous_sha256": "9884cba3b79daef9a7a2f2aa9b2ab5abd4b3b8692aa9f65af8217258d57a7bff",
+      "sha256": "2bf230042f3bdbf0cd0f6f9bb57a10fc510f1de4dfa5c81f16a937f790d299c4"
+    },
+    "protocol/ucm_metrics.py": {
+      "previous_sha256": null,
+      "sha256": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f"
+    },
+    "microminer/metrics.json": {
+      "previous_sha256": "9f95f8ae6de9afc840dafecf297e4f060e2fbb60253f2ee500fc4604e21a80e6",
+      "sha256": "9f95f8ae6de9afc840dafecf297e4f060e2fbb60253f2ee500fc4604e21a80e6",
+      "superseded_corrected_sha256": "c28c2b17365417aad77ac2dc3f4346b6a749b1a10e3f600dde36c09134df8046",
+      "original_restored": true
+    },
+    "monoembed/metrics.json": {
+      "previous_sha256": "3d2b545d03c195db2202e20a4db82811bf96093cea0584f8b7c9f6f984a6093e",
+      "sha256": "3d2b545d03c195db2202e20a4db82811bf96093cea0584f8b7c9f6f984a6093e",
+      "superseded_corrected_sha256": "3c5034be22a8ebbff84ec44ccba30f7b63c8489ae47d9eac1979eb62a06e16db",
+      "original_restored": true
+    },
+    "servicecutter/metrics.json": {
+      "previous_sha256": "b2a628e49563c5ae16a747b5f98ce64876f2f002982f97eced2bcdcc3aaf1754",
+      "sha256": "b2a628e49563c5ae16a747b5f98ce64876f2f002982f97eced2bcdcc3aaf1754",
+      "superseded_corrected_sha256": "95baa448dcb1949cfe586c4ba47da2d2493d58dd53a3834dbd2664b360dcd9b2",
+      "original_restored": true
+    },
+    "manifest.json": {
+      "previous_sha256": "3424be6a3de082a28f260df9cb08535ef2de02a5539f06982e7d2b83de5d7347",
+      "sha256": "1f89a41d2b5cd77c5d7c44c36d703aaa9206d7fb1bda8667d628a9321498767c"
+    },
+    "validation.json": {
+      "previous_sha256": "659899d8e97b20a0514a9277eb61cf78733de24776bba536f5cc4c0994055c46",
+      "sha256": "20c12e011fd299840b79b9d1bfb12fcae6c8f9f1efc3f07cda8ce8ff56377cb8"
+    }
+  },
+  "results": [
+    {
+      "case": "COCOME",
+      "method": "microminer",
+      "previous_UCM": 0.15283000598199173,
+      "UCM": 0.15283000598199173,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 9,
+      "total_use_cases": 10,
+      "issues": {
+        "openCashDesk": [
+          "unknown_service_level_entity_access"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    },
+    {
+      "case": "COCOME",
+      "method": "monoembed",
+      "previous_UCM": 0.15283000598199173,
+      "UCM": 0.15283000598199173,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 9,
+      "total_use_cases": 10,
+      "issues": {
+        "openCashDesk": [
+          "unknown_service_level_entity_access"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    },
+    {
+      "case": "COCOME",
+      "method": "servicecutter",
+      "previous_UCM": 0.15283000598199173,
+      "UCM": 0.15283000598199173,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 9,
+      "total_use_cases": 10,
+      "issues": {
+        "openCashDesk": [
+          "unknown_service_level_entity_access"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    }
+  ],
+  "scope": "Corrected evaluator retained; all current baseline metrics restored byte-for-byte to the original experiment. No changes to UnifyMS, decompositions or Markdown.",
+  "no_api_calls": true,
+  "no_decomposition_changes": true,
+  "active_result_policy": "original_experiment_values_preserved",
+  "original_results_restored_at": "2026-12-03T11:17:31.147649+08:00",
+  "recomputed_results_role": "historical_diagnostic_only_not_active_results"
+}

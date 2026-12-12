@@ -1,0 +1,79 @@
+{
+  "0": [
+    "com.jayden.apiboss.service.CarService",
+    "com.jayden.apidriver.service.UserService",
+    "com.jayden.apidriver.service.VerifyCodeService",
+    "com.jayden.internalcommon.dto.DicDistrict"
+  ],
+  "1": [
+    "com.jayden.apiboss.service.DriverCarBindingRelationshipService"
+  ],
+  "10": [
+    "com.jayden.servicemap.remote.MapDicDistrictClient"
+  ],
+  "11": [
+    "com.jayden.servicemap.remote.PointClient",
+    "com.jayden.servicemap.service.ServiceMapService",
+    "com.jayden.servicemap.service.TerminalService"
+  ],
+  "12": [
+    "com.jayden.servicemap.remote.ServiceClient"
+  ],
+  "13": [
+    "com.jayden.servicemap.remote.TerminalClient"
+  ],
+  "14": [
+    "com.jayden.servicemap.service.DirectionService"
+  ],
+  "15": [
+    "com.jayden.internalcommon.dto.DriverUser",
+    "com.jayden.servicemap.service.PointService"
+  ],
+  "16": [
+    "com.jayden.servicemap.service.TrackService"
+  ],
+  "17": [
+    "com.jayden.internalcommon.dto.PriceRule",
+    "com.jayden.serviceorder.service.OrderInfoService"
+  ],
+  "18": [
+    "com.jayden.serviceorder.entity.OrderInfo",
+    "com.jayden.serviceverifycode.service.VerifyCodeService"
+  ],
+  "2": [
+    "com.jayden.apiboss.service.DriverUserService",
+    "com.jayden.servicedriveruser.service.DriverUserService"
+  ],
+  "3": [
+    "com.jayden.apidriver.service.PointService",
+    "com.jayden.servicemap.service.DicDistrictService"
+  ],
+  "4": [
+    "com.jayden.apipassenger.service.ForecastPriceService",
+    "com.jayden.serviceprice.service.PriceService"
+  ],
+  "5": [
+    "com.jayden.apipassenger.service.OrderService",
+    "com.jayden.servicemap.remote.MapDirectionClient"
+  ],
+  "6": [
+    "com.jayden.apipassenger.service.TokenService",
+    "com.jayden.internalcommon.dto.PassengerUser",
+    "com.jayden.servicemap.remote.TrackClient"
+  ],
+  "7": [
+    "com.jayden.apipassenger.service.UserService",
+    "com.jayden.apipassenger.service.VerifyCodeService",
+    "com.jayden.internalcommon.dto.Car",
+    "com.jayden.servicepassengeruser.service.UserService"
+  ],
+  "8": [
+    "com.jayden.internalcommon.dto.DriverCarBindingRelationship",
+    "com.jayden.internalcommon.dto.DriverUserWorkStatus",
+    "com.jayden.servicedriveruser.service.CarService"
+  ],
+  "9": [
+    "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService",
+    "com.jayden.servicedriveruser.service.DriverUserWorkStatusService"
+  ]
+}

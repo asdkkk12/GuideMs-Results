@@ -1,0 +1,87 @@
+{
+  "primaryPdfScore": 0.6799242424242424,
+  "isolatedZeroSensitivity": 0.30492424242424243,
+  "services": [
+    {
+      "service": "0",
+      "classes": 5,
+      "functionalProxies": 0,
+      "operations": 0,
+      "P": 0,
+      "R": 0,
+      "isolated": true,
+      "Instability": 1
+    },
+    {
+      "service": "1",
+      "classes": 5,
+      "functionalProxies": 0,
+      "operations": 0,
+      "P": 0,
+      "R": 0,
+      "isolated": true,
+      "Instability": 1
+    },
+    {
+      "service": "2",
+      "classes": 6,
+      "functionalProxies": 1,
+      "operations": 1,
+      "P": 0,
+      "R": 0,
+      "isolated": true,
+      "Instability": 1
+    },
+    {
+      "service": "3",
+      "classes": 150,
+      "functionalProxies": 10,
+      "operations": 78,
+      "P": 4,
+      "R": 2,
+      "isolated": false,
+      "Instability": 0.6666666666666666
+    },
+    {
+      "service": "4",
+      "classes": 119,
+      "functionalProxies": 11,
+      "operations": 22,
+      "P": 3,
+      "R": 8,
+      "isolated": false,
+      "Instability": 0.2727272727272727
+    },
+    {
+      "service": "5",
+      "classes": 150,
+      "functionalProxies": 14,
+      "operations": 92,
+      "P": 1,
+      "R": 5,
+      "isolated": false,
+      "Instability": 0.16666666666666666
+    },
+    {
+      "service": "6",
+      "classes": 150,
+      "functionalProxies": 14,
+      "operations": 97,
+      "P": 7,
+      "R": 0,
+      "isolated": false,
+      "Instability": 1.0
+    },
+    {
+      "service": "7",
+      "classes": 150,
+      "functionalProxies": 16,
+      "operations": 69,
+      "P": 3,
+      "R": 6,
+      "isolated": false,
+      "Instability": 0.3333333333333333
+    }
+  ],
+  "policy": "All groups retained; no post-hoc deletion or reassignment."
+}

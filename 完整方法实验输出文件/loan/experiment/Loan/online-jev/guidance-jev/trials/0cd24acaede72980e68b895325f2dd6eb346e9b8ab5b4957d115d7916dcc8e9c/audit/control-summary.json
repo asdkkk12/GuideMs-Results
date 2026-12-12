@@ -1,0 +1,20 @@
+{
+	"mode":"jev",
+	"status":"success",
+	"policyVersion":"online-novelty-gain-history-v1",
+	"promptVersion":"novelty-gain-history-choice-v2",
+	"contextHash":"7483375ccb34c81fb87668cb847a54b21ef07a5eb1ce227a2285f58b5fc119df",
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/loan/experiment/Loan/online-jev/guidance-jev/trials/0cd24acaede72980e68b895325f2dd6eb346e9b8ab5b4957d115d7916dcc8e9c/audit",
+	"observedGenerations":200,
+	"decisionCount":19,
+	"requestCount":19,
+	"fallbackCount":0,
+	"finalProbability":0.85,
+	"knownTokens":0,
+	"usageComplete":false,
+	"totalTokens":null,
+	"totalResponseMillis":15573.487001999998,
+	"monitoringMillis":16026.860873,
+	"controlMillis":15575.007001000002,
+	"auditMillis":81.845251
+}

@@ -1,0 +1,2310 @@
+{
+  "case": "trainticket",
+  "input_file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/trainticket/input/trainticket.remodel",
+  "input_sha256": "50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3",
+  "native_generation_input_sha256": "50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3",
+  "generation_inputs_identical": true,
+  "source_snapshot": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/trainticket-input-layers-20261130-230801/trainticket/full/seed-101/search-model.json",
+  "source_snapshot_sha256": "1e33afb1395422a52f825e1a0e1efc82ae0fdcf2bf90181f7fc05d25fe13e8ab",
+  "entities": {
+    "Price": {
+      "attributes": [
+        "BasicPriceRate",
+        "FirstClassPriceRate",
+        "Id",
+        "RouteId",
+        "TrainType"
+      ],
+      "own_attributes": [
+        "BasicPriceRate",
+        "FirstClassPriceRate",
+        "Id",
+        "RouteId",
+        "TrainType"
+      ],
+      "parent": null,
+      "references": [
+        "PriceInfo",
+        "Route",
+        "Train"
+      ]
+    },
+    "PriceInfo": {
+      "attributes": [
+        "BasicPriceRate",
+        "FirstClassPriceRate",
+        "Id",
+        "RouteId",
+        "TrainType"
+      ],
+      "own_attributes": [
+        "BasicPriceRate",
+        "FirstClassPriceRate",
+        "Id",
+        "RouteId",
+        "TrainType"
+      ],
+      "parent": null,
+      "references": [
+        "Route",
+        "Train"
+      ]
+    },
+    "Assurance": {
+      "attributes": [
+        "Id",
+        "OrderId",
+        "Type"
+      ],
+      "own_attributes": [
+        "Id",
+        "OrderId",
+        "Type"
+      ],
+      "parent": null,
+      "references": [
+        "AssuranceTypeBean",
+        "PlainAssurance",
+        "User"
+      ]
+    },
+    "AssuranceTypeBean": {
+      "attributes": [
+        "Index",
+        "Name",
+        "Price"
+      ],
+      "own_attributes": [
+        "Index",
+        "Name",
+        "Price"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "PlainAssurance": {
+      "attributes": [
+        "Id",
+        "OrderId",
+        "TypeIndex",
+        "TypeName",
+        "TypePrice"
+      ],
+      "own_attributes": [
+        "Id",
+        "OrderId",
+        "TypeIndex",
+        "TypeName",
+        "TypePrice"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "User": {
+      "attributes": [
+        "DocumentNum",
+        "DocumentType",
+        "Email",
+        "Gender",
+        "Password",
+        "Roles",
+        "UserId",
+        "UserName"
+      ],
+      "own_attributes": [
+        "DocumentNum",
+        "DocumentType",
+        "Email",
+        "Gender",
+        "Password",
+        "Roles",
+        "UserId",
+        "UserName"
+      ],
+      "parent": null,
+      "references": [
+        "Assurance"
+      ]
+    },
+    "AuthDto": {
+      "attributes": [
+        "Password",
+        "UserId",
+        "Username"
+      ],
+      "own_attributes": [
+        "Password",
+        "UserId",
+        "Username"
+      ],
+      "parent": null,
+      "references": [
+        "User"
+      ]
+    },
+    "BasicAuthDto": {
+      "attributes": [
+        "Password",
+        "Username",
+        "VerficationCode"
+      ],
+      "own_attributes": [
+        "Password",
+        "Username",
+        "VerficationCode"
+      ],
+      "parent": null,
+      "references": [
+        "User"
+      ]
+    },
+    "TokenDto": {
+      "attributes": [
+        "Token",
+        "UserId",
+        "Username"
+      ],
+      "own_attributes": [
+        "Token",
+        "UserId",
+        "Username"
+      ],
+      "parent": null,
+      "references": [
+        "User"
+      ]
+    },
+    "GetAccountByIdInfo": {
+      "attributes": [
+        "AccoutId"
+      ],
+      "own_attributes": [
+        "AccoutId"
+      ],
+      "parent": null,
+      "references": [
+        "Accout"
+      ]
+    },
+    "GetAccountByIdResult": {
+      "attributes": [
+        "Message",
+        "Status"
+      ],
+      "own_attributes": [
+        "Message",
+        "Status"
+      ],
+      "parent": null,
+      "references": [
+        "Accout"
+      ]
+    },
+    "GetOrderByIdInfo": {
+      "attributes": [
+        "OrderId"
+      ],
+      "own_attributes": [
+        "OrderId"
+      ],
+      "parent": null,
+      "references": [
+        "Order"
+      ]
+    },
+    "Order": {
+      "attributes": [
+        "AccoutId",
+        "BoughtData",
+        "CoachNumber",
+        "ContactsDocumentNumber",
+        "ContactsName",
+        "DocumentType",
+        "From",
+        "Id",
+        "Price",
+        "SeatClass",
+        "SeatNumber",
+        "Status",
+        "To",
+        "TrainNumber",
+        "TravelDate",
+        "TravelTime"
+      ],
+      "own_attributes": [
+        "AccoutId",
+        "BoughtData",
+        "CoachNumber",
+        "ContactsDocumentNumber",
+        "ContactsName",
+        "DocumentType",
+        "From",
+        "Id",
+        "Price",
+        "SeatClass",
+        "SeatNumber",
+        "Status",
+        "To",
+        "TrainNumber",
+        "TravelDate",
+        "TravelTime"
+      ],
+      "parent": null,
+      "references": [
+        "OrderAlterInfo",
+        "OrderInfo"
+      ]
+    },
+    "OrderAlterInfo": {
+      "attributes": [
+        "AccoutId",
+        "LoginToken",
+        "PreviousOrderId"
+      ],
+      "own_attributes": [
+        "AccoutId",
+        "LoginToken",
+        "PreviousOrderId"
+      ],
+      "parent": null,
+      "references": [
+        "Order"
+      ]
+    },
+    "OrderInfo": {
+      "attributes": [
+        "BoughtDateEnd",
+        "BoughtDateStart",
+        "EnableBoughtDateQuery",
+        "EnableStateQuery",
+        "EnableTravelDateQuery",
+        "LoginId",
+        "State",
+        "TravelDateEnd",
+        "TravelDateStart"
+      ],
+      "own_attributes": [
+        "BoughtDateEnd",
+        "BoughtDateStart",
+        "EnableBoughtDateQuery",
+        "EnableStateQuery",
+        "EnableTravelDateQuery",
+        "LoginId",
+        "State",
+        "TravelDateEnd",
+        "TravelDateStart"
+      ],
+      "parent": null,
+      "references": [
+        "Order"
+      ]
+    },
+    "Accout": {
+      "attributes": [
+        "AccoutId",
+        "DocumentNum",
+        "DocumentType",
+        "Email",
+        "Gender",
+        "Id",
+        "LoginId",
+        "Money",
+        "Name",
+        "Password"
+      ],
+      "own_attributes": [
+        "AccoutId",
+        "DocumentNum",
+        "DocumentType",
+        "Email",
+        "Gender",
+        "Id",
+        "LoginId",
+        "Money",
+        "Name",
+        "Password"
+      ],
+      "parent": null,
+      "references": [
+        "Balance"
+      ]
+    },
+    "Config": {
+      "attributes": [
+        "Description",
+        "Name",
+        "Value"
+      ],
+      "own_attributes": [
+        "Description",
+        "Name",
+        "Value"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "ConsignPrice": {
+      "attributes": [
+        "BeyondPrice",
+        "Id",
+        "Index",
+        "InitialPrice",
+        "InitialWeight",
+        "WithinPrice"
+      ],
+      "own_attributes": [
+        "BeyondPrice",
+        "Id",
+        "Index",
+        "InitialPrice",
+        "InitialWeight",
+        "WithinPrice"
+      ],
+      "parent": null,
+      "references": [
+        "Consign"
+      ]
+    },
+    "Consign": {
+      "attributes": [
+        "AccoutId",
+        "Consignee",
+        "From",
+        "HandleDate",
+        "Id",
+        "IsWithin",
+        "OrderId",
+        "Phone",
+        "TargetDate",
+        "To",
+        "Weight"
+      ],
+      "own_attributes": [
+        "AccoutId",
+        "Consignee",
+        "From",
+        "HandleDate",
+        "Id",
+        "IsWithin",
+        "OrderId",
+        "Phone",
+        "TargetDate",
+        "To",
+        "Weight"
+      ],
+      "parent": null,
+      "references": [
+        "ConsignPrice",
+        "ConsignRecord"
+      ]
+    },
+    "ConsignRecord": {
+      "attributes": [
+        "Consignee",
+        "From",
+        "HandleDate",
+        "Id",
+        "IsWithin",
+        "OrderId",
+        "Phone",
+        "TargetDate",
+        "To",
+        "Weight"
+      ],
+      "own_attributes": [
+        "Consignee",
+        "From",
+        "HandleDate",
+        "Id",
+        "IsWithin",
+        "OrderId",
+        "Phone",
+        "TargetDate",
+        "To",
+        "Weight"
+      ],
+      "parent": null,
+      "references": [
+        "Consign"
+      ]
+    },
+    "GetPriceDomain": {
+      "attributes": [
+        "IsWithinRegion",
+        "Weight"
+      ],
+      "own_attributes": [
+        "IsWithinRegion",
+        "Weight"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "InsertConsignRecordResult": {
+      "attributes": [
+        "Message",
+        "Status"
+      ],
+      "own_attributes": [
+        "Message",
+        "Status"
+      ],
+      "parent": null,
+      "references": [
+        "ConsignRecord"
+      ]
+    },
+    "Contacts": {
+      "attributes": [
+        "AccountId",
+        "DocumentNumber",
+        "Id",
+        "Name",
+        "PhoneNumber"
+      ],
+      "own_attributes": [
+        "AccountId",
+        "DocumentNumber",
+        "Id",
+        "Name",
+        "PhoneNumber"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "Delivery": {
+      "attributes": [
+        "FoodName",
+        "Id",
+        "OrderId",
+        "StationName",
+        "StoreName"
+      ],
+      "own_attributes": [
+        "FoodName",
+        "Id",
+        "OrderId",
+        "StationName",
+        "StoreName"
+      ],
+      "parent": null,
+      "references": [
+        "DeliveryInfo"
+      ]
+    },
+    "DeliveryInfo": {
+      "attributes": [
+        "DeliveryTime",
+        "OrderId"
+      ],
+      "own_attributes": [
+        "DeliveryTime",
+        "OrderId"
+      ],
+      "parent": null,
+      "references": [
+        "Delivery"
+      ]
+    },
+    "FoodDeliveryOrder": {
+      "attributes": [
+        "CreatedTime",
+        "DeliveryFee",
+        "DeliveryTime",
+        "FoodList",
+        "Id",
+        "SeatNo",
+        "StationFoodStoreId",
+        "TripId"
+      ],
+      "own_attributes": [
+        "CreatedTime",
+        "DeliveryFee",
+        "DeliveryTime",
+        "FoodList",
+        "Id",
+        "SeatNo",
+        "StationFoodStoreId",
+        "TripId"
+      ],
+      "parent": null,
+      "references": [
+        "Food"
+      ]
+    },
+    "SeatInfo": {
+      "attributes": [
+        "OrderId",
+        "SeatNo"
+      ],
+      "own_attributes": [
+        "OrderId",
+        "SeatNo"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "StationFoodStore": {
+      "attributes": [
+        "BusinessTime",
+        "DeliveryFee",
+        "FoodList",
+        "Id",
+        "StationId",
+        "StoreName",
+        "Telephone"
+      ],
+      "own_attributes": [
+        "BusinessTime",
+        "DeliveryFee",
+        "FoodList",
+        "Id",
+        "StationId",
+        "StoreName",
+        "Telephone"
+      ],
+      "parent": null,
+      "references": [
+        "Food"
+      ]
+    },
+    "TripOrderInfo": {
+      "attributes": [
+        "OrderId",
+        "TripId"
+      ],
+      "own_attributes": [
+        "OrderId",
+        "TripId"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "AllTripFood": {
+      "attributes": [
+        "FoodStoreList",
+        "TrainFoodList"
+      ],
+      "own_attributes": [
+        "FoodStoreList",
+        "TrainFoodList"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "Food": {
+      "attributes": [
+        "FoodName",
+        "FoodType",
+        "Id",
+        "OrderId",
+        "Price",
+        "StationName",
+        "StoreName"
+      ],
+      "own_attributes": [
+        "FoodName",
+        "FoodType",
+        "Id",
+        "OrderId",
+        "Price",
+        "StationName",
+        "StoreName"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "Balance": {
+      "attributes": [
+        "Balance",
+        "UserId"
+      ],
+      "own_attributes": [
+        "Balance",
+        "UserId"
+      ],
+      "parent": null,
+      "references": [
+        "Accout"
+      ]
+    },
+    "Money": {
+      "attributes": [
+        "Id",
+        "Name",
+        "Type",
+        "UserId"
+      ],
+      "own_attributes": [
+        "Id",
+        "Name",
+        "Type",
+        "UserId"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "Payment": {
+      "attributes": [
+        "Id",
+        "OrderId",
+        "Price",
+        "Type",
+        "UserId"
+      ],
+      "own_attributes": [
+        "Id",
+        "OrderId",
+        "Price",
+        "Type",
+        "UserId"
+      ],
+      "parent": null,
+      "references": [
+        "OutsidePaymentInfo",
+        "PaymentInfo"
+      ]
+    },
+    "OutsidePaymentInfo": {
+      "attributes": [
+        "OrderId",
+        "Price",
+        "UserId"
+      ],
+      "own_attributes": [
+        "OrderId",
+        "Price",
+        "UserId"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "PaymentInfo": {
+      "attributes": [
+        "OrderId",
+        "Price",
+        "TripId",
+        "UserId"
+      ],
+      "own_attributes": [
+        "OrderId",
+        "Price",
+        "TripId",
+        "UserId"
+      ],
+      "parent": null,
+      "references": [
+        "Payment"
+      ]
+    },
+    "Mail": {
+      "attributes": [
+        "Attachment",
+        "ContentType",
+        "MailBcc",
+        "MailCc",
+        "MailContent",
+        "MailFrom",
+        "MailSubject",
+        "MailTo"
+      ],
+      "own_attributes": [
+        "Attachment",
+        "ContentType",
+        "MailBcc",
+        "MailCc",
+        "MailContent",
+        "MailFrom",
+        "MailSubject",
+        "MailTo"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "NotifyInfo": {
+      "attributes": [
+        "Email",
+        "EndPlace",
+        "Id",
+        "OrderNumber",
+        "Price",
+        "SeatClass",
+        "SeatNumber",
+        "SendStatus",
+        "StartPlace",
+        "StartTime",
+        "Time",
+        "UserName"
+      ],
+      "own_attributes": [
+        "Email",
+        "EndPlace",
+        "Id",
+        "OrderNumber",
+        "Price",
+        "SeatClass",
+        "SeatNumber",
+        "SendStatus",
+        "StartPlace",
+        "StartTime",
+        "Time",
+        "UserName"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "PriceConfig": {
+      "attributes": [
+        "BasicPriceRate",
+        "FirstClassPriceRate",
+        "Id",
+        "RouteId",
+        "TrainType"
+      ],
+      "own_attributes": [
+        "BasicPriceRate",
+        "FirstClassPriceRate",
+        "Id",
+        "RouteId",
+        "TrainType"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "RebookInfo": {
+      "attributes": [
+        "LoginId",
+        "OldTripId",
+        "OrderId",
+        "SeatType",
+        "Time",
+        "TripId"
+      ],
+      "own_attributes": [
+        "LoginId",
+        "OldTripId",
+        "OrderId",
+        "SeatType",
+        "Time",
+        "TripId"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "Route": {
+      "attributes": [
+        "Distances",
+        "EndStation",
+        "Id",
+        "StartStation",
+        "Stations"
+      ],
+      "own_attributes": [
+        "Distances",
+        "EndStation",
+        "Id",
+        "StartStation",
+        "Stations"
+      ],
+      "parent": null,
+      "references": [
+        "RouteInfo"
+      ]
+    },
+    "RouteInfo": {
+      "attributes": [
+        "DistanceList",
+        "EndStation",
+        "Id",
+        "StartStation",
+        "StationList"
+      ],
+      "own_attributes": [
+        "DistanceList",
+        "EndStation",
+        "Id",
+        "StartStation",
+        "StationList"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "SecurityConfig": {
+      "attributes": [
+        "Description",
+        "Id",
+        "Name",
+        "Value"
+      ],
+      "own_attributes": [
+        "Description",
+        "Id",
+        "Name",
+        "Value"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "Station": {
+      "attributes": [
+        "Id",
+        "Name",
+        "StayTime"
+      ],
+      "own_attributes": [
+        "Id",
+        "Name",
+        "StayTime"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "TrainFood": {
+      "attributes": [
+        "FoodList",
+        "Id",
+        "TripId"
+      ],
+      "own_attributes": [
+        "FoodList",
+        "Id",
+        "TripId"
+      ],
+      "parent": null,
+      "references": [
+        "Food"
+      ]
+    },
+    "Train": {
+      "attributes": [
+        "AverageSpeed",
+        "ConfortClass",
+        "EconomyClass",
+        "Id",
+        "Name"
+      ],
+      "own_attributes": [
+        "AverageSpeed",
+        "ConfortClass",
+        "EconomyClass",
+        "Id",
+        "Name"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "Seat": {
+      "attributes": [
+        "DestStation",
+        "SeatType",
+        "StartStation",
+        "Stations",
+        "TrainNumber",
+        "TravelDate"
+      ],
+      "own_attributes": [
+        "DestStation",
+        "SeatType",
+        "StartStation",
+        "Stations",
+        "TrainNumber",
+        "TravelDate"
+      ],
+      "parent": null,
+      "references": [
+        "Station"
+      ]
+    },
+    "Travel": {
+      "attributes": [
+        "DepartureTime",
+        "EndPlace",
+        "StartPlace"
+      ],
+      "own_attributes": [
+        "DepartureTime",
+        "EndPlace",
+        "StartPlace"
+      ],
+      "parent": null,
+      "references": [
+        "Trip"
+      ]
+    },
+    "Trip": {
+      "attributes": [
+        "EndTime",
+        "Id",
+        "RouteId",
+        "StartStationName",
+        "StartTime",
+        "StationsName",
+        "TerminalStationName",
+        "TrainName"
+      ],
+      "own_attributes": [
+        "EndTime",
+        "Id",
+        "RouteId",
+        "StartStationName",
+        "StartTime",
+        "StationsName",
+        "TerminalStationName",
+        "TrainName"
+      ],
+      "parent": null,
+      "references": [
+        "Route",
+        "Train",
+        "TripId"
+      ]
+    },
+    "TripId": {
+      "attributes": [
+        "Number",
+        "Type"
+      ],
+      "own_attributes": [
+        "Number",
+        "Type"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "AdminTrip": {
+      "attributes": [],
+      "own_attributes": [],
+      "parent": null,
+      "references": [
+        "Route",
+        "Train",
+        "Trip"
+      ]
+    },
+    "TripAllDetail": {
+      "attributes": [
+        "Message",
+        "Status"
+      ],
+      "own_attributes": [
+        "Message",
+        "Status"
+      ],
+      "parent": null,
+      "references": [
+        "Trip",
+        "TripResponse"
+      ]
+    },
+    "TripResponse": {
+      "attributes": [
+        "ConfortClass",
+        "EconomyClass",
+        "EndTime",
+        "PriceForConfortClass",
+        "PriceForEconomyClass",
+        "RouteId",
+        "StartStationName",
+        "StartTime",
+        "StationsName",
+        "TerminalStationName",
+        "TrainName"
+      ],
+      "own_attributes": [
+        "ConfortClass",
+        "EconomyClass",
+        "EndTime",
+        "PriceForConfortClass",
+        "PriceForEconomyClass",
+        "RouteId",
+        "StartStationName",
+        "StartTime",
+        "StationsName",
+        "TerminalStationName",
+        "TrainName"
+      ],
+      "parent": null,
+      "references": [
+        "TripId"
+      ]
+    },
+    "TravelAdvanceResultInfo": {
+      "attributes": [
+        "EndStation",
+        "EndTime",
+        "NumberOfRestTicketFirstClass",
+        "NumberOfRestTicketSecondClass",
+        "PriceForFirstClassSeat",
+        "PriceForSecondClassSeat",
+        "StartStation",
+        "StartTime",
+        "StopStations",
+        "TrainTypeId",
+        "TripId"
+      ],
+      "own_attributes": [
+        "EndStation",
+        "EndTime",
+        "NumberOfRestTicketFirstClass",
+        "NumberOfRestTicketSecondClass",
+        "PriceForFirstClassSeat",
+        "PriceForSecondClassSeat",
+        "StartStation",
+        "StartTime",
+        "StopStations",
+        "TrainTypeId",
+        "TripId"
+      ],
+      "parent": null,
+      "references": [
+        "Seat",
+        "Station",
+        "Train",
+        "Trip"
+      ]
+    },
+    "TransferTravelResult": {
+      "attributes": [
+        "FirstSectionResult",
+        "SecondSectionResult"
+      ],
+      "own_attributes": [
+        "FirstSectionResult",
+        "SecondSectionResult"
+      ],
+      "parent": null,
+      "references": [
+        "TripResponse"
+      ]
+    },
+    "TravelAdvanceResultUnit": {
+      "attributes": [
+        "EndStation",
+        "EndTime",
+        "NumberOfRestTicketSecondSeat",
+        "PriceForSecondClassSet",
+        "StartStation",
+        "StartTime",
+        "StopStations",
+        "TrainType",
+        "TripId"
+      ],
+      "own_attributes": [
+        "EndStation",
+        "EndTime",
+        "NumberOfRestTicketSecondSeat",
+        "PriceForSecondClassSet",
+        "StartStation",
+        "StartTime",
+        "StopStations",
+        "TrainType",
+        "TripId"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "WaitListOrder": {
+      "attributes": [
+        "AccountId",
+        "ContactsDocumentNumber",
+        "ContactsDocumentType",
+        "ContactsId",
+        "ContactsName",
+        "Id",
+        "SeatType",
+        "TrainNumber",
+        "TravelTime"
+      ],
+      "own_attributes": [
+        "AccountId",
+        "ContactsDocumentNumber",
+        "ContactsDocumentType",
+        "ContactsId",
+        "ContactsName",
+        "Id",
+        "SeatType",
+        "TrainNumber",
+        "TravelTime"
+      ],
+      "parent": null,
+      "references": [
+        "Accout",
+        "Seat",
+        "Train"
+      ]
+    },
+    "WaitListOrderVO": {
+      "attributes": [
+        "AccoutId",
+        "ContactsId",
+        "From",
+        "Price",
+        "SeatType",
+        "Time",
+        "To",
+        "TripId"
+      ],
+      "own_attributes": [
+        "AccoutId",
+        "ContactsId",
+        "From",
+        "Price",
+        "SeatType",
+        "Time",
+        "To",
+        "TripId"
+      ],
+      "parent": null,
+      "references": [
+        "Accout",
+        "Seat",
+        "Trip"
+      ]
+    }
+  },
+  "use_cases": {
+    "manageContacts": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "manageStation": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "manageTrain": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "manageConfig": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "managePrice": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "manageOrder": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "executeOrder": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "manageRoute": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "manageTravel": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "manageUser": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "manageAssurance": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "queryForTravel": {
+      "entities": null,
+      "operation_ids": [
+        "TrainticketSystem::queryForTravel"
+      ],
+      "observed_operation_names": [
+        "queryForTravel"
+      ],
+      "access_issues": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "QueryForTravelService::queryStation",
+            "QueryForTravelService::queryTrain",
+            "QueryForTravelService::queryRoute",
+            "QueryForTravelService::showPrice"
+          ]
+        }
+      ],
+      "related_service": "QueryForTravelService",
+      "actors": [
+        "Customer"
+      ]
+    },
+    "cancelTicket": {
+      "entities": null,
+      "operation_ids": [
+        "TrainticketSystem::cancelTicket"
+      ],
+      "observed_operation_names": [
+        "cancelTicket"
+      ],
+      "access_issues": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "CancelTicketService::queryOrder",
+            "CancelTicketService::modifyOrder",
+            "CancelTicketService::caculate",
+            "CancelTicketService::drawback",
+            "CancelTicketService::queryUser",
+            "CancelTicketService::sendNotification"
+          ]
+        }
+      ],
+      "related_service": "CancelTicketService",
+      "actors": [
+        "Customer"
+      ]
+    },
+    "manageConsignPrice": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Worker"
+      ]
+    },
+    "getPriceByWeightAndRegion": {
+      "entities": [
+        "PriceConfig"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::getPriceByWeightAndRegion"
+      ],
+      "observed_operation_names": [
+        "getPriceByWeightAndRegion"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "manageConsign": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Worker"
+      ]
+    },
+    "executeTicket": {
+      "entities": [
+        "Order"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::executeTicket"
+      ],
+      "observed_operation_names": [
+        "executeTicket"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "manageFoodDelivery": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "TrainStaff"
+      ]
+    },
+    "updateTripId": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "TrainStaff"
+      ]
+    },
+    "updateSeatNo": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "TrainStaff"
+      ]
+    },
+    "updateDeliveryTime": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "TrainStaff"
+      ]
+    },
+    "manageFood": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "pay": {
+      "entities": null,
+      "operation_ids": [
+        "TrainticketSystem::pay"
+      ],
+      "observed_operation_names": [
+        "pay"
+      ],
+      "access_issues": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "PayService::queryOder",
+            "PayService::queryAccout",
+            "PayService::sendEmial"
+          ]
+        }
+      ],
+      "related_service": "PayService",
+      "actors": [
+        "Customer"
+      ]
+    },
+    "addMoney": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "manageAccout": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "createAccout": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "drawBack": {
+      "entities": [],
+      "operation_ids": [
+        "TrainticketSystem::drawBack"
+      ],
+      "observed_operation_names": [
+        "drawBack"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "payDifference": {
+      "entities": [
+        "Order",
+        "Payment"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::payDifference"
+      ],
+      "observed_operation_names": [
+        "payDifference"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "preserve_success": {
+      "entities": [],
+      "operation_ids": [
+        "TrainticketSystem::preserve_success"
+      ],
+      "observed_operation_names": [
+        "preserve_success"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Email"
+      ]
+    },
+    "order_create_success": {
+      "entities": [],
+      "operation_ids": [
+        "TrainticketSystem::order_create_success"
+      ],
+      "observed_operation_names": [
+        "order_create_success"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Email"
+      ]
+    },
+    "order_changed_success": {
+      "entities": [],
+      "operation_ids": [
+        "TrainticketSystem::order_changed_success"
+      ],
+      "observed_operation_names": [
+        "order_changed_success"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Email"
+      ]
+    },
+    "order_cancel_success": {
+      "entities": [],
+      "operation_ids": [
+        "TrainticketSystem::order_cancel_success"
+      ],
+      "observed_operation_names": [
+        "order_cancel_success"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Email"
+      ]
+    },
+    "securityInfoCheck": {
+      "entities": [
+        "Order",
+        "SecurityConfig"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::securityInfoCheck"
+      ],
+      "observed_operation_names": [
+        "securityInfoCheck"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "managePayment": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "preserve": {
+      "entities": null,
+      "operation_ids": [
+        "TrainticketSystem::preserve"
+      ],
+      "observed_operation_names": [
+        "preserve"
+      ],
+      "access_issues": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "PreserveService::checkSecurity",
+            "PreserveService::queryContacts",
+            "PreserveService::queryTravels",
+            "PreserveService::queryTravelInfo",
+            "PreserveService::createNewOrder",
+            "PreserveService::buyAssurance",
+            "PreserveService::addFoodOrder",
+            "PreserveService::addConsign"
+          ]
+        }
+      ],
+      "related_service": "PreserveService",
+      "actors": [
+        "Customer"
+      ]
+    },
+    "rebook": {
+      "entities": null,
+      "operation_ids": [
+        "TrainticketSystem::rebook"
+      ],
+      "observed_operation_names": [
+        "rebook"
+      ],
+      "access_issues": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "RebookService::getOrder",
+            "RebookService::getTrip",
+            "RebookService::modifyNewOder",
+            "RebookService::setNewRoute",
+            "RebookService::setNewTrain",
+            "RebookService::setNewSeat"
+          ]
+        }
+      ],
+      "related_service": "RebookService",
+      "actors": [
+        "Customer"
+      ]
+    },
+    "getCheapestRoutes": {
+      "entities": [
+        "Travel"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::getCheapestRoutes"
+      ],
+      "observed_operation_names": [
+        "getCheapestRoutes"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "getQuickestRoutes": {
+      "entities": [
+        "Travel"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::getQuickestRoutes"
+      ],
+      "observed_operation_names": [
+        "getQuickestRoutes"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "getMinStopStations": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "manageSeat": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "distributeSeat": {
+      "entities": [
+        "Order"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::distributeSeat"
+      ],
+      "observed_operation_names": [
+        "distributeSeat"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "manageSecurityConfig": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Admin"
+      ]
+    },
+    "getFoodStores": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "getTrainFood": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "getTransferResult": {
+      "entities": [
+        "Travel"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::getTransferResult"
+      ],
+      "observed_operation_names": [
+        "getTransferResult"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "getByCheapestTravel": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "getByQuickestTravel": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "getByMinStation": {
+      "entities": [
+        "Route",
+        "Seat",
+        "Train"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::getByMinStation"
+      ],
+      "observed_operation_names": [
+        "getByMinStation"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    },
+    "manageWaitListOrders": {
+      "entities": null,
+      "operation_ids": [],
+      "observed_operation_names": [],
+      "access_issues": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "related_service": null,
+      "actors": [
+        "TrainStaff"
+      ]
+    },
+    "getLeftTicketOfInterval": {
+      "entities": [
+        "Config",
+        "Order"
+      ],
+      "operation_ids": [
+        "TrainticketSystem::getLeftTicketOfInterval"
+      ],
+      "observed_operation_names": [
+        "getLeftTicketOfInterval"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "Customer"
+      ]
+    }
+  },
+  "operations": {
+    "CancelTicketService::caculate": {
+      "service": "CancelTicketService",
+      "name": "caculate",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "CancelTicketService::drawback": {
+      "service": "CancelTicketService",
+      "name": "drawback",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "CancelTicketService::modifyOrder": {
+      "service": "CancelTicketService",
+      "name": "modifyOrder",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "CancelTicketService::queryOrder": {
+      "service": "CancelTicketService",
+      "name": "queryOrder",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "CancelTicketService::queryUser": {
+      "service": "CancelTicketService",
+      "name": "queryUser",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "CancelTicketService::sendNotification": {
+      "service": "CancelTicketService",
+      "name": "sendNotification",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PayService::queryAccout": {
+      "service": "PayService",
+      "name": "queryAccout",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PayService::queryOder": {
+      "service": "PayService",
+      "name": "queryOder",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PayService::sendEmial": {
+      "service": "PayService",
+      "name": "sendEmial",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PreserveService::addConsign": {
+      "service": "PreserveService",
+      "name": "addConsign",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PreserveService::addFoodOrder": {
+      "service": "PreserveService",
+      "name": "addFoodOrder",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PreserveService::buyAssurance": {
+      "service": "PreserveService",
+      "name": "buyAssurance",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PreserveService::checkSecurity": {
+      "service": "PreserveService",
+      "name": "checkSecurity",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PreserveService::createNewOrder": {
+      "service": "PreserveService",
+      "name": "createNewOrder",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PreserveService::queryContacts": {
+      "service": "PreserveService",
+      "name": "queryContacts",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PreserveService::queryTravelInfo": {
+      "service": "PreserveService",
+      "name": "queryTravelInfo",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "PreserveService::queryTravels": {
+      "service": "PreserveService",
+      "name": "queryTravels",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "QueryForTravelService::queryRoute": {
+      "service": "QueryForTravelService",
+      "name": "queryRoute",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "QueryForTravelService::queryStation": {
+      "service": "QueryForTravelService",
+      "name": "queryStation",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "QueryForTravelService::queryTrain": {
+      "service": "QueryForTravelService",
+      "name": "queryTrain",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "QueryForTravelService::showPrice": {
+      "service": "QueryForTravelService",
+      "name": "showPrice",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "RebookService::getOrder": {
+      "service": "RebookService",
+      "name": "getOrder",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "RebookService::getTrip": {
+      "service": "RebookService",
+      "name": "getTrip",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "RebookService::modifyNewOder": {
+      "service": "RebookService",
+      "name": "modifyNewOder",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "RebookService::setNewRoute": {
+      "service": "RebookService",
+      "name": "setNewRoute",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "RebookService::setNewSeat": {
+      "service": "RebookService",
+      "name": "setNewSeat",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "RebookService::setNewTrain": {
+      "service": "RebookService",
+      "name": "setNewTrain",
+      "declared": true,
+      "has_contract": false,
+      "entities": null
+    },
+    "TrainticketSystem::cancelTicket": {
+      "service": "TrainticketSystem",
+      "name": "cancelTicket",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Accout",
+        "Order"
+      ]
+    },
+    "TrainticketSystem::distributeSeat": {
+      "service": "TrainticketSystem",
+      "name": "distributeSeat",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Order"
+      ]
+    },
+    "TrainticketSystem::drawBack": {
+      "service": "TrainticketSystem",
+      "name": "drawBack",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "TrainticketSystem::excuteOrder": {
+      "service": "TrainticketSystem",
+      "name": "excuteOrder",
+      "declared": false,
+      "has_contract": true,
+      "entities": []
+    },
+    "TrainticketSystem::executeTicket": {
+      "service": "TrainticketSystem",
+      "name": "executeTicket",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Order"
+      ]
+    },
+    "TrainticketSystem::getByCheapest": {
+      "service": "TrainticketSystem",
+      "name": "getByCheapest",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Route",
+        "Seat",
+        "Train"
+      ]
+    },
+    "TrainticketSystem::getByMinStation": {
+      "service": "TrainticketSystem",
+      "name": "getByMinStation",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Route",
+        "Seat",
+        "Train"
+      ]
+    },
+    "TrainticketSystem::getByQuickest": {
+      "service": "TrainticketSystem",
+      "name": "getByQuickest",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Route",
+        "Seat",
+        "Train"
+      ]
+    },
+    "TrainticketSystem::getCheapestRoutes": {
+      "service": "TrainticketSystem",
+      "name": "getCheapestRoutes",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Travel"
+      ]
+    },
+    "TrainticketSystem::getLeftTicketOfInterval": {
+      "service": "TrainticketSystem",
+      "name": "getLeftTicketOfInterval",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Config",
+        "Order"
+      ]
+    },
+    "TrainticketSystem::getMinStopRoutes": {
+      "service": "TrainticketSystem",
+      "name": "getMinStopRoutes",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Travel"
+      ]
+    },
+    "TrainticketSystem::getPriceByWeightAndRegion": {
+      "service": "TrainticketSystem",
+      "name": "getPriceByWeightAndRegion",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "PriceConfig"
+      ]
+    },
+    "TrainticketSystem::getQuickestRoutes": {
+      "service": "TrainticketSystem",
+      "name": "getQuickestRoutes",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Travel"
+      ]
+    },
+    "TrainticketSystem::getTransferResult": {
+      "service": "TrainticketSystem",
+      "name": "getTransferResult",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Travel"
+      ]
+    },
+    "TrainticketSystem::order_cancel_success": {
+      "service": "TrainticketSystem",
+      "name": "order_cancel_success",
+      "declared": false,
+      "has_contract": true,
+      "entities": []
+    },
+    "TrainticketSystem::order_changed_success": {
+      "service": "TrainticketSystem",
+      "name": "order_changed_success",
+      "declared": false,
+      "has_contract": true,
+      "entities": []
+    },
+    "TrainticketSystem::order_create_success": {
+      "service": "TrainticketSystem",
+      "name": "order_create_success",
+      "declared": false,
+      "has_contract": true,
+      "entities": []
+    },
+    "TrainticketSystem::pay": {
+      "service": "TrainticketSystem",
+      "name": "pay",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Order",
+        "Payment"
+      ]
+    },
+    "TrainticketSystem::payDifference": {
+      "service": "TrainticketSystem",
+      "name": "payDifference",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Order",
+        "Payment"
+      ]
+    },
+    "TrainticketSystem::preserve": {
+      "service": "TrainticketSystem",
+      "name": "preserve",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Assurance",
+        "Consign",
+        "Contacts",
+        "Food",
+        "Order",
+        "SecurityConfig",
+        "Travel",
+        "User"
+      ]
+    },
+    "TrainticketSystem::preserve_success": {
+      "service": "TrainticketSystem",
+      "name": "preserve_success",
+      "declared": false,
+      "has_contract": true,
+      "entities": []
+    },
+    "TrainticketSystem::queryForTravel": {
+      "service": "TrainticketSystem",
+      "name": "queryForTravel",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Price",
+        "Route",
+        "Station",
+        "Train"
+      ]
+    },
+    "TrainticketSystem::rebook": {
+      "service": "TrainticketSystem",
+      "name": "rebook",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Order",
+        "Travel"
+      ]
+    },
+    "TrainticketSystem::securityInfoCheck": {
+      "service": "TrainticketSystem",
+      "name": "securityInfoCheck",
+      "declared": false,
+      "has_contract": true,
+      "entities": [
+        "Order",
+        "SecurityConfig"
+      ]
+    }
+  },
+  "scenario_relations": [],
+  "unsupported_scenario_relations": [],
+  "counts": {
+    "entities": 58,
+    "use_cases": 50,
+    "operations": 51,
+    "declared_operations": 30,
+    "contract_operations": 24
+  }
+}

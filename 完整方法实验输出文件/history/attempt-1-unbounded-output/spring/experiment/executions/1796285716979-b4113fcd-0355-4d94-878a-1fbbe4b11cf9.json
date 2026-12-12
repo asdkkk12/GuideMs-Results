@@ -1,0 +1,21 @@
+{
+	"command":"calibrate",
+	"profile":"formal",
+	"binding":"37490cfb257c25e16eb5f48dc4b0cba0ff905436a54228c18022cb60c8edb78a",
+	"systems":[
+		{
+			"system":"Spring",
+			"status":"success",
+			"elapsedMillis":92089.048125
+		}
+	],
+	"events":[
+		{
+			"stage":"calibrate",
+			"system":"Spring",
+			"status":"success",
+			"elapsedMillis":92086.284875
+		}
+	],
+	"endToEndMillis":92089.063417
+}

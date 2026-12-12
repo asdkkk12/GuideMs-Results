@@ -1,0 +1,8 @@
+{
+  "endpoint": "https://api.chatfire.cn/v1/chat/completions",
+  "sourceWindow": "cocome/experiment/CoCoME/online-jev/guidance-jev/trials/e7399410a25f76097637bb0c31660a78cde43fbccd67919094a66e0f47a539b5/guidance/window-0060.json",
+  "time": "2026-12-03T18:07:42.899390+08:00",
+  "test": "single repeat of actual formerly failed generation request",
+  "httpStatus": 403,
+  "errorResponse": "{\"error\":{\"message\":\"用户 [726] 配额不足\",\"type\":\"rix_api_error\",\"param\":\"\",\"code\":\"insufficient_quota\"}}"
+}

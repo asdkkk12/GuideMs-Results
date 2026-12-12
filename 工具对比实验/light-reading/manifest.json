@@ -1,0 +1,51 @@
+{
+  "case": "LightReading",
+  "input_original": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/Light-Reading",
+  "input_sha256": "ea351f34e84f80608396be88552199eaadf18e39a5778f1738b8adbd4cc49530",
+  "java_source_tree_hash": "467e41e5213ef4bda94be220750477b8ce14793ab267f8dd61e78151c41c28ee",
+  "formal_seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "protocol_hashes": {
+    "compute_airms_metrics.py": "2bf230042f3bdbf0cd0f6f9bb57a10fc510f1de4dfa5c81f16a937f790d299c4",
+    "microminer_remodel_decompose.py": "feeb9af1adb7ebaa87a20373a330832fd2c096cdf68c585a14d0b2be1cbbd5d2",
+    "api_decompose.py": "2c7249234738aeb844c72b0d0fdff1b54cf1870123738f1c474b5b9dae4a5169",
+    "light_reading_extract.py": "8d5b10e9f53e453aa5b57d48612bb09bf4ea419414004abaf69540a1abc27eda",
+    "light_reading_prepare_embeddings.py": "b6c5a5c0889b4d734bd8f7b9ec3457e4747215ae87768c76739899040033445c",
+    "light_reading_servicecutter.py": "89b143333496a4c22c3762e0145750810c3196d3d93c358f37174f21390da068",
+    "light_reading_servicecutter_bridge.py": "12aef13860abed08781f9860eeeb4759cb67078f541bb5cbcbb980ee92098db5",
+    "run_light_reading_comparison.py": "323b28d48d750d76c037692fdd3a68a893e6cd945d031dae6524cc4dd3480b3e",
+    "report_light_reading_comparison.py": "07eb4f1cdc7a8783fd85687403686221d75b27fa7dcb31dc3d0413b9a8aabc16",
+    "remodel_to_microminer_input.py": "c124b12fef284cd9d821284f866b52b66857b3a40a6a5b7796ef996e9bb49a5b",
+    "remodelparse.patch": "5697c38a07c0257dcaa0cca4ba8dff328f6b8f18c7c4cba2863ed3d97d8d9169",
+    "Selectors.patch": "7691d240f57708a4deaa92e00d2495e33e5d02e59dff74ba7a6674bfb356d63a",
+    "remodel_to_servicecutter.py": "0cea3456126ca31edd03f6d93a77ca70f49db0007bc5a02eed3d3ee8e60fa27a",
+    "ucm_metrics.py": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f"
+  },
+  "status": "completed",
+  "formal_runs_completed": 10,
+  "jev_requests": 1,
+  "strict_req_exports": 10,
+  "ucm_revision": {
+    "version": "partition-aware-ucm-v1",
+    "updated_at": "2026-12-03T11:09:53.035707+08:00",
+    "audit": "ucm_correction_audit.json",
+    "evaluator_sha256": "2bf230042f3bdbf0cd0f6f9bb57a10fc510f1de4dfa5c81f16a937f790d299c4",
+    "module_sha256": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f",
+    "historical_logs_and_markdown_not_rewritten": true,
+    "unifyms_results_not_modified": true,
+    "result_policy": "original_experiment_values_preserved",
+    "original_results_restored_at": "2026-12-03T11:17:31.147649+08:00",
+    "corrected_evaluator_retained": true,
+    "recomputed_values_are_diagnostics_only": true
+  }
+}

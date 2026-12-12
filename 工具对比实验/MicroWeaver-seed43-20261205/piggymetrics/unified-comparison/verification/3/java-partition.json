@@ -1,0 +1,29 @@
+{
+  "0": [
+    "account-service|io.spring2go.piggymetrics.account.domain.Account",
+    "account-service|io.spring2go.piggymetrics.account.domain.Item",
+    "account-service|io.spring2go.piggymetrics.account.domain.Saving",
+    "account-service|io.spring2go.piggymetrics.account.service.AccountServiceImpl",
+    "statistics-service|io.spring2go.piggymetrics.statistics.domain.Account",
+    "statistics-service|io.spring2go.piggymetrics.statistics.domain.Item",
+    "statistics-service|io.spring2go.piggymetrics.statistics.domain.Saving",
+    "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPoint",
+    "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.ItemMetric",
+    "statistics-service|io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl"
+  ],
+  "1": [
+    "account-service|io.spring2go.piggymetrics.account.domain.User",
+    "notification-service|io.spring2go.piggymetrics.notification.service.EmailServiceImpl",
+    "notification-service|io.spring2go.piggymetrics.notification.service.RecipientServiceImpl"
+  ],
+  "2": [
+    "notification-service|io.spring2go.piggymetrics.notification.domain.NotificationSettings",
+    "notification-service|io.spring2go.piggymetrics.notification.domain.Recipient",
+    "notification-service|io.spring2go.piggymetrics.notification.service.NotificationServiceImpl"
+  ],
+  "3": [
+    "statistics-service|io.spring2go.piggymetrics.statistics.domain.ExchangeRatesContainer",
+    "statistics-service|io.spring2go.piggymetrics.statistics.domain.timeseries.DataPointId",
+    "statistics-service|io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl"
+  ]
+}

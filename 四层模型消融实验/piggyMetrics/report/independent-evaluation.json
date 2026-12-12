@@ -1,0 +1,5299 @@
+{
+  "algorithmVersion": "seeded-legacy-nsga2-v1-input-aware-population-v1",
+  "config": {
+    "crossP": 0.5,
+    "crossoverProbability": 0.7,
+    "evaluationBudget": 0,
+    "generations": 100,
+    "id": "audit",
+    "populationSize": 140,
+    "populationSizing": "legacy-fixed",
+    "populationSizingEvidence": null,
+    "seed": 11
+  },
+  "inputHash": "88bcf174ce5a8d9c719dda60f8f9f3380005c52064b48bd5b213c5bb0cec7af2",
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "structure": {
+    "useCases": 6,
+    "entities": 13,
+    "actors": 3,
+    "operations": 14,
+    "useCaseNames": [
+      "AccountServiceAccountServiceImpl",
+      "NotificationServiceEmailServiceImpl",
+      "NotificationServiceNotificationServiceImpl",
+      "NotificationServiceRecipientServiceImpl",
+      "StatisticsServiceExchangeRatesServiceImpl",
+      "StatisticsServiceStatisticsServiceImpl"
+    ],
+    "entityNames": [
+      "AccountServiceAccount",
+      "AccountServiceItem",
+      "AccountServiceSaving",
+      "AccountServiceUser",
+      "NotificationServiceNotificationSettings",
+      "NotificationServiceRecipient",
+      "StatisticsServiceAccount",
+      "StatisticsServiceExchangeRatesContainer",
+      "StatisticsServiceItem",
+      "StatisticsServiceSaving",
+      "StatisticsServiceDataPoint",
+      "StatisticsServiceDataPointId",
+      "StatisticsServiceItemMetric"
+    ]
+  },
+  "taskKey": "piggyMetrics-retained-arms-original-model-audit",
+  "status": "filtered",
+  "populationSize": 40,
+  "population": [
+    {
+      "chromosome": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        0,
+        0,
+        0,
+        3,
+        3,
+        2,
+        1,
+        3,
+        1,
+        0,
+        4,
+        2,
+        4
+      ],
+      "metrics": [
+        5.8,
+        0.3106,
+        0.0636,
+        0.4971,
+        -0.1912
+      ],
+      "objectives": [
+        -5.8,
+        0.3106,
+        0.0636,
+        0.4971,
+        -0.1912
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceUser",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceSaving"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        4,
+        0,
+        2,
+        2,
+        1,
+        3,
+        3,
+        0,
+        3,
+        2,
+        2,
+        4,
+        3,
+        2
+      ],
+      "metrics": [
+        6.6,
+        0.3346,
+        0.2741,
+        0.4566,
+        0.4019
+      ],
+      "objectives": [
+        -6.6,
+        0.3346,
+        0.2741,
+        0.4566,
+        0.4019
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPoint"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        2,
+        3,
+        4,
+        2,
+        4,
+        2,
+        2,
+        3,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      "metrics": [
+        7.2,
+        0.2633,
+        0.0553,
+        0.4083,
+        0.4605
+      ],
+      "objectives": [
+        -7.2,
+        0.2633,
+        0.0553,
+        0.4083,
+        0.4605
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        1,
+        4,
+        0,
+        3,
+        2,
+        2,
+        3,
+        0,
+        4,
+        0,
+        1,
+        5,
+        4
+      ],
+      "metrics": [
+        6.3333,
+        0.2688,
+        0.2866,
+        0.4085,
+        -0.1784
+      ],
+      "objectives": [
+        -6.3333,
+        0.2688,
+        0.2866,
+        0.4085,
+        -0.1784
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceAccount"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceAccount"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        0,
+        3,
+        2,
+        5,
+        0,
+        5,
+        4,
+        5,
+        1,
+        5
+      ],
+      "metrics": [
+        5.0,
+        0.2688,
+        0.1914,
+        0.45,
+        -0.1784
+      ],
+      "objectives": [
+        -5.0,
+        0.2688,
+        0.1914,
+        0.45,
+        -0.1784
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        2,
+        4,
+        3,
+        5,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        2,
+        5,
+        1
+      ],
+      "metrics": [
+        6.5,
+        0.2688,
+        0.0486,
+        0.3965,
+        -0.1784
+      ],
+      "objectives": [
+        -6.5,
+        0.2688,
+        0.0486,
+        0.3965,
+        -0.1784
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        3,
+        1,
+        5,
+        4,
+        4,
+        5,
+        0,
+        2,
+        1,
+        5,
+        0,
+        4
+      ],
+      "metrics": [
+        6.0,
+        0.2688,
+        0.1611,
+        0.4242,
+        -0.1784
+      ],
+      "objectives": [
+        -6.0,
+        0.2688,
+        0.1611,
+        0.4242,
+        -0.1784
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceItem"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceItem"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        2,
+        3,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        3,
+        3,
+        2,
+        4,
+        5
+      ],
+      "metrics": [
+        6.3333,
+        0.2688,
+        0.1514,
+        0.3814,
+        -0.1784
+      ],
+      "objectives": [
+        -6.3333,
+        0.2688,
+        0.1514,
+        0.3814,
+        -0.1784
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0,
+        4,
+        2,
+        4,
+        3,
+        0,
+        0,
+        3,
+        5,
+        4,
+        0,
+        1,
+        5
+      ],
+      "metrics": [
+        5.5,
+        0.2688,
+        0.1082,
+        0.46,
+        -0.1784
+      ],
+      "objectives": [
+        -5.5,
+        0.2688,
+        0.1082,
+        0.46,
+        -0.1784
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "AccountServiceUser",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceUser",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        2,
+        1,
+        5,
+        5,
+        1,
+        1,
+        2,
+        4,
+        0,
+        0,
+        2,
+        4,
+        3
+      ],
+      "metrics": [
+        6.5,
+        0.2688,
+        0.1194,
+        0.5017,
+        -0.1784
+      ],
+      "objectives": [
+        -6.5,
+        0.2688,
+        0.1194,
+        0.5017,
+        -0.1784
+      ],
+      "serviceCount": 6,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 5,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "AccountServiceUser"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "AccountServiceUser"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "metrics": [
+        6.0,
+        0.2947,
+        -0.0211,
+        0.4841,
+        0.452
+      ],
+      "objectives": [
+        -6.0,
+        0.2947,
+        -0.0211,
+        0.4841,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      "metrics": [
+        8.6667,
+        0.2947,
+        -0.05,
+        0.4134,
+        0.452
+      ],
+      "objectives": [
+        -8.6667,
+        0.2947,
+        -0.05,
+        0.4134,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        6.0,
+        0.2947,
+        -0.0136,
+        0.3545,
+        0.452
+      ],
+      "objectives": [
+        -6.0,
+        0.2947,
+        -0.0136,
+        0.3545,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "metrics": [
+        9.6667,
+        0.2947,
+        0.0794,
+        0.4028,
+        0.452
+      ],
+      "objectives": [
+        -9.6667,
+        0.2947,
+        0.0794,
+        0.4028,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceSaving",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "AccountServiceUser",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceUser",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "metrics": [
+        9.0,
+        0.2947,
+        0.0762,
+        0.4425,
+        0.452
+      ],
+      "objectives": [
+        -9.0,
+        0.2947,
+        0.0762,
+        0.4425,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItem"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "metrics": [
+        6.6667,
+        0.2947,
+        -0.0581,
+        0.4471,
+        0.452
+      ],
+      "objectives": [
+        -6.6667,
+        0.2947,
+        -0.0581,
+        0.4471,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        2
+      ],
+      "metrics": [
+        7.3333,
+        0.2947,
+        0.0475,
+        0.4596,
+        0.452
+      ],
+      "objectives": [
+        -7.3333,
+        0.2947,
+        0.0475,
+        0.4596,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceUser",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceSaving",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceDataPoint"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1
+      ],
+      "metrics": [
+        7.6667,
+        0.2947,
+        -0.0386,
+        0.4753,
+        0.452
+      ],
+      "objectives": [
+        -7.6667,
+        0.2947,
+        -0.0386,
+        0.4753,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "metrics": [
+        6.0,
+        0.2947,
+        -0.0065,
+        0.3651,
+        0.452
+      ],
+      "objectives": [
+        -6.0,
+        0.2947,
+        -0.0065,
+        0.3651,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1,
+        2
+      ],
+      "metrics": [
+        7.0,
+        0.2947,
+        0.0897,
+        0.4444,
+        0.452
+      ],
+      "objectives": [
+        -7.0,
+        0.2947,
+        0.0897,
+        0.4444,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        0,
+        1,
+        4,
+        1,
+        4,
+        4,
+        1,
+        2,
+        4
+      ],
+      "metrics": [
+        6.8,
+        0.3346,
+        0.1829,
+        0.4067,
+        0.4019
+      ],
+      "objectives": [
+        -6.8,
+        0.3346,
+        0.1829,
+        0.4067,
+        0.4019
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        0,
+        3,
+        0,
+        3,
+        3,
+        0,
+        2,
+        3
+      ],
+      "metrics": [
+        7.5,
+        0.2916,
+        0.1747,
+        0.441,
+        0.3005
+      ],
+      "objectives": [
+        -7.5,
+        0.2916,
+        0.1747,
+        0.441,
+        0.3005
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        3,
+        2,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        3,
+        1,
+        1,
+        2,
+        3,
+        1
+      ],
+      "metrics": [
+        8.5,
+        0.3066,
+        0.212,
+        0.3754,
+        0.3379
+      ],
+      "objectives": [
+        -8.5,
+        0.3066,
+        0.212,
+        0.3754,
+        0.3379
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "metrics": [
+        6.6667,
+        0.2947,
+        0.1674,
+        0.463,
+        0.452
+      ],
+      "objectives": [
+        -6.6667,
+        0.2947,
+        0.1674,
+        0.463,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        2,
+        3,
+        0,
+        1,
+        3,
+        1,
+        1,
+        0,
+        3,
+        2
+      ],
+      "metrics": [
+        8.0,
+        0.3326,
+        0.1478,
+        0.4864,
+        0.4647
+      ],
+      "objectives": [
+        -8.0,
+        0.3326,
+        0.1478,
+        0.4864,
+        0.4647
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        1,
+        0,
+        0,
+        4,
+        3,
+        2,
+        0,
+        3,
+        0,
+        0,
+        1,
+        3,
+        4
+      ],
+      "metrics": [
+        6.4,
+        0.3226,
+        0.1878,
+        0.4909,
+        0.3324
+      ],
+      "objectives": [
+        -6.4,
+        0.3226,
+        0.1878,
+        0.4909,
+        0.3324
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceItemMetric"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        4,
+        2,
+        1,
+        1,
+        0,
+        3,
+        2,
+        1,
+        4,
+        1,
+        1,
+        0,
+        4,
+        1
+      ],
+      "metrics": [
+        6.4,
+        0.3346,
+        0.222,
+        0.4071,
+        0.4019
+      ],
+      "objectives": [
+        -6.4,
+        0.3346,
+        0.222,
+        0.4071,
+        0.4019
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        2,
+        1,
+        2,
+        2,
+        2,
+        0,
+        1
+      ],
+      "metrics": [
+        9.6667,
+        0.2947,
+        0.1136,
+        0.4769,
+        0.452
+      ],
+      "objectives": [
+        -9.6667,
+        0.2947,
+        0.1136,
+        0.4769,
+        0.452
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        2,
+        3,
+        4,
+        1,
+        2,
+        3,
+        4,
+        0,
+        0,
+        1,
+        0,
+        2,
+        3,
+        1,
+        0,
+        2
+      ],
+      "metrics": [
+        8.0,
+        0.2633,
+        0.2843,
+        0.3799,
+        0.4605
+      ],
+      "objectives": [
+        -8.0,
+        0.2633,
+        0.2843,
+        0.3799,
+        0.4605
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        3,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        0,
+        0,
+        2,
+        3,
+        0
+      ],
+      "metrics": [
+        7.0,
+        0.3066,
+        0.2195,
+        0.4325,
+        0.3379
+      ],
+      "objectives": [
+        -7.0,
+        0.3066,
+        0.2195,
+        0.4325,
+        0.3379
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "metrics": [
+        3.0,
+        0.3844,
+        0.1638,
+        0.5625,
+        0.3436
+      ],
+      "objectives": [
+        -3.0,
+        0.3844,
+        0.1638,
+        0.5625,
+        0.3436
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        3,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "metrics": [
+        4.0,
+        0.3844,
+        0.1284,
+        0.6667,
+        0.3436
+      ],
+      "objectives": [
+        -4.0,
+        0.3844,
+        0.1284,
+        0.6667,
+        0.3436
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0
+      ],
+      "metrics": [
+        4.6667,
+        0.3984,
+        0.1594,
+        0.4667,
+        0.4554
+      ],
+      "objectives": [
+        -4.6667,
+        0.3984,
+        0.1594,
+        0.4667,
+        0.4554
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPoint"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        2,
+        0,
+        3,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "metrics": [
+        5.25,
+        0.3844,
+        0.2057,
+        0.5979,
+        0.3436
+      ],
+      "objectives": [
+        -5.25,
+        0.3844,
+        0.2057,
+        0.5979,
+        0.3436
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceRecipient",
+            "StatisticsServiceSaving"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceRecipient",
+            "StatisticsServiceSaving"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        1,
+        1,
+        3,
+        3,
+        2,
+        0,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "metrics": [
+        6.0,
+        0.3694,
+        0.2512,
+        0.5278,
+        0.3062
+      ],
+      "objectives": [
+        -6.0,
+        0.3694,
+        0.2512,
+        0.5278,
+        0.3062
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        2
+      ],
+      "metrics": [
+        3.75,
+        0.3844,
+        0.1264,
+        0.5292,
+        0.3436
+      ],
+      "objectives": [
+        -3.75,
+        0.3844,
+        0.1264,
+        0.5292,
+        0.3436
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "metrics": [
+        3.6667,
+        0.3984,
+        0.1527,
+        0.4722,
+        0.4554
+      ],
+      "objectives": [
+        -3.6667,
+        0.3984,
+        0.1527,
+        0.4722,
+        0.4554
+      ],
+      "serviceCount": 3,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": [
+        2.25,
+        0.3844,
+        0.0767,
+        0.5417,
+        0.3436
+      ],
+      "objectives": [
+        -2.25,
+        0.3844,
+        0.0767,
+        0.5417,
+        0.3436
+      ],
+      "serviceCount": 4,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceRecipient"
+          ],
+          "requiredEntityInterfaces": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "providedEntityInterfaces": [
+            "NotificationServiceRecipient"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": []
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        2,
+        1,
+        3,
+        4,
+        0,
+        4,
+        2,
+        3,
+        1,
+        1,
+        0,
+        3,
+        4,
+        2,
+        0,
+        2,
+        1
+      ],
+      "metrics": [
+        6.0,
+        0.3346,
+        0.2193,
+        0.6045,
+        0.4019
+      ],
+      "objectives": [
+        -6.0,
+        0.3346,
+        0.2193,
+        0.6045,
+        0.4019
+      ],
+      "serviceCount": 5,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceItemMetric"
+          ]
+        },
+        {
+          "id": 2,
+          "useCases": [
+            "NotificationServiceNotificationServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceSaving",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPointId"
+          ]
+        },
+        {
+          "id": 3,
+          "useCases": [
+            "StatisticsServiceExchangeRatesServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "requiredEntityInterfaces": [],
+          "providedEntityInterfaces": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer"
+          ]
+        },
+        {
+          "id": 4,
+          "useCases": [
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceItem",
+            "StatisticsServiceItem"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceItemMetric"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceItem",
+            "StatisticsServiceItem"
+          ]
+        }
+      ],
+      "valid": true
+    },
+    {
+      "chromosome": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "metrics": [
+        3.0,
+        0.3426,
+        0.1248,
+        0.5,
+        0.4218
+      ],
+      "objectives": [
+        -3.0,
+        0.3426,
+        0.1248,
+        0.5,
+        0.4218
+      ],
+      "serviceCount": 2,
+      "services": [
+        {
+          "id": 0,
+          "useCases": [
+            "AccountServiceAccountServiceImpl",
+            "StatisticsServiceExchangeRatesServiceImpl",
+            "StatisticsServiceStatisticsServiceImpl"
+          ],
+          "entities": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceItemMetric"
+          ],
+          "requiredEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "providedEntityInterfaces": [
+            "AccountServiceAccount"
+          ]
+        },
+        {
+          "id": 1,
+          "useCases": [
+            "NotificationServiceEmailServiceImpl",
+            "NotificationServiceNotificationServiceImpl",
+            "NotificationServiceRecipientServiceImpl"
+          ],
+          "entities": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ],
+          "requiredEntityInterfaces": [
+            "AccountServiceAccount"
+          ],
+          "providedEntityInterfaces": [
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceDataPointId"
+          ]
+        }
+      ],
+      "valid": true
+    }
+  ]
+}

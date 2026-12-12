@@ -1,0 +1,42 @@
+{
+  "0": [
+    "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl",
+    "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl"
+  ],
+  "1": [
+    "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserBookshelf",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexPageConfigServiceImpl"
+  ],
+  "2": [
+    "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookChapter",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexPageConfig"
+  ],
+  "3": [
+    "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookServiceImpl",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklist"
+  ],
+  "4": [
+    "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.DataDictionaryServiceImpl",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.User",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserLikeSee"
+  ],
+  "5": [
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookAuthor",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBanner",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBannerItem",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklistItem",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.BookCenterServiceImpl",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl"
+  ],
+  "6": [
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.DataDictionary",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBannerServiceImpl"
+  ],
+  "7": [
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.SearchServiceImpl"
+  ]
+}

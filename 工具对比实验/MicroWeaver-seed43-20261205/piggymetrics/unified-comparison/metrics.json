@@ -1,0 +1,3150 @@
+{
+  "subject": "PiggyMetrics",
+  "status": "smoke-success",
+  "formulaVersion": "pdf-20261126-eq4-8-isolated-one",
+  "counts": {
+    "javaFiles": 88,
+    "classes": 88,
+    "useCases": 6,
+    "operations": 14,
+    "entities": 13
+  },
+  "runManifest": {
+    "seed": 43,
+    "service_count": 4,
+    "structural_epochs": 40,
+    "fusion_epochs": 5,
+    "agent": false,
+    "dynamic": false,
+    "device": "cpu",
+    "precision": "FP32",
+    "input_classes": 88,
+    "description": "existing JavaDoc; no LLM-generated descriptions",
+    "status": "success",
+    "qualified_names": true,
+    "app": "piggymetrics",
+    "min_size": 5,
+    "max_size": 35,
+    "time_limit_sec": 180,
+    "class_info": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/piggymetrics/class-info.json",
+    "reused_weights": false,
+    "checkpoint": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/piggymetrics/unified-comparison/work/data/inputs/piggymetrics/model/full_encoder.pt",
+    "solver_random_seed": 43,
+    "solver_workers": 4,
+    "solver_deterministic": false,
+    "python_hash_seed": "43",
+    "solver_status": "OPTIMAL",
+    "objective": 464.663,
+    "service_sizes": {
+      "0": 32,
+      "1": 23,
+      "2": 28,
+      "3": 5
+    },
+    "checkpoint_sha256": "43508de3caa386b48311512d15e24d565c27da05307b8fc6697078eef6b0875d"
+  },
+  "runs": {
+    "MicroWeaver-seed43": {
+      "IFN": 3.5,
+      "CHD": 0.12276623376623377,
+      "CMQ": -0.03272864701436129,
+      "Instability": 0.75,
+      "services": 4,
+      "IntraE": 0.053571428571428575,
+      "InterE": 0.08630007558578986,
+      "details": {
+        "0": {
+          "operations": 10,
+          "required": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "provided": [],
+          "CHD": 0.29463636363636364,
+          "Instability": 0.0
+        },
+        "1": {
+          "operations": 4,
+          "required": [],
+          "provided": [
+            "StatisticsServiceAccount",
+            "StatisticsServiceDataPoint",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "CHD": 0.19642857142857142,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 0,
+          "required": [],
+          "provided": [],
+          "CHD": 0,
+          "Instability": 1
+        },
+        "3": {
+          "operations": 0,
+          "required": [],
+          "provided": [],
+          "CHD": 0,
+          "Instability": 1
+        }
+      },
+      "isolatedZeroSensitivity": 0.25,
+      "servicesWithoutUseCases": [
+        "2",
+        "3"
+      ],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceAccount",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceDataPoint",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceItemMetric",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        }
+      ]
+    },
+    "ServiceCutter-adapter": {
+      "IFN": 3.0,
+      "CHD": 0.2418698648290485,
+      "CMQ": -0.014907234914098337,
+      "Instability": 0.4,
+      "services": 4,
+      "IntraE": 0.06221198156682028,
+      "InterE": 0.07711921648091861,
+      "details": {
+        "0": {
+          "operations": 4,
+          "required": [
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "CHD": 0.5,
+          "Instability": 0.5
+        },
+        "1": {
+          "operations": 2,
+          "required": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.6
+        },
+        "2": {
+          "operations": 1,
+          "required": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "provided": [
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.0,
+          "Instability": 0.5
+        },
+        "3": {
+          "operations": 7,
+          "required": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving"
+          ],
+          "provided": [],
+          "CHD": 0.1341461259828607,
+          "Instability": 0.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.4,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "1",
+          "entity": "AccountServiceAccount",
+          "operation": "AccountServiceAccountServiceImplFindByName",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#findByName/1@39",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "1",
+          "entity": "AccountServiceAccount",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "1",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "1",
+          "entity": "AccountServiceAccount",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "1",
+          "entity": "AccountServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "3",
+          "provider": "1",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "0",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "0",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#findByAccountName/1@26",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#save/2@37",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplFindReadyToNotify",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#findReadyToNotify/1@59",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplMarkNotified",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#markNotified/2@79",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "NotificationServiceNotificationSettings",
+          "sourceEntity": "NotificationServiceRecipient"
+        }
+      ]
+    },
+    "MonoEmbed-API-variant": {
+      "IFN": 6.25,
+      "CHD": 0.17129163353653148,
+      "CMQ": 0.16629589697514224,
+      "Instability": 0.35714285714285715,
+      "services": 4,
+      "IntraE": 0.18419047619047618,
+      "InterE": 0.017894579215333932,
+      "details": {
+        "0": {
+          "operations": 7,
+          "required": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings"
+          ],
+          "provided": [],
+          "CHD": 0.5510204081632653,
+          "Instability": 0.0
+        },
+        "1": {
+          "operations": 7,
+          "required": [
+            "AccountServiceAccount",
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "provided": [],
+          "CHD": 0.1341461259828607,
+          "Instability": 0.0
+        },
+        "2": {
+          "operations": 0,
+          "required": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceSaving"
+          ],
+          "provided": [
+            "AccountServiceAccount",
+            "StatisticsServiceAccount",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0,
+          "Instability": 0.42857142857142855
+        },
+        "3": {
+          "operations": 0,
+          "required": [],
+          "provided": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "CHD": 0,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.35714285714285715,
+      "servicesWithoutUseCases": [
+        "2",
+        "3"
+      ],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "AccountServiceAccount",
+          "operation": "AccountServiceAccountServiceImplFindByName",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#findByName/1@39",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "AccountServiceAccount",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "AccountServiceAccount",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "AccountServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "StatisticsServiceAccount",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "StatisticsServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "StatisticsServiceItemMetric",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "StatisticsServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceRecipientServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#save/2@37",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceRecipientServiceImplMarkNotified",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#markNotified/2@79",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceExchangeRatesServiceImplGetCurrentRates",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl#getCurrentRates/0@38",
+          "useCase": "StatisticsServiceExchangeRatesServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceExchangeRatesServiceImplConvert",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.ExchangeRatesServiceImpl#convert/3@69",
+          "useCase": "StatisticsServiceExchangeRatesServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "StatisticsServiceAccount",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "StatisticsServiceItem",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "StatisticsServiceItemMetric",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "StatisticsServiceSaving",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "2",
+          "provider": "3",
+          "entity": "AccountServiceItem",
+          "sourceEntity": "AccountServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "2",
+          "provider": "3",
+          "entity": "AccountServiceSaving",
+          "sourceEntity": "AccountServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "sourceEntity": "NotificationServiceRecipient"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "2",
+          "provider": "3",
+          "entity": "StatisticsServiceItem",
+          "sourceEntity": "StatisticsServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "2",
+          "provider": "3",
+          "entity": "StatisticsServiceSaving",
+          "sourceEntity": "StatisticsServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "StatisticsServiceItemMetric",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-101": {
+      "IFN": 3.0,
+      "CHD": 0.38435064935064933,
+      "CMQ": 0.1773677248677249,
+      "Instability": 0.5625,
+      "services": 4,
+      "IntraE": 0.18034391534391536,
+      "InterE": 0.002976190476190476,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.25
+        },
+        "1": {
+          "operations": 5,
+          "required": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceUser"
+          ],
+          "CHD": 0.56,
+          "Instability": 0.3333333333333333
+        },
+        "2": {
+          "operations": 2,
+          "required": [
+            "AccountServiceAccount"
+          ],
+          "provided": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.6666666666666666
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.5625,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceEmailServiceImplSend",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.EmailServiceImpl#send/3@38",
+          "useCase": "NotificationServiceEmailServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#findByAccountName/1@26",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceRecipientServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#save/2@37",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#save/2@37",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplFindReadyToNotify",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#findReadyToNotify/1@59",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceRecipientServiceImplMarkNotified",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#markNotified/2@79",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplMarkNotified",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#markNotified/2@79",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#findByAccountName/1@45",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-103": {
+      "IFN": 3.0,
+      "CHD": 0.38435064935064933,
+      "CMQ": 0.1773677248677249,
+      "Instability": 0.5625,
+      "services": 4,
+      "IntraE": 0.18034391534391536,
+      "InterE": 0.002976190476190476,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.25
+        },
+        "1": {
+          "operations": 5,
+          "required": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceUser"
+          ],
+          "CHD": 0.56,
+          "Instability": 0.3333333333333333
+        },
+        "2": {
+          "operations": 2,
+          "required": [
+            "AccountServiceAccount"
+          ],
+          "provided": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.6666666666666666
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.5625,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceEmailServiceImplSend",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.EmailServiceImpl#send/3@38",
+          "useCase": "NotificationServiceEmailServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#findByAccountName/1@26",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceRecipientServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#save/2@37",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#save/2@37",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplFindReadyToNotify",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#findReadyToNotify/1@59",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceRecipientServiceImplMarkNotified",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#markNotified/2@79",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceRecipientServiceImplMarkNotified",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#markNotified/2@79",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#findByAccountName/1@45",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-107": {
+      "IFN": 5.5,
+      "CHD": 0.38435064935064933,
+      "CMQ": 0.315912047879261,
+      "Instability": 0.6840277777777778,
+      "services": 4,
+      "IntraE": 0.3182539682539683,
+      "InterE": 0.00234192037470726,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.1111111111111111
+        },
+        "1": {
+          "operations": 5,
+          "required": [],
+          "provided": [
+            "AccountServiceUser",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.56,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 2,
+          "required": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.625
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.6840277777777778,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItemMetric",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#findByAccountName/1@45",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItem",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItemMetric",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceSaving",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceItem",
+          "sourceEntity": "AccountServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceSaving",
+          "sourceEntity": "AccountServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItem",
+          "sourceEntity": "StatisticsServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceSaving",
+          "sourceEntity": "StatisticsServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItemMetric",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-109": {
+      "IFN": 5.75,
+      "CHD": 0.38435064935064933,
+      "CMQ": 0.315912047879261,
+      "Instability": 0.6006944444444444,
+      "services": 4,
+      "IntraE": 0.3182539682539683,
+      "InterE": 0.00234192037470726,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.1111111111111111
+        },
+        "1": {
+          "operations": 5,
+          "required": [
+            "NotificationServiceNotificationSettings"
+          ],
+          "provided": [
+            "AccountServiceUser",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.56,
+          "Instability": 0.6666666666666666
+        },
+        "2": {
+          "operations": 2,
+          "required": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.625
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "NotificationServiceNotificationSettings",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.6006944444444444,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItemMetric",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceRecipientServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#save/2@37",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceRecipientServiceImplMarkNotified",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.RecipientServiceImpl#markNotified/2@79",
+          "useCase": "NotificationServiceRecipientServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#findByAccountName/1@45",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItem",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItemMetric",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceSaving",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceItem",
+          "sourceEntity": "AccountServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceSaving",
+          "sourceEntity": "AccountServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "1",
+          "provider": "3",
+          "entity": "NotificationServiceNotificationSettings",
+          "sourceEntity": "NotificationServiceRecipient"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItem",
+          "sourceEntity": "StatisticsServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceSaving",
+          "sourceEntity": "StatisticsServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItemMetric",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-113": {
+      "IFN": 2.5,
+      "CHD": 0.3693506493506493,
+      "CMQ": 0.12988615793493843,
+      "Instability": 0.6458333333333334,
+      "services": 4,
+      "IntraE": 0.13946803946803948,
+      "InterE": 0.009581881533101045,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.3333333333333333
+        },
+        "1": {
+          "operations": 3,
+          "required": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "StatisticsServiceDataPointId"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.25
+        },
+        "2": {
+          "operations": 4,
+          "required": [],
+          "provided": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.6458333333333334,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceEmailServiceImplSend",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.EmailServiceImpl#send/3@38",
+          "useCase": "NotificationServiceEmailServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#findByAccountName/1@45",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "StatisticsServiceDataPointId",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-127": {
+      "IFN": 2.5,
+      "CHD": 0.3693506493506493,
+      "CMQ": 0.12988615793493843,
+      "Instability": 0.6458333333333334,
+      "services": 4,
+      "IntraE": 0.13946803946803948,
+      "InterE": 0.009581881533101045,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.3333333333333333
+        },
+        "1": {
+          "operations": 3,
+          "required": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceUser"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.25
+        },
+        "2": {
+          "operations": 4,
+          "required": [],
+          "provided": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.6458333333333334,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "1",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceEmailServiceImplSend",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.EmailServiceImpl#send/3@38",
+          "useCase": "NotificationServiceEmailServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "1",
+          "provider": "2",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-131": {
+      "IFN": 3.0,
+      "CHD": 0.38435064935064933,
+      "CMQ": 0.16382605820105822,
+      "Instability": 0.6625,
+      "services": 4,
+      "IntraE": 0.17201058201058203,
+      "InterE": 0.00818452380952381,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.25
+        },
+        "1": {
+          "operations": 5,
+          "required": [],
+          "provided": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.56,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 2,
+          "required": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.4
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.6625,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#findByAccountName/1@45",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceDataPointId",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-137": {
+      "IFN": 3.0,
+      "CHD": 0.38435064935064933,
+      "CMQ": 0.1773677248677249,
+      "Instability": 0.625,
+      "services": 4,
+      "IntraE": 0.18034391534391536,
+      "InterE": 0.002976190476190476,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "AccountServiceUser",
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.25
+        },
+        "1": {
+          "operations": 5,
+          "required": [],
+          "provided": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.56,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 2,
+          "required": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceUser"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.25
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "StatisticsServiceDataPointId",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.625,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplFindByAccountName",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#findByAccountName/1@45",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceDataPointId",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-139": {
+      "IFN": 5.0,
+      "CHD": 0.38435064935064933,
+      "CMQ": 0.28013668430335104,
+      "Instability": 0.6875,
+      "services": 4,
+      "IntraE": 0.28668430335097006,
+      "InterE": 0.006547619047619048,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.125
+        },
+        "1": {
+          "operations": 5,
+          "required": [],
+          "provided": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.56,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 2,
+          "required": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceItem",
+            "AccountServiceSaving",
+            "StatisticsServiceItem",
+            "StatisticsServiceItemMetric",
+            "StatisticsServiceSaving"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.625
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.6875,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItem",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItemMetric",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceSaving",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItem",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItemMetric",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceSaving",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceItem",
+          "sourceEntity": "AccountServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceSaving",
+          "sourceEntity": "AccountServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItem",
+          "sourceEntity": "StatisticsServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceSaving",
+          "sourceEntity": "StatisticsServiceAccount"
+        },
+        {
+          "kind": "entity-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "StatisticsServiceItemMetric",
+          "sourceEntity": "StatisticsServiceDataPoint"
+        }
+      ]
+    },
+    "UnifyMS-Full/run-jev-149": {
+      "IFN": 2.5,
+      "CHD": 0.38435064935064933,
+      "CMQ": 0.12988615793493843,
+      "Instability": 0.6458333333333334,
+      "services": 4,
+      "IntraE": 0.13946803946803948,
+      "InterE": 0.009581881533101045,
+      "details": {
+        "0": {
+          "operations": 5,
+          "required": [
+            "AccountServiceUser",
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "provided": [
+            "AccountServiceAccount"
+          ],
+          "CHD": 0.14406926406926407,
+          "Instability": 0.3333333333333333
+        },
+        "1": {
+          "operations": 5,
+          "required": [],
+          "provided": [
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "CHD": 0.56,
+          "Instability": 1.0
+        },
+        "2": {
+          "operations": 2,
+          "required": [
+            "AccountServiceAccount",
+            "NotificationServiceNotificationSettings",
+            "NotificationServiceRecipient"
+          ],
+          "provided": [
+            "AccountServiceUser"
+          ],
+          "CHD": 0.3333333333333333,
+          "Instability": 0.25
+        },
+        "3": {
+          "operations": 2,
+          "required": [],
+          "provided": [
+            "StatisticsServiceExchangeRatesContainer"
+          ],
+          "CHD": 0.5,
+          "Instability": 1.0
+        }
+      },
+      "isolatedZeroSensitivity": 0.6458333333333334,
+      "servicesWithoutUseCases": [],
+      "remoteAccessOrigins": [
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "2",
+          "entity": "AccountServiceUser",
+          "operation": "AccountServiceAccountServiceImplCreate",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#create/1@51",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "AccountServiceAccountServiceImplSaveChanges",
+          "javaMethod": "io.spring2go.piggymetrics.account.service.AccountServiceImpl#saveChanges/2@82",
+          "useCase": "AccountServiceAccountServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "0",
+          "entity": "AccountServiceAccount",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendBackupNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendBackupNotifications/0@33",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceNotificationSettings",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "2",
+          "provider": "1",
+          "entity": "NotificationServiceRecipient",
+          "operation": "NotificationServiceNotificationServiceImplSendRemindNotifications",
+          "javaMethod": "io.spring2go.piggymetrics.notification.service.NotificationServiceImpl#sendRemindNotifications/0@54",
+          "useCase": "NotificationServiceNotificationServiceImpl"
+        },
+        {
+          "kind": "operation-entity",
+          "requester": "0",
+          "provider": "3",
+          "entity": "StatisticsServiceExchangeRatesContainer",
+          "operation": "StatisticsServiceStatisticsServiceImplSave",
+          "javaMethod": "io.spring2go.piggymetrics.statistics.service.StatisticsServiceImpl#save/2@56",
+          "useCase": "StatisticsServiceStatisticsServiceImpl"
+        }
+      ]
+    }
+  },
+  "verification": {
+    "MicroWeaver-seed43": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 2.7755575615628914e-17,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "ServiceCutter-adapter": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 1.3877787807814457e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "MonoEmbed-API-variant": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 0.0,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-101": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-103": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-107": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 5.551115123125783e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-109": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 5.551115123125783e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-113": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 1.1102230246251565e-16
+      },
+      "pdfIsolatedCorrectionError": 1.1102230246251565e-16
+    },
+    "UnifyMS-Full/run-jev-127": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 1.1102230246251565e-16
+      },
+      "pdfIsolatedCorrectionError": 1.1102230246251565e-16
+    },
+    "UnifyMS-Full/run-jev-131": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-137": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-139": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 5.551115123125783e-17,
+        "Instability": 0.0
+      },
+      "pdfIsolatedCorrectionError": 0.0
+    },
+    "UnifyMS-Full/run-jev-149": {
+      "javaEvaluator": "paper-ieee-eq5-21-v2-isolated-zero",
+      "absoluteErrors": {
+        "IFN": 0.0,
+        "CHD": 0.0,
+        "CMQ": 2.7755575615628914e-17,
+        "Instability": 1.1102230246251565e-16
+      },
+      "pdfIsolatedCorrectionError": 1.1102230246251565e-16
+    }
+  },
+  "excluded": {
+    "MicroMiner-adapter": {
+      "reason": "Duplicate assignment: account-service|io.spring2go.piggymetrics.account.domain.Account",
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/microminer/decomposition.json",
+      "sha256": "a01e5dd2b76528d9c43ceb9879f2f2cc45d2737d9ec0f6dea48537f5e0d86ae8"
+    }
+  },
+  "historicalProvenance": {
+    "ServiceCutter-adapter": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/servicecutter/decomposition.json",
+      "sha256": "765021f97c1c399f2d277b33f4399d2fe516743927fc397c38fd1a05b45ca28d"
+    },
+    "MonoEmbed-API-variant": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/monoembed/decomposition.json",
+      "sha256": "c47b362498d8c9a744ecd8a6c76ae4c981ce2370a0158249c2252ce19e1f6f2b"
+    },
+    "UnifyMS-Full/run-jev-101": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-101.json",
+      "sha256": "b61323761272d4f8108f15ac767c7872141c719b77c091d7e0778d1c8ee7ac6f"
+    },
+    "UnifyMS-Full/run-jev-103": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-103.json",
+      "sha256": "7759da6ff7c97f84694c25d8383640e12405d8be0e859514e9612b869577fbd9"
+    },
+    "UnifyMS-Full/run-jev-107": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-107.json",
+      "sha256": "21dc37f17d9559080e44279d329db39d09bd4f36f960b00376f8c8175f6a10c2"
+    },
+    "UnifyMS-Full/run-jev-109": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-109.json",
+      "sha256": "b24c43cf59d499ce52d65531d70f6211d9744f7214b38dde29d2112a318f727a"
+    },
+    "UnifyMS-Full/run-jev-113": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-113.json",
+      "sha256": "35241301dd52ea80257534e9808dafd388e3f0aac18e342b76b26ccf7cc3dd69"
+    },
+    "UnifyMS-Full/run-jev-127": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-127.json",
+      "sha256": "c967619aed3af1db2f9dc710209d1f8b0223fd651affe49a3e4429eb4d9ac003"
+    },
+    "UnifyMS-Full/run-jev-131": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-131.json",
+      "sha256": "f235a1bdf15d1f213e24f1da57ef517bb20912cff8ed0c0d798b55b469b096ac"
+    },
+    "UnifyMS-Full/run-jev-137": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-137.json",
+      "sha256": "c2d6622300fd57a0e0c9da23f638b188e41fa1af7c4dfb23f2277fc7799e7746"
+    },
+    "UnifyMS-Full/run-jev-139": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-139.json",
+      "sha256": "7b8880747540122d0150159136af7b6cef216350913efb8f5f4599c522a6f4ff"
+    },
+    "UnifyMS-Full/run-jev-149": {
+      "path": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-149.json",
+      "sha256": "41b255465040990906b7ec92412722914974f4f8e330d5ad057ad6d2acc49104"
+    }
+  },
+  "seed42Comparison": {
+    "path": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/piggymetrics/runs/20261205-source/unified-comparison",
+    "previousManifest": {
+      "seed": 42,
+      "service_count": 4,
+      "structural_epochs": 40,
+      "fusion_epochs": 5,
+      "agent": false,
+      "dynamic": false,
+      "device": "cpu",
+      "precision": "FP32",
+      "input_classes": 88,
+      "description": "existing JavaDoc; no LLM-generated descriptions",
+      "status": "success",
+      "qualified_names": true,
+      "app": "piggymetrics",
+      "min_size": 5,
+      "max_size": 35,
+      "time_limit_sec": 180,
+      "class_info": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/piggymetrics/runs/20261205-source/class-info.json",
+      "reused_weights": false,
+      "checkpoint": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/piggymetrics/runs/20261205-source/unified-comparison/work/data/inputs/piggymetrics/model/full_encoder.pt",
+      "solver_random_seed": 0,
+      "solver_workers": 4,
+      "solver_deterministic": false,
+      "solver_status": "OPTIMAL",
+      "objective": 463.178,
+      "service_sizes": {
+        "0": 27,
+        "1": 31,
+        "2": 5,
+        "3": 25
+      },
+      "checkpoint_sha256": "861bd4ddf98ae315ba1754097b8ce7a9bca8f4eeadfa5a540463e3940dd82527",
+      "class_info_sha256": "8d1c4fb9f86b928461f34b86a1ffe95c00196dfa2739eba5fd3db5ab1e23f145"
+    },
+    "previousMetrics": {
+      "IFN": 3.5,
+      "CHD": 0.12276623376623377,
+      "CMQ": -0.03272864701436129,
+      "Instability": 0.75
+    },
+    "delta": {
+      "IFN": 0.0,
+      "CHD": 0.0,
+      "CMQ": 0.0,
+      "Instability": 0.0
+    },
+    "sameGroupsIgnoringLabels": false,
+    "sameEncoderInput": true,
+    "sameSelectedElementGroupsIgnoringLabels": true,
+    "sameCheckpointHash": false
+  },
+  "sourceAudit": {
+    "source": "/Volumes/PPLE/UnifyMs/UnifyMS代码/PiggyMetrics",
+    "bundle": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics",
+    "sourceFiles": {
+      "statistics-service/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java": "2e8a9b45fc8f5049bbf2af902bafd8b747277701ba23248fa117b7bea14060c6",
+      "statistics-service/src/main/java/io/spring2go/cathelper/CatContext.java": "91b0d552c9af94313d251eb253ef1b55042668ebbbc335f3d373a530f19a92bb",
+      "statistics-service/src/main/java/io/spring2go/cathelper/CatServletFilter.java": "9d74d23ef2ac3300831d24e426e8abb60ae531ab3ece901921d4730baa48a4a3",
+      "statistics-service/src/main/java/io/spring2go/cathelper/CatHttpConstants.java": "63e798472f1acd2ac8e10357fc940f729d30c4f4b571d6f8eaf2e049270648fc",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/CatAnnotation.java": "b7eab4e63635d5ee952743776d8f02cda7da39b7cc8247fbb492b7e1d076c820",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/StatisticsApplication.java": "8bbab5c2db6508fbf56d1a865953d19c317f65f1f3659f2bad175ecc4a584c26",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/CatAopService.java": "b276751d8688ec5290dc75bf4df68103f0fcd131a8a488c5adee9042e397317f",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/CatFilterConfigure.java": "6309eed0dca23ff3d3c2f19e1ca2b2cd58c962582e9e955988735f822d4fd798",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/repository/DataPointRepository.java": "554eaabe4965c4f7986949717f363de38c44b4a1239bf532773353ba1bc89024",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/controller/StatisticsController.java": "c742218ec471575408a46cf01c24b26f3cf720866946814babc30cd334e5f706",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/ExchangeRatesServiceImpl.java": "7941ef13de9e760e469b43218f8a02e662d3a8e3d3f8f84bd258aeb749ddb620",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/StatisticsService.java": "f39f7ef47c84258338574e8da9cc5d6a9fb8769eb4a59b5f51aa9e48b86cf31e",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/ExchangeRatesService.java": "6ad9f436aa8eab74af01eceb9a1a694b8cb3134bf23b5d469e970a70719d728b",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/service/StatisticsServiceImpl.java": "69467df2b0d11a1a95bcae79da7ce0cebcec57d8342df5a94ab386be1a3b1422",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/ExchangeRatesContainer.java": "3e5e0cb5905ddec1d277875faf748900d4ff730286e1ba051cda5953e110e627",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/TimePeriod.java": "8c87032c279fa2b6bc1fd143ca898b910a290159834ca28c63c533347ae0a609",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Account.java": "aef16b5f4497c2fa8dfff72b49f42f8e08e4cd73f344b0fbf8bc657f77cbf5d0",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Saving.java": "e003077126351f820e85a11896a3e334a51dbf511f85593ee43aaa5b5fb04436",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Currency.java": "40e70c93cb185a283a306fddc2265393560c334cbc66029693e2dbac474dc109",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/Item.java": "6b33b28d745b891a545c16031c258cc0a242816c7782d933f4839f5c7b1c8ab2",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/client/ExchangeRatesClientFallback.java": "2694ec7cc5bd1a9a71e42015dd3355cf9414fc639551d3605ab316528a233350",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/client/ExchangeRatesClient.java": "acd612abcf9cc4d01950ccf307c589dacaee9eab61875e0784b06c5e6c695de3",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/repository/converter/DataPointIdReaderConverter.java": "9ca8b567fa1ce3ee73cf70ef851e91ebecc71d5e18be99dc8359490a4419ec24",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/repository/converter/DataPointIdWriterConverter.java": "a6d82f9420464b2980dddd111069f08a915666d9b579005a6367c16e765df9ca",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/ItemMetric.java": "bb873cd4686f7c93dadfbfd65c2669993eaeefe24c1b4ba6d83dc9aca00453f0",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/DataPoint.java": "de594e05960eab8420ce34ad718ead2f13ee273ad76b09d5e12cfa6f0f5affd0",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/DataPointId.java": "23157a35c5f1ce1471f2fd48d8768ac683e983ee433a6d20f5f6299aa01e7fcd",
+      "statistics-service/src/main/java/io/spring2go/piggymetrics/statistics/domain/timeseries/StatisticMetric.java": "be7d7547b07458f8d79a0bdd5695e13ed5337abdb170c0700d4dbff58018a218",
+      "account-service/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java": "2e8a9b45fc8f5049bbf2af902bafd8b747277701ba23248fa117b7bea14060c6",
+      "account-service/src/main/java/io/spring2go/cathelper/CatContext.java": "91b0d552c9af94313d251eb253ef1b55042668ebbbc335f3d373a530f19a92bb",
+      "account-service/src/main/java/io/spring2go/cathelper/CatServletFilter.java": "9d74d23ef2ac3300831d24e426e8abb60ae531ab3ece901921d4730baa48a4a3",
+      "account-service/src/main/java/io/spring2go/cathelper/CatHttpConstants.java": "63e798472f1acd2ac8e10357fc940f729d30c4f4b571d6f8eaf2e049270648fc",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/AccountApplication.java": "2ba3a8a5421ff5f7b4cf194624c07743b09dc0f757376957384f532a2befabad",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/CatAnnotation.java": "60066dca2f50e523a43057f2e996dd3d74dfd1a7fc3bdc5d76249aa280818d63",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/CatAopService.java": "8988c47b2b735afffd10f1a3e2dcfd49c1f11093d5cdf44ae128d5be5c057b3d",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/CatFilterConfigure.java": "9e27980fbe043cbcee972a41a31f74ea024bd63877da0180b9d59bd0e0b5bf42",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/repository/AccountRepository.java": "7fdd68aa113bd6b4f880e37d6a8533e9586cbff0ce32de07d6b133019ef0540d",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/controller/AccountController.java": "54a05f298aaf7eb4754df356474c448de3c5f32f80bfa67e4a07ce3fb7aa890a",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/controller/ErrorHandler.java": "a2a901ee2299e45deec93ac376c7a9faef9f00d31c70c80611d1aca58f059301",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/service/AccountService.java": "0c5e5c6baa2148fb9160251817388abf37beeb7f1349454e05e0960b2830ee11",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/service/AccountServiceImpl.java": "3798a9d04c3620030e95429f9cbdf7f77a649060c8ce81a25fbd0f6c471b6f58",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/User.java": "1ae11be20a6ed0a1952965047809f9dbaf2c9e22ac7a61962bb1436f743f848d",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/TimePeriod.java": "1a3d7659c850533417424c1f55a20ee0375243a40739171b3dc93878b63c2a62",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Account.java": "964a555e63abda387bbd5b15640a2e1ca6fdff57716ae3234320af111630d064",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Saving.java": "5f6012d7eefcd5ef799a96be5226a1a303b361f8b80c7374b7fa49bd31e3e442",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Currency.java": "d490c18693485b948c3589d8eea179d7896781f8419f592c95a56e2ad73f5388",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/domain/Item.java": "4a0155cc16d3c8692fd6f5dc0a0ac162d4105b5ea75f7254f39e9acf9d19c1aa",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/client/StatisticsServiceClient.java": "80c6cfe22c22787e95c9e2074b810e50e1895e60f4dc480014482f024efbe626",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/client/UserServiceClient.java": "d8b0ea956722bdfbced2d3fcf1883b02058615d80ba06079370af5d5d23028ca",
+      "account-service/src/main/java/io/spring2go/piggymetrics/account/client/StatisticsServiceClientFallback.java": "18accb491e21a687db97db9caffad0e613e3be0544ccf6e648f2ec0ebd9371ce",
+      "notification-service/src/main/java/io/spring2go/cathelper/CatContext.java": "91b0d552c9af94313d251eb253ef1b55042668ebbbc335f3d373a530f19a92bb",
+      "notification-service/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java": "2e8a9b45fc8f5049bbf2af902bafd8b747277701ba23248fa117b7bea14060c6",
+      "notification-service/src/main/java/io/spring2go/cathelper/CatServletFilter.java": "9d74d23ef2ac3300831d24e426e8abb60ae531ab3ece901921d4730baa48a4a3",
+      "notification-service/src/main/java/io/spring2go/cathelper/CatHttpConstants.java": "63e798472f1acd2ac8e10357fc940f729d30c4f4b571d6f8eaf2e049270648fc",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/CatAnnotation.java": "0ee392693e37d411f21743c6d758168fa6ca0af4593f4686bfe4d88e55f16d12",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/NotificationServiceApplication.java": "01de3347ac4d41a9bdfdc650025c6b17b85866ff8f64098ead9f55b111a204be",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/CatAopService.java": "7874fac3074add56737e4ffccc548e7c4168c08aa5d8ec3519a1aff3875a7a48",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/CatFilterConfigure.java": "fee34c59a5c7c3a7af0329febb29fd109acc89a80c8a899271aac6b4b26e6746",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/repository/RecipientRepository.java": "0e0d8b708bd286346ac3a8adc51c5a7a491cb9391b972f22ad72509118304158",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/controller/RecipientController.java": "5e5a1984a4f4eb346acc17eab04ca551e0dca041b1e4052497469c99fa5fafd0",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/EmailServiceImpl.java": "e759ba54e349fae623db64259e89f655b5970e32bf28a5f036f1c043b384ef6f",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/RecipientService.java": "42e77c9b001c1a46cabb877657e111ae931f5ad8ad2fe2bd371da451ddb36303",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/NotificationServiceImpl.java": "d9f7bee2b96ca8582afbfbd8195a33c961311ebebceef1a15439359cd6a8fb59",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/NotificationService.java": "55d7a761cd72e6c262dec2b1fea44fc2eb23159b15bc276d2f86429aa768d035",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/RecipientServiceImpl.java": "89fe8b4bf0d822ec80f1f8a086c599dfe0d11c83adec76ed1947a066ded08776",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/service/EmailService.java": "692d5266ed10e2f37d3864436908f85ea5379e982be9086b564dfcaf5ae8a47e",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/NotificationSettings.java": "bbfaf967b9554d0da9a726bfba8a754783dfa209db6d27695e5f297c76145492",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/Recipient.java": "00e2eff481dfae545ca7c03eea89403c3180d19046dcc3ac7f4e9af0f5cba809",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/NotificationType.java": "1c536a1d0d97b675a6ecdf1e4819239f17fe609781d0ead4dcd6e39f1baa60e7",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/domain/Frequency.java": "87ceca690d4ea972c59a3bfdefa930d08c972b9c0e383206c7034225c9e36ccc",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/client/AccountServiceClient.java": "a3e3289e6f2fbd75794089d15df42107a4545a697d7e0b32f8d21955a18ff52a",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/repository/converter/FrequencyReaderConverter.java": "117c6b6cc5236f0c28d2221e950c020d5f8a7b9d99bd5fb80eb47a386b8c5a55",
+      "notification-service/src/main/java/io/spring2go/piggymetrics/notification/repository/converter/FrequencyWriterConverter.java": "4349284f704c41a46e2a2d79dc38c7bf77106e5440b26553e9aa60076550610e",
+      "registry/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java": "2e8a9b45fc8f5049bbf2af902bafd8b747277701ba23248fa117b7bea14060c6",
+      "registry/src/main/java/io/spring2go/cathelper/CatContext.java": "91b0d552c9af94313d251eb253ef1b55042668ebbbc335f3d373a530f19a92bb",
+      "registry/src/main/java/io/spring2go/cathelper/CatHttpConstants.java": "63e798472f1acd2ac8e10357fc940f729d30c4f4b571d6f8eaf2e049270648fc",
+      "registry/src/main/java/io/spring2go/cathelper/CatServletFilter.java": "9d74d23ef2ac3300831d24e426e8abb60ae531ab3ece901921d4730baa48a4a3",
+      "registry/src/main/java/io/spring2go/piggymetrics/registry/RegistryApplication.java": "3376e438fd73725898006c5573f0cac185d8f6c078871b82822dee7c6ae7ee8b",
+      "registry/src/main/java/io/spring2go/piggymetrics/registry/CatFilterConfigure.java": "080154638326884ce5406dc055accd5bbf9ad949ea073779d418f73eb585f887",
+      "gateway/src/main/java/io/spring2go/cathelper/CatRestInterceptor.java": "2e8a9b45fc8f5049bbf2af902bafd8b747277701ba23248fa117b7bea14060c6",
+      "gateway/src/main/java/io/spring2go/cathelper/CatContext.java": "91b0d552c9af94313d251eb253ef1b55042668ebbbc335f3d373a530f19a92bb",
+      "gateway/src/main/java/io/spring2go/cathelper/CatServletFilter.java": "9d74d23ef2ac3300831d24e426e8abb60ae531ab3ece901921d4730baa48a4a3",
+      "gateway/src/main/java/io/spring2go/cathelper/CatHttpConstants.java": "63e798472f1acd2ac8e10357fc940f729d30c4f4b571d6f8eaf2e049270648fc",
+      "gateway/src/main/java/io/spring2go/piggymetrics/gateway/CatFilterConfigure.java": "aa445f1502945a9f9a9fed002da869283f492d845d5cd2bccadb24d7c5978683",
+      "gateway/src/main/java/io/spring2go/piggymetrics/gateway/GatewayApplication.java": "ee7952bf11a8e38e515e71dd9fd1cdfbf33e27dcae92b81cbde7f0256f88b0d2",
+      "gateway/src/main/java/io/spring2go/piggymetrics/gateway/filter/ValidateTokenFilter.java": "0895c5845bcc2f2e7c63cb03222d558a7ba64472b76590f8cb38adc4bef0d89b",
+      "gateway/src/main/java/io/spring2go/piggymetrics/gateway/filter/ValidationConfig.java": "120ebfaaa213048dde47258b0b76622319b5f135ed4ae6a03bc27c3bcb3d276a",
+      "gateway/src/main/java/io/spring2go/piggymetrics/gateway/filter/CatHeaderFilter.java": "352b9227e9d1b66f2626dbfe3145e301e7b9a6e683b755a109f5e90fbe6e87b7"
+    },
+    "featureMode": "reused SHA-256 verified feature graph; new training, no weight reuse",
+    "classInfoSha256": "8d1c4fb9f86b928461f34b86a1ffe95c00196dfa2739eba5fd3db5ab1e23f145",
+    "sharedModelSha256": "88bcf174ce5a8d9c719dda60f8f9f3380005c52064b48bd5b213c5bb0cec7af2",
+    "originalExtractorSha256": "e3fd8505b42fdc73e85d309527f1f8b11214f4a2d5c00ebd91145a194eb62994",
+    "executedExtractorSha256": "51ce6c14c24309e4e1e148e7d5d45c052e18353d6d569fe6fd618289e4954ef4",
+    "sourcePomSha256": {
+      "pom.xml": "6315b8b12d2bcdbfe0c63d2404376d6dbe38fd03dde3cc12fe47201e1ec047c3",
+      "statistics-service/pom.xml": "8235555c3953aae4b93a48c081bf5b5fbfa5dac6ce0e7e8c051ad65a9f360446",
+      "account-service/pom.xml": "e5cda02cb4f15b17b42523f8a6dd19680a4961b40b1199bb57994a6316ad9b46",
+      "notification-service/pom.xml": "c8dc0d8506a543dbab9b4ed07432becb0faf2cce722b444cc93837885e9614ad",
+      "registry/pom.xml": "5d3201e88b99f98104074f90018d63f4e472e03e0c431e552e86bf40aedaab48",
+      "gateway/pom.xml": "ee2e77d131bc13dc3744da43add3328fb6f0417307d9f955caa710a955d0245f"
+    },
+    "extractionPolicyChange": "Ignore macOS ._* metadata only; no semantic changes"
+  },
+  "analysisCoverage": {
+    "microWeaverStaticAnalysisErrors": 387,
+    "sharedUnresolvedProjectCalls": 45,
+    "feignRoutes": 4,
+    "feignMatched": 2,
+    "note": "Counts are parser diagnostics, not an estimate of missing dependency edges."
+  },
+  "metricSpecification": {
+    "path": "/Volumes/PPLE/UnifyMs/UnifyMS_最新完整修改版_20261126.pdf",
+    "sha256": "4b5cade891a7a3855c6e08df85cc2b2dde5522bb23d147ab11cb3b1cf12022cc",
+    "pages": [
+      8,
+      9
+    ],
+    "equations": [
+      "4",
+      "6",
+      "7",
+      "8"
+    ]
+  },
+  "instabilityAudit": {
+    "primaryPdfScore": 0.75,
+    "isolatedZeroSensitivity": 0.25,
+    "services": [
+      {
+        "service": "0",
+        "classes": 32,
+        "functionalProxies": 4,
+        "operations": 10,
+        "P": 0,
+        "R": 7,
+        "isolated": false,
+        "Instability": 0.0
+      },
+      {
+        "service": "1",
+        "classes": 23,
+        "functionalProxies": 2,
+        "operations": 4,
+        "P": 7,
+        "R": 0,
+        "isolated": false,
+        "Instability": 1.0
+      },
+      {
+        "service": "2",
+        "classes": 28,
+        "functionalProxies": 0,
+        "operations": 0,
+        "P": 0,
+        "R": 0,
+        "isolated": true,
+        "Instability": 1
+      },
+      {
+        "service": "3",
+        "classes": 5,
+        "functionalProxies": 0,
+        "operations": 0,
+        "P": 0,
+        "R": 0,
+        "isolated": true,
+        "Instability": 1
+      }
+    ],
+    "policy": "All groups retained; no post-hoc deletion or reassignment."
+  }
+}

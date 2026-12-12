@@ -1,0 +1,20 @@
+{
+  "status": "suspended-awaiting-chatfire-quota-decision",
+  "reason": "ChatFire HTTP 403 / insufficient_quota; JEV credential validated successfully (HTTP 200)",
+  "activeCase": "cocome",
+  "activeSeeds": [
+    101,
+    103
+  ],
+  "completedFormalRuns": 0,
+  "resumeProcessIds": [
+    49706,
+    49787,
+    49790,
+    49791,
+    49792,
+    49793
+  ],
+  "updated": "2026-12-03T16:28:37.411345+08:00",
+  "note": "Processes are SIGSTOP suspended, not terminated. Do not start duplicate experiments. Await user decision on failed generation windows."
+}

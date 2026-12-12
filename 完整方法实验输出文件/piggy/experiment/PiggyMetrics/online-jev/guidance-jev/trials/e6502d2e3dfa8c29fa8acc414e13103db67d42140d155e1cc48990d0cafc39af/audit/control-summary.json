@@ -1,0 +1,20 @@
+{
+	"mode":"jev",
+	"status":"success",
+	"policyVersion":"online-novelty-gain-history-v1",
+	"promptVersion":"novelty-gain-history-choice-v2",
+	"contextHash":"1aae41e77c8c73a98d221fcf6a61b0880558c93019f53b624e22d4296a8e3fb6",
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/trials/e6502d2e3dfa8c29fa8acc414e13103db67d42140d155e1cc48990d0cafc39af/audit",
+	"observedGenerations":100,
+	"decisionCount":9,
+	"requestCount":9,
+	"fallbackCount":0,
+	"finalProbability":0.45,
+	"knownTokens":0,
+	"usageComplete":false,
+	"totalTokens":null,
+	"totalResponseMillis":4420.898501000001,
+	"monitoringMillis":1276.8217119999993,
+	"controlMillis":4421.94775,
+	"auditMillis":38.411125
+}

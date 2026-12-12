@@ -1,0 +1,22 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"41951fc5de509b07ffe1d4a459308a02d3e04a7b319427200aaf445ff7a38382",
+	"systems":[
+		{
+			"system":"LightReading",
+			"status":"failed",
+			"error":"java.io.IOException: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/light-reading/experiment/LightReading/selection-jev.json",
+			"elapsedMillis":468.674417
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"LightReading",
+			"status":"failed",
+			"elapsedMillis":467.300916
+		}
+	],
+	"endToEndMillis":468.694375
+}

@@ -1,0 +1,21 @@
+{
+	"command":"run",
+	"profile":"formal",
+	"binding":"f6db705805f32a553016992d2955dc651de8acdb7285dc91f2219152193f2187",
+	"systems":[
+		{
+			"system":"JavaOnlineTaxi",
+			"status":"success",
+			"elapsedMillis":855700.482291
+		}
+	],
+	"events":[
+		{
+			"stage":"run",
+			"system":"JavaOnlineTaxi",
+			"status":"success",
+			"elapsedMillis":855697.106708
+		}
+	],
+	"endToEndMillis":855700.491125
+}

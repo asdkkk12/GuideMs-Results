@@ -1,0 +1,10 @@
+// Offline JavaScript contract checks with inert DOM stubs; no browser or network.
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const html=fs.readFileSync(process.argv[2],'utf8');
+const payload=html.match(/<script id="data" type="application\/json">([\s\S]*?)<\/script>/)[1];
+const logic=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+const elements={};
+function element(id){if(!elements[id])elements[id]={textContent:id==='data'?payload:'',innerHTML:'',value:({filter:'all',stage:'selected',frontfilter:'all'})[id]||'',clientWidth:1100,querySelectorAll:()=>[],getContext:()=>new Proxy({},{get:()=>()=>{}}),getBoundingClientRect:()=>({left:0})};return elements[id];}
+const sandbox={document:{getElementById:element},window:{},devicePixelRatio:1,console};vm.createContext(sandbox);vm.runInContext(logic,sandbox,{timeout:15000});
+const result=vm.runInContext(`(()=>{let windows=0,populations=0;for(const seed of D.seeds){S=seed;for(const r of seed.records.filter(r=>r.generation===1||r.generation===seed.records.length||r.intervention||r.injectedGuideCount)){pick(r.generation);if(r.intervention){if(!$('intervention').innerHTML.includes(String(r.intervention.selectedMetric)))throw Error('Missing target');windows++;}for(const stage of ['parent','offspring','selected']){$('stage').value=stage;population();if(!$('population').innerHTML.includes('IFN'))throw Error('Population table empty');populations++;}showPartition(S.records[G-1].selected.members[0]);if($('popdetail').innerHTML.includes('undefined'))throw Error('Missing element mapping');}for(const filter of ['all','change','guidance','injected','control']){$('filter').value=filter;timeline();}let g=seed.records.find(r=>r.generation>1);pick(g.generation);$('frontfilter').value='front';population();$('frontfilter').value='all';}return {seeds:D.seeds.length,windows,populationStagesChecked:populations};})()`,sandbox,{timeout:30000});
+assert(result.seeds>0);console.log(JSON.stringify({status:'passed',mode:'offline DOM contract checks; no browser rendering',...result}));

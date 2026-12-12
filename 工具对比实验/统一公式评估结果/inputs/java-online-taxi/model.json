@@ -1,0 +1,1275 @@
+{
+  "case": "java-online-taxi",
+  "input_file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/input/java-online-taxi.remodel",
+  "input_sha256": "970acf9f42c1daed1596f693c35ee1ccaa0fd5cf0b0f7013309add7ac177e1c3",
+  "native_generation_input_sha256": "970acf9f42c1daed1596f693c35ee1ccaa0fd5cf0b0f7013309add7ac177e1c3",
+  "generation_inputs_identical": true,
+  "source_snapshot": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/model-snapshot.json",
+  "source_snapshot_sha256": "feaf0d07d6ccc2bb902f8fd92fccae78dee093698cd305b316e83d4f0d22b2e1",
+  "entities": {
+    "Car": {
+      "attributes": [
+        "address",
+        "brand",
+        "certifyDateA",
+        "certifyDateB",
+        "checkState",
+        "commercialType",
+        "engineDisplace",
+        "engineId",
+        "fareType",
+        "feePrintId",
+        "fixState",
+        "fueType",
+        "gmtCreate",
+        "gmtModified",
+        "gpsBrand",
+        "gpsInstallDate",
+        "gpsModel",
+        "id",
+        "model",
+        "nextFixDate",
+        "ownerName",
+        "plateColor",
+        "registerDate",
+        "seats",
+        "state",
+        "tid",
+        "transAgency",
+        "transArea",
+        "transDateEnd",
+        "transDateStart",
+        "trid",
+        "trname",
+        "vehicleColor",
+        "vehicleNo",
+        "vehicleType",
+        "vin"
+      ],
+      "own_attributes": [
+        "address",
+        "brand",
+        "certifyDateA",
+        "certifyDateB",
+        "checkState",
+        "commercialType",
+        "engineDisplace",
+        "engineId",
+        "fareType",
+        "feePrintId",
+        "fixState",
+        "fueType",
+        "gmtCreate",
+        "gmtModified",
+        "gpsBrand",
+        "gpsInstallDate",
+        "gpsModel",
+        "id",
+        "model",
+        "nextFixDate",
+        "ownerName",
+        "plateColor",
+        "registerDate",
+        "seats",
+        "state",
+        "tid",
+        "transAgency",
+        "transArea",
+        "transDateEnd",
+        "transDateStart",
+        "trid",
+        "trname",
+        "vehicleColor",
+        "vehicleNo",
+        "vehicleType",
+        "vin"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "DicDistrict": {
+      "attributes": [
+        "addressCode",
+        "addressName",
+        "level",
+        "parentAddressCode"
+      ],
+      "own_attributes": [
+        "addressCode",
+        "addressName",
+        "level",
+        "parentAddressCode"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "DriverCarBindingRelationship": {
+      "attributes": [
+        "bindState",
+        "bindingTime",
+        "carId",
+        "driverId",
+        "id",
+        "unBindingTime"
+      ],
+      "own_attributes": [
+        "bindState",
+        "bindingTime",
+        "carId",
+        "driverId",
+        "id",
+        "unBindingTime"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "DriverUser": {
+      "attributes": [
+        "address",
+        "certificateNo",
+        "commercialType",
+        "contractCompany",
+        "contractOff",
+        "contractOn",
+        "driverBirthday",
+        "driverContactAddress",
+        "driverGender",
+        "driverLicenseOff",
+        "driverLicenseOn",
+        "driverName",
+        "driverNation",
+        "driverPhone",
+        "getDriverLicenseDate",
+        "getNetworkCarProofDate",
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "licenseId",
+        "networkCarIssueDate",
+        "networkCarIssueOrganization",
+        "networkCarProofOff",
+        "networkCarProofOn",
+        "registerDate",
+        "state",
+        "taxiDriver"
+      ],
+      "own_attributes": [
+        "address",
+        "certificateNo",
+        "commercialType",
+        "contractCompany",
+        "contractOff",
+        "contractOn",
+        "driverBirthday",
+        "driverContactAddress",
+        "driverGender",
+        "driverLicenseOff",
+        "driverLicenseOn",
+        "driverName",
+        "driverNation",
+        "driverPhone",
+        "getDriverLicenseDate",
+        "getNetworkCarProofDate",
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "licenseId",
+        "networkCarIssueDate",
+        "networkCarIssueOrganization",
+        "networkCarProofOff",
+        "networkCarProofOn",
+        "registerDate",
+        "state",
+        "taxiDriver"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "DriverUserWorkStatus": {
+      "attributes": [
+        "driverId",
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "workStatus"
+      ],
+      "own_attributes": [
+        "driverId",
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "workStatus"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "PassengerUser": {
+      "attributes": [
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "passengerGender",
+        "passengerName",
+        "passengerPhone",
+        "profilePhoto",
+        "state"
+      ],
+      "own_attributes": [
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "passengerGender",
+        "passengerName",
+        "passengerPhone",
+        "profilePhoto",
+        "state"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "PriceRule": {
+      "attributes": [
+        "cityCode",
+        "fareType",
+        "fareVersion",
+        "startFare",
+        "startMile",
+        "unitPricePerMile",
+        "unitPricePerMinute",
+        "vehicleType"
+      ],
+      "own_attributes": [
+        "cityCode",
+        "fareType",
+        "fareVersion",
+        "startFare",
+        "startMile",
+        "unitPricePerMile",
+        "unitPricePerMinute",
+        "vehicleType"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "OrderInfo": {
+      "attributes": [
+        "address",
+        "cancelOperator",
+        "cancelTime",
+        "cancelTypeCode",
+        "carId",
+        "depLatitude",
+        "depLongitude",
+        "departTime",
+        "departure",
+        "destLatitude",
+        "destLongitude",
+        "destination",
+        "driveMile",
+        "driveTime",
+        "driverArrivedDepartureTime",
+        "driverId",
+        "driverPhone",
+        "encrypt",
+        "fareType",
+        "fareVersion",
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "licenseId",
+        "orderStatus",
+        "orderTime",
+        "passengerGetoffLatitude",
+        "passengerGetoffLongitude",
+        "passengerGetoffTime",
+        "passengerId",
+        "passengerPhone",
+        "pickUpPassengerLatitude",
+        "pickUpPassengerLongitude",
+        "pickUpPassengerTime",
+        "price",
+        "receiveOrderCarLatitude",
+        "receiveOrderCarLongitude",
+        "receiveOrderTime",
+        "toPickUpPassengerAddress",
+        "toPickUpPassengerLatitude",
+        "toPickUpPassengerLongitude",
+        "toPickUpPassengerTime",
+        "vehicleNo",
+        "vehicleType"
+      ],
+      "own_attributes": [
+        "address",
+        "cancelOperator",
+        "cancelTime",
+        "cancelTypeCode",
+        "carId",
+        "depLatitude",
+        "depLongitude",
+        "departTime",
+        "departure",
+        "destLatitude",
+        "destLongitude",
+        "destination",
+        "driveMile",
+        "driveTime",
+        "driverArrivedDepartureTime",
+        "driverId",
+        "driverPhone",
+        "encrypt",
+        "fareType",
+        "fareVersion",
+        "gmtCreate",
+        "gmtModified",
+        "id",
+        "licenseId",
+        "orderStatus",
+        "orderTime",
+        "passengerGetoffLatitude",
+        "passengerGetoffLongitude",
+        "passengerGetoffTime",
+        "passengerId",
+        "passengerPhone",
+        "pickUpPassengerLatitude",
+        "pickUpPassengerLongitude",
+        "pickUpPassengerTime",
+        "price",
+        "receiveOrderCarLatitude",
+        "receiveOrderCarLongitude",
+        "receiveOrderTime",
+        "toPickUpPassengerAddress",
+        "toPickUpPassengerLatitude",
+        "toPickUpPassengerLongitude",
+        "toPickUpPassengerTime",
+        "vehicleNo",
+        "vehicleType"
+      ],
+      "parent": null,
+      "references": []
+    }
+  },
+  "use_cases": {
+    "ApiBossCarService": {
+      "entities": [
+        "Car"
+      ],
+      "operation_ids": [
+        "ApiBossCarService::ApiBossCarServiceAddCar"
+      ],
+      "observed_operation_names": [
+        "ApiBossCarServiceAddCar"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiBossRole"
+      ]
+    },
+    "ApiBossDriverCarBindingRelationshipService": {
+      "entities": [
+        "DriverCarBindingRelationship"
+      ],
+      "operation_ids": [
+        "ApiBossDriverCarBindingRelationshipService::ApiBossDriverCarBindingRelationshipServiceBind",
+        "ApiBossDriverCarBindingRelationshipService::ApiBossDriverCarBindingRelationshipServiceUnbind"
+      ],
+      "observed_operation_names": [
+        "ApiBossDriverCarBindingRelationshipServiceBind",
+        "ApiBossDriverCarBindingRelationshipServiceUnbind"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiBossRole"
+      ]
+    },
+    "ApiBossDriverUserService": {
+      "entities": [
+        "DriverUser",
+        "DriverUserWorkStatus"
+      ],
+      "operation_ids": [
+        "ApiBossDriverUserService::ApiBossDriverUserServiceAddDriverUser",
+        "ApiBossDriverUserService::ApiBossDriverUserServiceUpdateDriverUser"
+      ],
+      "observed_operation_names": [
+        "ApiBossDriverUserServiceUpdateDriverUser",
+        "ApiBossDriverUserServiceAddDriverUser"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiBossRole"
+      ]
+    },
+    "ApiDriverPointService": {
+      "entities": [
+        "Car"
+      ],
+      "operation_ids": [
+        "ApiDriverPointService::ApiDriverPointServiceUpload"
+      ],
+      "observed_operation_names": [
+        "ApiDriverPointServiceUpload"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiDriverRole"
+      ]
+    },
+    "ApiDriverUserService": {
+      "entities": [
+        "DriverUser"
+      ],
+      "operation_ids": [
+        "ApiDriverUserService::ApiDriverUserServiceUpdateUser"
+      ],
+      "observed_operation_names": [
+        "ApiDriverUserServiceUpdateUser"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiDriverRole"
+      ]
+    },
+    "ApiDriverVerifyCodeService": {
+      "entities": [
+        "DriverUser"
+      ],
+      "operation_ids": [
+        "ApiDriverVerifyCodeService::ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+        "ApiDriverVerifyCodeService::ApiDriverVerifyCodeServiceVerifyCodeCheck"
+      ],
+      "observed_operation_names": [
+        "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+        "ApiDriverVerifyCodeServiceVerifyCodeCheck"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiDriverRole"
+      ]
+    },
+    "ApiPassengerForecastPriceService": {
+      "entities": [
+        "PriceRule"
+      ],
+      "operation_ids": [
+        "ApiPassengerForecastPriceService::ApiPassengerForecastPriceServiceForecastPrice"
+      ],
+      "observed_operation_names": [
+        "ApiPassengerForecastPriceServiceForecastPrice"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiPassengerRole"
+      ]
+    },
+    "ApiPassengerOrderService": {
+      "entities": [
+        "OrderInfo"
+      ],
+      "operation_ids": [
+        "ApiPassengerOrderService::ApiPassengerOrderServiceAdd"
+      ],
+      "observed_operation_names": [
+        "ApiPassengerOrderServiceAdd"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiPassengerRole"
+      ]
+    },
+    "ApiPassengerTokenService": {
+      "entities": [],
+      "operation_ids": [
+        "ApiPassengerTokenService::ApiPassengerTokenServiceRefreshToken"
+      ],
+      "observed_operation_names": [
+        "ApiPassengerTokenServiceRefreshToken"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiPassengerRole"
+      ]
+    },
+    "ApiPassengerUserService": {
+      "entities": [
+        "PassengerUser"
+      ],
+      "operation_ids": [
+        "ApiPassengerUserService::ApiPassengerUserServiceGetUserByAccessToken"
+      ],
+      "observed_operation_names": [
+        "ApiPassengerUserServiceGetUserByAccessToken"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiPassengerRole"
+      ]
+    },
+    "ApiPassengerVerifyCodeService": {
+      "entities": [
+        "PassengerUser"
+      ],
+      "operation_ids": [
+        "ApiPassengerVerifyCodeService::ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+        "ApiPassengerVerifyCodeService::ApiPassengerVerifyCodeServiceVerifyCodeGet"
+      ],
+      "observed_operation_names": [
+        "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+        "ApiPassengerVerifyCodeServiceVerifyCodeGet"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ApiPassengerRole"
+      ]
+    },
+    "ServiceDriverUserCarService": {
+      "entities": [
+        "Car"
+      ],
+      "operation_ids": [
+        "ServiceDriverUserCarService::ServiceDriverUserCarServiceAddCar",
+        "ServiceDriverUserCarService::ServiceDriverUserCarServiceGetCarById"
+      ],
+      "observed_operation_names": [
+        "ServiceDriverUserCarServiceAddCar",
+        "ServiceDriverUserCarServiceGetCarById"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceDriverUserRole"
+      ]
+    },
+    "ServiceDriverUserDriverCarBindingRelationshipService": {
+      "entities": [
+        "DriverCarBindingRelationship"
+      ],
+      "operation_ids": [
+        "ServiceDriverUserDriverCarBindingRelationshipService::ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+        "ServiceDriverUserDriverCarBindingRelationshipService::ServiceDriverUserDriverCarBindingRelationshipServiceUnbind"
+      ],
+      "observed_operation_names": [
+        "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+        "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceDriverUserRole"
+      ]
+    },
+    "ServiceDriverUserDriverUserService": {
+      "entities": [
+        "DriverUser",
+        "DriverUserWorkStatus"
+      ],
+      "operation_ids": [
+        "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceAddDriverUser",
+        "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+        "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceTestGetDriverUser",
+        "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceUpdateDriverUser"
+      ],
+      "observed_operation_names": [
+        "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+        "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+        "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+        "ServiceDriverUserDriverUserServiceAddDriverUser"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceDriverUserRole"
+      ]
+    },
+    "ServiceDriverUserDriverUserWorkStatusService": {
+      "entities": [
+        "DriverUserWorkStatus"
+      ],
+      "operation_ids": [
+        "ServiceDriverUserDriverUserWorkStatusService::ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus"
+      ],
+      "observed_operation_names": [
+        "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceDriverUserRole"
+      ]
+    },
+    "ServiceMapMapDicDistrictClient": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapMapDicDistrictClient::ServiceMapMapDicDistrictClientDicDistrict"
+      ],
+      "observed_operation_names": [
+        "ServiceMapMapDicDistrictClientDicDistrict"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapMapDirectionClient": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapMapDirectionClient::ServiceMapMapDirectionClientDirection"
+      ],
+      "observed_operation_names": [
+        "ServiceMapMapDirectionClientDirection"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapPointClient": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapPointClient::ServiceMapPointClientUpload"
+      ],
+      "observed_operation_names": [
+        "ServiceMapPointClientUpload"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapServiceClient": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapServiceClient::ServiceMapServiceClientAdd"
+      ],
+      "observed_operation_names": [
+        "ServiceMapServiceClientAdd"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapTerminalClient": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapTerminalClient::ServiceMapTerminalClientAdd",
+        "ServiceMapTerminalClient::ServiceMapTerminalClientAroundsearch",
+        "ServiceMapTerminalClient::ServiceMapTerminalClientTrsearch"
+      ],
+      "observed_operation_names": [
+        "ServiceMapTerminalClientAroundsearch",
+        "ServiceMapTerminalClientTrsearch",
+        "ServiceMapTerminalClientAdd"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapTrackClient": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapTrackClient::ServiceMapTrackClientAdd"
+      ],
+      "observed_operation_names": [
+        "ServiceMapTrackClientAdd"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapDicDistrictService": {
+      "entities": [
+        "DicDistrict"
+      ],
+      "operation_ids": [
+        "ServiceMapDicDistrictService::ServiceMapDicDistrictServiceGenerateLevel",
+        "ServiceMapDicDistrictService::ServiceMapDicDistrictServiceInitDicDistrict",
+        "ServiceMapDicDistrictService::ServiceMapDicDistrictServiceInsertDicDistrict"
+      ],
+      "observed_operation_names": [
+        "ServiceMapDicDistrictServiceGenerateLevel",
+        "ServiceMapDicDistrictServiceInitDicDistrict",
+        "ServiceMapDicDistrictServiceInsertDicDistrict"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapDirectionService": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapDirectionService::ServiceMapDirectionServiceDriving"
+      ],
+      "observed_operation_names": [
+        "ServiceMapDirectionServiceDriving"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapPointService": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapPointService::ServiceMapPointServiceUpload"
+      ],
+      "observed_operation_names": [
+        "ServiceMapPointServiceUpload"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapServiceMapService": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapServiceMapService::ServiceMapServiceMapServiceAdd"
+      ],
+      "observed_operation_names": [
+        "ServiceMapServiceMapServiceAdd"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapTerminalService": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapTerminalService::ServiceMapTerminalServiceAdd",
+        "ServiceMapTerminalService::ServiceMapTerminalServiceAroundsearch",
+        "ServiceMapTerminalService::ServiceMapTerminalServiceTrsearch"
+      ],
+      "observed_operation_names": [
+        "ServiceMapTerminalServiceTrsearch",
+        "ServiceMapTerminalServiceAroundsearch",
+        "ServiceMapTerminalServiceAdd"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceMapTrackService": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceMapTrackService::ServiceMapTrackServiceAdd"
+      ],
+      "observed_operation_names": [
+        "ServiceMapTrackServiceAdd"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceMapRole"
+      ]
+    },
+    "ServiceOrderOrderInfoService": {
+      "entities": [
+        "OrderInfo"
+      ],
+      "operation_ids": [
+        "ServiceOrderOrderInfoService::ServiceOrderOrderInfoServiceAdd"
+      ],
+      "observed_operation_names": [
+        "ServiceOrderOrderInfoServiceAdd"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceOrderRole"
+      ]
+    },
+    "ServicePassengerUserUserService": {
+      "entities": [
+        "PassengerUser"
+      ],
+      "operation_ids": [
+        "ServicePassengerUserUserService::ServicePassengerUserUserServiceGetUserByPhone",
+        "ServicePassengerUserUserService::ServicePassengerUserUserServiceLoginOrRegisterUser"
+      ],
+      "observed_operation_names": [
+        "ServicePassengerUserUserServiceLoginOrRegisterUser",
+        "ServicePassengerUserUserServiceGetUserByPhone"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServicePassengerUserRole"
+      ]
+    },
+    "ServicePricePriceService": {
+      "entities": [
+        "PriceRule"
+      ],
+      "operation_ids": [
+        "ServicePricePriceService::ServicePricePriceServiceCalculatePrice",
+        "ServicePricePriceService::ServicePricePriceServiceForecastPrice",
+        "ServicePricePriceService::ServicePricePriceServiceGetPrice"
+      ],
+      "observed_operation_names": [
+        "ServicePricePriceServiceCalculatePrice",
+        "ServicePricePriceServiceGetPrice",
+        "ServicePricePriceServiceForecastPrice"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServicePriceRole"
+      ]
+    },
+    "ServiceVerifycodeVerifyCodeService": {
+      "entities": [],
+      "operation_ids": [
+        "ServiceVerifycodeVerifyCodeService::ServiceVerifycodeVerifyCodeServiceGenerateCode"
+      ],
+      "observed_operation_names": [
+        "ServiceVerifycodeVerifyCodeServiceGenerateCode"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ServiceVerifycodeRole"
+      ]
+    }
+  },
+  "operations": {
+    "ApiBossCarService::ApiBossCarServiceAddCar": {
+      "service": "ApiBossCarService",
+      "name": "ApiBossCarServiceAddCar",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Car"
+      ]
+    },
+    "ApiBossDriverCarBindingRelationshipService::ApiBossDriverCarBindingRelationshipServiceBind": {
+      "service": "ApiBossDriverCarBindingRelationshipService",
+      "name": "ApiBossDriverCarBindingRelationshipServiceBind",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverCarBindingRelationship"
+      ]
+    },
+    "ApiBossDriverCarBindingRelationshipService::ApiBossDriverCarBindingRelationshipServiceUnbind": {
+      "service": "ApiBossDriverCarBindingRelationshipService",
+      "name": "ApiBossDriverCarBindingRelationshipServiceUnbind",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverCarBindingRelationship"
+      ]
+    },
+    "ApiBossDriverUserService::ApiBossDriverUserServiceAddDriverUser": {
+      "service": "ApiBossDriverUserService",
+      "name": "ApiBossDriverUserServiceAddDriverUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverUser",
+        "DriverUserWorkStatus"
+      ]
+    },
+    "ApiBossDriverUserService::ApiBossDriverUserServiceUpdateDriverUser": {
+      "service": "ApiBossDriverUserService",
+      "name": "ApiBossDriverUserServiceUpdateDriverUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverUser"
+      ]
+    },
+    "ApiDriverPointService::ApiDriverPointServiceUpload": {
+      "service": "ApiDriverPointService",
+      "name": "ApiDriverPointServiceUpload",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Car"
+      ]
+    },
+    "ApiDriverUserService::ApiDriverUserServiceUpdateUser": {
+      "service": "ApiDriverUserService",
+      "name": "ApiDriverUserServiceUpdateUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverUser"
+      ]
+    },
+    "ApiDriverVerifyCodeService::ApiDriverVerifyCodeServiceCheckAndSendVerifyCode": {
+      "service": "ApiDriverVerifyCodeService",
+      "name": "ApiDriverVerifyCodeServiceCheckAndSendVerifyCode",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverUser"
+      ]
+    },
+    "ApiDriverVerifyCodeService::ApiDriverVerifyCodeServiceVerifyCodeCheck": {
+      "service": "ApiDriverVerifyCodeService",
+      "name": "ApiDriverVerifyCodeServiceVerifyCodeCheck",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ApiPassengerForecastPriceService::ApiPassengerForecastPriceServiceForecastPrice": {
+      "service": "ApiPassengerForecastPriceService",
+      "name": "ApiPassengerForecastPriceServiceForecastPrice",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "PriceRule"
+      ]
+    },
+    "ApiPassengerOrderService::ApiPassengerOrderServiceAdd": {
+      "service": "ApiPassengerOrderService",
+      "name": "ApiPassengerOrderServiceAdd",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "OrderInfo"
+      ]
+    },
+    "ApiPassengerTokenService::ApiPassengerTokenServiceRefreshToken": {
+      "service": "ApiPassengerTokenService",
+      "name": "ApiPassengerTokenServiceRefreshToken",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ApiPassengerUserService::ApiPassengerUserServiceGetUserByAccessToken": {
+      "service": "ApiPassengerUserService",
+      "name": "ApiPassengerUserServiceGetUserByAccessToken",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "PassengerUser"
+      ]
+    },
+    "ApiPassengerVerifyCodeService::ApiPassengerVerifyCodeServiceVerifyCodeCheck": {
+      "service": "ApiPassengerVerifyCodeService",
+      "name": "ApiPassengerVerifyCodeServiceVerifyCodeCheck",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "PassengerUser"
+      ]
+    },
+    "ApiPassengerVerifyCodeService::ApiPassengerVerifyCodeServiceVerifyCodeGet": {
+      "service": "ApiPassengerVerifyCodeService",
+      "name": "ApiPassengerVerifyCodeServiceVerifyCodeGet",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceDriverUserCarService::ServiceDriverUserCarServiceAddCar": {
+      "service": "ServiceDriverUserCarService",
+      "name": "ServiceDriverUserCarServiceAddCar",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Car"
+      ]
+    },
+    "ServiceDriverUserCarService::ServiceDriverUserCarServiceGetCarById": {
+      "service": "ServiceDriverUserCarService",
+      "name": "ServiceDriverUserCarServiceGetCarById",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Car"
+      ]
+    },
+    "ServiceDriverUserDriverCarBindingRelationshipService::ServiceDriverUserDriverCarBindingRelationshipServiceBind": {
+      "service": "ServiceDriverUserDriverCarBindingRelationshipService",
+      "name": "ServiceDriverUserDriverCarBindingRelationshipServiceBind",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverCarBindingRelationship"
+      ]
+    },
+    "ServiceDriverUserDriverCarBindingRelationshipService::ServiceDriverUserDriverCarBindingRelationshipServiceUnbind": {
+      "service": "ServiceDriverUserDriverCarBindingRelationshipService",
+      "name": "ServiceDriverUserDriverCarBindingRelationshipServiceUnbind",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverCarBindingRelationship"
+      ]
+    },
+    "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceAddDriverUser": {
+      "service": "ServiceDriverUserDriverUserService",
+      "name": "ServiceDriverUserDriverUserServiceAddDriverUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverUser",
+        "DriverUserWorkStatus"
+      ]
+    },
+    "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceGetDriverUserByPhone": {
+      "service": "ServiceDriverUserDriverUserService",
+      "name": "ServiceDriverUserDriverUserServiceGetDriverUserByPhone",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverUser"
+      ]
+    },
+    "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceTestGetDriverUser": {
+      "service": "ServiceDriverUserDriverUserService",
+      "name": "ServiceDriverUserDriverUserServiceTestGetDriverUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverUser"
+      ]
+    },
+    "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceUpdateDriverUser": {
+      "service": "ServiceDriverUserDriverUserService",
+      "name": "ServiceDriverUserDriverUserServiceUpdateDriverUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverUser"
+      ]
+    },
+    "ServiceDriverUserDriverUserWorkStatusService::ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus": {
+      "service": "ServiceDriverUserDriverUserWorkStatusService",
+      "name": "ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DriverUserWorkStatus"
+      ]
+    },
+    "ServiceMapDicDistrictService::ServiceMapDicDistrictServiceGenerateLevel": {
+      "service": "ServiceMapDicDistrictService",
+      "name": "ServiceMapDicDistrictServiceGenerateLevel",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapDicDistrictService::ServiceMapDicDistrictServiceInitDicDistrict": {
+      "service": "ServiceMapDicDistrictService",
+      "name": "ServiceMapDicDistrictServiceInitDicDistrict",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DicDistrict"
+      ]
+    },
+    "ServiceMapDicDistrictService::ServiceMapDicDistrictServiceInsertDicDistrict": {
+      "service": "ServiceMapDicDistrictService",
+      "name": "ServiceMapDicDistrictServiceInsertDicDistrict",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DicDistrict"
+      ]
+    },
+    "ServiceMapDirectionService::ServiceMapDirectionServiceDriving": {
+      "service": "ServiceMapDirectionService",
+      "name": "ServiceMapDirectionServiceDriving",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapMapDicDistrictClient::ServiceMapMapDicDistrictClientDicDistrict": {
+      "service": "ServiceMapMapDicDistrictClient",
+      "name": "ServiceMapMapDicDistrictClientDicDistrict",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapMapDirectionClient::ServiceMapMapDirectionClientDirection": {
+      "service": "ServiceMapMapDirectionClient",
+      "name": "ServiceMapMapDirectionClientDirection",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapPointClient::ServiceMapPointClientUpload": {
+      "service": "ServiceMapPointClient",
+      "name": "ServiceMapPointClientUpload",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapPointService::ServiceMapPointServiceUpload": {
+      "service": "ServiceMapPointService",
+      "name": "ServiceMapPointServiceUpload",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapServiceClient::ServiceMapServiceClientAdd": {
+      "service": "ServiceMapServiceClient",
+      "name": "ServiceMapServiceClientAdd",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapServiceMapService::ServiceMapServiceMapServiceAdd": {
+      "service": "ServiceMapServiceMapService",
+      "name": "ServiceMapServiceMapServiceAdd",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapTerminalClient::ServiceMapTerminalClientAdd": {
+      "service": "ServiceMapTerminalClient",
+      "name": "ServiceMapTerminalClientAdd",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapTerminalClient::ServiceMapTerminalClientAroundsearch": {
+      "service": "ServiceMapTerminalClient",
+      "name": "ServiceMapTerminalClientAroundsearch",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapTerminalClient::ServiceMapTerminalClientTrsearch": {
+      "service": "ServiceMapTerminalClient",
+      "name": "ServiceMapTerminalClientTrsearch",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapTerminalService::ServiceMapTerminalServiceAdd": {
+      "service": "ServiceMapTerminalService",
+      "name": "ServiceMapTerminalServiceAdd",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapTerminalService::ServiceMapTerminalServiceAroundsearch": {
+      "service": "ServiceMapTerminalService",
+      "name": "ServiceMapTerminalServiceAroundsearch",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapTerminalService::ServiceMapTerminalServiceTrsearch": {
+      "service": "ServiceMapTerminalService",
+      "name": "ServiceMapTerminalServiceTrsearch",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapTrackClient::ServiceMapTrackClientAdd": {
+      "service": "ServiceMapTrackClient",
+      "name": "ServiceMapTrackClientAdd",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceMapTrackService::ServiceMapTrackServiceAdd": {
+      "service": "ServiceMapTrackService",
+      "name": "ServiceMapTrackServiceAdd",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ServiceOrderOrderInfoService::ServiceOrderOrderInfoServiceAdd": {
+      "service": "ServiceOrderOrderInfoService",
+      "name": "ServiceOrderOrderInfoServiceAdd",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "OrderInfo"
+      ]
+    },
+    "ServicePassengerUserUserService::ServicePassengerUserUserServiceGetUserByPhone": {
+      "service": "ServicePassengerUserUserService",
+      "name": "ServicePassengerUserUserServiceGetUserByPhone",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "PassengerUser"
+      ]
+    },
+    "ServicePassengerUserUserService::ServicePassengerUserUserServiceLoginOrRegisterUser": {
+      "service": "ServicePassengerUserUserService",
+      "name": "ServicePassengerUserUserServiceLoginOrRegisterUser",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "PassengerUser"
+      ]
+    },
+    "ServicePricePriceService::ServicePricePriceServiceCalculatePrice": {
+      "service": "ServicePricePriceService",
+      "name": "ServicePricePriceServiceCalculatePrice",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "PriceRule"
+      ]
+    },
+    "ServicePricePriceService::ServicePricePriceServiceForecastPrice": {
+      "service": "ServicePricePriceService",
+      "name": "ServicePricePriceServiceForecastPrice",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "PriceRule"
+      ]
+    },
+    "ServicePricePriceService::ServicePricePriceServiceGetPrice": {
+      "service": "ServicePricePriceService",
+      "name": "ServicePricePriceServiceGetPrice",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "PriceRule"
+      ]
+    },
+    "ServiceVerifycodeVerifyCodeService::ServiceVerifycodeVerifyCodeServiceGenerateCode": {
+      "service": "ServiceVerifycodeVerifyCodeService",
+      "name": "ServiceVerifycodeVerifyCodeServiceGenerateCode",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    }
+  },
+  "scenario_relations": [],
+  "unsupported_scenario_relations": [],
+  "counts": {
+    "entities": 8,
+    "use_cases": 31,
+    "operations": 49,
+    "declared_operations": 49,
+    "contract_operations": 49
+  }
+}

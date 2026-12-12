@@ -1,0 +1,234 @@
+{
+  "schema": "full-five-metrics-rerun-v1",
+  "case": "cocome",
+  "batchId": "cocome-runtime-rerun-20261203-232010",
+  "sampleCount": 10,
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "selectedConfig": "C5",
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "inputHash": "b0d36476c404b6692ddd7ceb82089cde7388e2804d26b2580cdf89e06e075f1c",
+  "normalization": {
+    "max": [
+      13.0,
+      -0.0077,
+      0.2064,
+      -0.0,
+      0.1988
+    ],
+    "min": [
+      -0.0,
+      -0.3932,
+      -0.5205,
+      -0.7121,
+      -0.5417
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1,
+      1.1,
+      1.1
+    ],
+    "zeroSpan": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "edCalculated": false,
+  "aggregates": {
+    "MS_Num": {
+      "mean": 4.3,
+      "sampleSD": 1.636391694484477
+    },
+    "IFN": {
+      "mean": 3.93333,
+      "sampleSD": 2.1053698540478187
+    },
+    "CHD": {
+      "mean": 0.30127,
+      "sampleSD": 0.022002729628641783
+    },
+    "Instability": {
+      "mean": 0.45199,
+      "sampleSD": 0.0605366638217425
+    },
+    "UCM": {
+      "mean": 0.36960000000000004,
+      "sampleSD": 0.09572533624908297
+    },
+    "CMQ": {
+      "mean": 0.24134,
+      "sampleSD": 0.11674939162344464
+    },
+    "HV": {
+      "mean": 0.7094008479201505,
+      "sampleSD": 0.021828835892710417
+    }
+  },
+  "runs": [
+    {
+      "seed": 101,
+      "MS_Num": 2,
+      "HV": 0.7091494974097796,
+      "evaluations": 96242,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-101.json",
+      "sha256": "70e0981c227927ab246e7d3bf38e9c818484ee9c6301221cd1b3b45c61826e17",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 1.0,
+      "CHD": 0.2965,
+      "CMQ": 0.1239,
+      "Instability": 0.5,
+      "UCM": 0.2629
+    },
+    {
+      "seed": 103,
+      "MS_Num": 5,
+      "HV": 0.7380105033869931,
+      "evaluations": 96247,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-103.json",
+      "sha256": "f0c9863106c56d3ef1c72bb8c87f60570b556b5a588c373f79e5889304ff2e93",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 4.8,
+      "CHD": 0.2834,
+      "CMQ": 0.1836,
+      "Instability": 0.5533,
+      "UCM": 0.389
+    },
+    {
+      "seed": 107,
+      "MS_Num": 2,
+      "HV": 0.7174114249790888,
+      "evaluations": 96237,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-107.json",
+      "sha256": "f87a69a5542ca42e10c551fef6ebd2ac9dcd0f35517e312ab2c0daca396fe041",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 1.0,
+      "CHD": 0.2965,
+      "CMQ": 0.1239,
+      "Instability": 0.5,
+      "UCM": 0.2629
+    },
+    {
+      "seed": 109,
+      "MS_Num": 2,
+      "HV": 0.6827160318435349,
+      "evaluations": 96254,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-109.json",
+      "sha256": "d5167929464c2a1d6ca2cc64d0e69a9bc4b1a5cd3e1291c3b50b2f8b6b917cba",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 1.0,
+      "CHD": 0.2965,
+      "CMQ": 0.1239,
+      "Instability": 0.5,
+      "UCM": 0.2629
+    },
+    {
+      "seed": 113,
+      "MS_Num": 5,
+      "HV": 0.7056339580821335,
+      "evaluations": 96183,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-113.json",
+      "sha256": "20cc78b47957f5706f34cce7750984a979fd8149628ef08f2508d18ee59c92ce",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 6.2,
+      "CHD": 0.311,
+      "CMQ": 0.4019,
+      "Instability": 0.4173,
+      "UCM": 0.2876
+    },
+    {
+      "seed": 127,
+      "MS_Num": 6,
+      "HV": 0.7502227522404787,
+      "evaluations": 96171,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-127.json",
+      "sha256": "7106b48363b3b0ac42d3e10622056d24a5d8e21a278015fc3e87fba42a839728",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 5.0,
+      "CHD": 0.27,
+      "CMQ": 0.3143,
+      "Instability": 0.4236,
+      "UCM": 0.4177
+    },
+    {
+      "seed": 131,
+      "MS_Num": 5,
+      "HV": 0.7031631072201133,
+      "evaluations": 96172,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-131.json",
+      "sha256": "26ba9ae7ff01efff7626afcf26e9547658a9543c20a2fc0add69bdc92a8debbb",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 5.2,
+      "CHD": 0.3352,
+      "CMQ": 0.2466,
+      "Instability": 0.3933,
+      "UCM": 0.3962
+    },
+    {
+      "seed": 137,
+      "MS_Num": 6,
+      "HV": 0.7064946767578187,
+      "evaluations": 96186,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-137.json",
+      "sha256": "830b876e1597499225c982584a065f5a234cbd6750cd40c879f7dcd896376e7c",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 5.3333,
+      "CHD": 0.2814,
+      "CMQ": 0.445,
+      "Instability": 0.3824,
+      "UCM": 0.5365
+    },
+    {
+      "seed": 139,
+      "MS_Num": 5,
+      "HV": 0.6792237326690754,
+      "evaluations": 96251,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-139.json",
+      "sha256": "561c20792d612376cc0eea0f195026cf97cb35849bc9a2871587a5416ba8bedf",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 4.0,
+      "CHD": 0.3379,
+      "CMQ": 0.176,
+      "Instability": 0.38,
+      "UCM": 0.4263
+    },
+    {
+      "seed": 149,
+      "MS_Num": 5,
+      "HV": 0.7019827946124879,
+      "evaluations": 96240,
+      "completedGenerations": 200,
+      "runFile": "cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-149.json",
+      "sha256": "f748341f0cc6a9fb8ede0d39b31113bfd7a71a3d2d5c66f259d578e437e99292",
+      "batchId": "cocome-runtime-rerun-20261203-232010",
+      "IFN": 5.8,
+      "CHD": 0.3043,
+      "CMQ": 0.2743,
+      "Instability": 0.47,
+      "UCM": 0.454
+    }
+  ]
+}

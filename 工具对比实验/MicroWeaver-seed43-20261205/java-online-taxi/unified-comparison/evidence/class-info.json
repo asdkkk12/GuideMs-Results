@@ -1,0 +1,1691 @@
+{
+  "com.jayden.apidriver.remote.ServiceDriverUserClient": {
+    "qualifiedName": "com.jayden.apidriver.remote.ServiceDriverUserClient",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/remote/ServiceDriverUserClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.DriverUser",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult updateUser(@RequestBody DriverUser driverUser)",
+      "public abstract ResponseResult<DriverUserExistsResponse> checkDriver(@PathVariable(\"driverPhone\") String driverPhone)",
+      "public abstract ResponseResult<Car> getCarById(@RequestParam Long carId)"
+    ]
+  },
+  "com.jayden.serviceorder.entity.OrderInfo": {
+    "qualifiedName": "com.jayden.serviceorder.entity.OrderInfo",
+    "filePath": "service-order/src/main/java/com/jayden/serviceorder/entity/OrderInfo.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n\n</p>\n\n@author jayden\n@since 2023-03-10\n",
+    "methods": []
+  },
+  "com.jayden.servicemap.remote.TerminalClient": {
+    "qualifiedName": "com.jayden.servicemap.remote.TerminalClient",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/remote/TerminalClient.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.constant.AmapConfigConstants",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.response.TerminalResponse",
+      "com.jayden.internalcommon.response.TrsearchResponse"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult add(String name, String desc)",
+      "public ResponseResult<List<TerminalResponse>> aroundsearch(String center, Integer radius)",
+      "public ResponseResult<TrsearchResponse> trsearch(String tid, Long starttime, Long endtime)"
+    ]
+  },
+  "com.jayden.internalcommon.response.TrsearchResponse": {
+    "qualifiedName": "com.jayden.internalcommon.response.TrsearchResponse",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/response/TrsearchResponse.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apipassenger.ApiPassengerApplication": {
+    "qualifiedName": "com.jayden.apipassenger.ApiPassengerApplication",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/ApiPassengerApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.apiboss.ApiBossApplication": {
+    "qualifiedName": "com.jayden.apiboss.ApiBossApplication",
+    "filePath": "api-boss/src/main/java/com/jayden/apiboss/ApiBossApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.servicepassengeruser.service.UserService": {
+    "qualifiedName": "com.jayden.servicepassengeruser.service.UserService",
+    "filePath": "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/service/UserService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.dto.PassengerUser",
+      "com.jayden.servicepassengeruser.mapper.UserMapper",
+      "com.jayden.internalcommon.constant.CommonStatusEnum"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult loginOrRegisterUser(String passengerPhone)",
+      "public ResponseResult getUserByPhone(String passengerPhone)"
+    ]
+  },
+  "com.jayden.internalcommon.response.TrackResponse": {
+    "qualifiedName": "com.jayden.internalcommon.response.TrackResponse",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/response/TrackResponse.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apiboss.controller.DriverCarBindingRelationshipController": {
+    "qualifiedName": "com.jayden.apiboss.controller.DriverCarBindingRelationshipController",
+    "filePath": "api-boss/src/main/java/com/jayden/apiboss/controller/DriverCarBindingRelationshipController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.DriverCarBindingRelationship",
+      "com.jayden.apiboss.service.DriverCarBindingRelationshipService",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n 前端控制器\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": [
+      "public ResponseResult bind(@RequestBody DriverCarBindingRelationship driverCarBindingRelationship)",
+      "public ResponseResult unbind(@RequestBody DriverCarBindingRelationship driverCarBindingRelationship)"
+    ]
+  },
+  "com.jayden.apidriver.service.PointService": {
+    "qualifiedName": "com.jayden.apidriver.service.PointService",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/service/PointService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apidriver.remote.ServiceDriverUserClient",
+      "com.jayden.internalcommon.request.ApiDriverPointRequest",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.apidriver.remote.ServiceMapClient",
+      "com.jayden.internalcommon.request.PointRequest",
+      "com.jayden.internalcommon.dto.Car"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult upload(ApiDriverPointRequest apiDriverPointRequest)"
+    ]
+  },
+  "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService": {
+    "qualifiedName": "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverCarBindingRelationshipService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.DriverCarBindingRelationship",
+      "com.jayden.internalcommon.constant.DriverCarConstants",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.constant.CommonStatusEnum",
+      "com.jayden.servicedriveruser.mapper.DriverCarBindingRelationshipMapper"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n服务类\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": [
+      "public ResponseResult bind(DriverCarBindingRelationship driverCarBindingRelationship)",
+      "public ResponseResult unbind(DriverCarBindingRelationship driverCarBindingRelationship)"
+    ]
+  },
+  "com.jayden.servicedriveruser.service.CarService": {
+    "qualifiedName": "com.jayden.servicedriveruser.service.CarService",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/CarService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicedriveruser.remote.ServiceMapClient",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicedriveruser.mapper.CarMapper",
+      "com.jayden.internalcommon.dto.Car"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult addCar(Car car)",
+      "public ResponseResult<Car> getCarById(Long id)"
+    ]
+  },
+  "com.jayden.servicemap.service.ServiceMapService": {
+    "qualifiedName": "com.jayden.servicemap.service.ServiceMapService",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/service/ServiceMapService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicemap.remote.ServiceClient"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult add(String name)"
+    ]
+  },
+  "com.jayden.serviceverifycode.controller.VerifyCodeController": {
+    "qualifiedName": "com.jayden.serviceverifycode.controller.VerifyCodeController",
+    "filePath": "service-verifycode/src/main/java/com/jayden/serviceverifycode/controller/VerifyCodeController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.serviceverifycode.service.VerifyCodeService",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult verifyCodeGet(@PathVariable(\"size\") Integer size)"
+    ]
+  },
+  "com.jayden.servicedriveruser.remote.ServiceMapClient": {
+    "qualifiedName": "com.jayden.servicedriveruser.remote.ServiceMapClient",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/remote/ServiceMapClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult<TerminalResponse> addTerminal(@RequestParam String name, @RequestParam String desc)",
+      "public abstract ResponseResult<TrackResponse> addTrack(@RequestParam String tid)"
+    ]
+  },
+  "com.jayden.apiboss.remote.ServiceDriverUserClient": {
+    "qualifiedName": "com.jayden.apiboss.remote.ServiceDriverUserClient",
+    "filePath": "api-boss/src/main/java/com/jayden/apiboss/remote/ServiceDriverUserClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.DriverUser",
+      "com.jayden.internalcommon.dto.DriverCarBindingRelationship",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.dto.Car"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult addDriverUser(@RequestBody DriverUser driverUser)",
+      "public abstract ResponseResult updateDriverUser(@RequestBody DriverUser driverUser)",
+      "public abstract ResponseResult addCar(@RequestBody Car car)",
+      "public abstract ResponseResult bind(@RequestBody DriverCarBindingRelationship driverCarBindingRelationship)",
+      " abstract ResponseResult unbind(DriverCarBindingRelationship driverCarBindingRelationship)"
+    ]
+  },
+  "com.jayden.internalcommon.dto.DriverUser": {
+    "qualifiedName": "com.jayden.internalcommon.dto.DriverUser",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/dto/DriverUser.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.serviceverifycode.service.VerifyCodeService": {
+    "qualifiedName": "com.jayden.serviceverifycode.service.VerifyCodeService",
+    "filePath": "service-verifycode/src/main/java/com/jayden/serviceverifycode/service/VerifyCodeService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.response.NumberCodeResponse"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult generateCode(Integer size)",
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.apipassenger.interceptor.InterceptorConfig": {
+    "qualifiedName": "com.jayden.apipassenger.interceptor.InterceptorConfig",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/interceptor/InterceptorConfig.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apipassenger.interceptor.JwtInterceptor"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public JwtInterceptor jwtInterceptor()",
+      "public void addInterceptors(InterceptorRegistry registry)"
+    ]
+  },
+  "com.jayden.servicemap.ServiceMapApplication": {
+    "qualifiedName": "com.jayden.servicemap.ServiceMapApplication",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/ServiceMapApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)",
+      "public RestTemplate restTemplate()"
+    ]
+  },
+  "com.jayden.apiboss.controller.CarController": {
+    "qualifiedName": "com.jayden.apiboss.controller.CarController",
+    "filePath": "api-boss/src/main/java/com/jayden/apiboss/controller/CarController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.apiboss.service.CarService",
+      "com.jayden.internalcommon.dto.Car"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n 前端控制器\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": [
+      "public ResponseResult addCar(@RequestBody Car car)"
+    ]
+  },
+  "com.jayden.apipassenger.controller.UserController": {
+    "qualifiedName": "com.jayden.apipassenger.controller.UserController",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/controller/UserController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apipassenger.service.UserService",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult getUser(HttpServletRequest request)"
+    ]
+  },
+  "com.jayden.serviceorder.generator.MysqlGenerator": {
+    "qualifiedName": "com.jayden.serviceorder.generator.MysqlGenerator",
+    "filePath": "service-order/src/main/java/com/jayden/serviceorder/generator/MysqlGenerator.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "自动生成代码的工具类\n",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.servicedriveruser.controller.DriverCarBindingRelationshipController": {
+    "qualifiedName": "com.jayden.servicedriveruser.controller.DriverCarBindingRelationshipController",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/DriverCarBindingRelationshipController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.DriverCarBindingRelationship",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n 前端控制器\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": [
+      "public ResponseResult bind(@RequestBody DriverCarBindingRelationship driverCarBindingRelationship)",
+      "public ResponseResult unbind(@RequestBody DriverCarBindingRelationship driverCarBindingRelationship)"
+    ]
+  },
+  "com.jayden.apipassenger.remote.ServicePassengerUserClient": {
+    "qualifiedName": "com.jayden.apipassenger.remote.ServicePassengerUserClient",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/remote/ServicePassengerUserClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.request.VerifyCodeDTO",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult loginOrRegisterUser(@RequestBody VerifyCodeDTO verifyCodeDTO)",
+      "public abstract ResponseResult<PassengerUser> getUserByPhone(@PathVariable(\"phone\") String phone)"
+    ]
+  },
+  "com.jayden.apidriver.controller.VerifyCodeController": {
+    "qualifiedName": "com.jayden.apidriver.controller.VerifyCodeController",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/controller/VerifyCodeController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.VerifyCodeDTO",
+      "com.jayden.apidriver.service.VerifyCodeService",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult verifyCode(@RequestBody VerifyCodeDTO verifyCodeDTO)",
+      "public ResponseResult verifyCodeCheck(@RequestBody VerifyCodeDTO verifycodeDTO)"
+    ]
+  },
+  "com.jayden.internalcommon.dto.DicDistrict": {
+    "qualifiedName": "com.jayden.internalcommon.dto.DicDistrict",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/dto/DicDistrict.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.internalcommon.request.ApiDriverPointRequest": {
+    "qualifiedName": "com.jayden.internalcommon.request.ApiDriverPointRequest",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/request/ApiDriverPointRequest.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.PointDTO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.internalcommon.dto.PriceRule": {
+    "qualifiedName": "com.jayden.internalcommon.dto.PriceRule",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/dto/PriceRule.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n\n</p>\n\n@author cpf\n@since 2022-10-11\n",
+    "methods": []
+  },
+  "com.jayden.internalcommon.response.DriverUserExistsResponse": {
+    "qualifiedName": "com.jayden.internalcommon.response.DriverUserExistsResponse",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/response/DriverUserExistsResponse.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.serviceorder.ServiceOrderInfoApplication": {
+    "qualifiedName": "com.jayden.serviceorder.ServiceOrderInfoApplication",
+    "filePath": "service-order/src/main/java/com/jayden/serviceorder/ServiceOrderInfoApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.apiboss.service.CarService": {
+    "qualifiedName": "com.jayden.apiboss.service.CarService",
+    "filePath": "api-boss/src/main/java/com/jayden/apiboss/service/CarService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apiboss.remote.ServiceDriverUserClient",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.dto.Car"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult addCar(Car car)"
+    ]
+  },
+  "com.jayden.servicemap.service.PointService": {
+    "qualifiedName": "com.jayden.servicemap.service.PointService",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/service/PointService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicemap.remote.PointClient",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.request.PointRequest"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult upload(PointRequest pointRequest)"
+    ]
+  },
+  "com.jayden.servicemap.controller.TrackController": {
+    "qualifiedName": "com.jayden.servicemap.controller.TrackController",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/controller/TrackController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicemap.service.TrackService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult<TrackResponse> add(String tid)"
+    ]
+  },
+  "com.jayden.internalcommon.response.DirectionResponse": {
+    "qualifiedName": "com.jayden.internalcommon.response.DirectionResponse",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/response/DirectionResponse.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.serviceprice.service.PriceService": {
+    "qualifiedName": "com.jayden.serviceprice.service.PriceService",
+    "filePath": "service-price/src/main/java/com/jayden/serviceprice/service/PriceService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.util.BigDecimalUtils",
+      "com.jayden.internalcommon.response.ForecastPriceResponse",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.serviceprice.remote.ServiceMapClient",
+      "com.jayden.serviceprice.mapper.PriceRuleMapper",
+      "com.jayden.internalcommon.dto.PriceRule",
+      "com.jayden.internalcommon.request.ForecastPriceDTO",
+      "com.jayden.internalcommon.constant.CommonStatusEnum"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult forecastPrice(String depLongitude, String depLatitude, String destLongitude, String destLatitude, String cityCode, String vehicleType)",
+      "public ResponseResult<Double> calculatePrice(Integer distance, Integer duration, String cityCode, String vehicleType)",
+      "public double getPrice(Integer distance, Integer duration, PriceRule priceRule)",
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.internalcommon.response.TerminalResponse": {
+    "qualifiedName": "com.jayden.internalcommon.response.TerminalResponse",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/response/TerminalResponse.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apipassenger.service.ForecastPriceService": {
+    "qualifiedName": "com.jayden.apipassenger.service.ForecastPriceService",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/service/ForecastPriceService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apipassenger.remote.ServicePriceClient",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.request.ForecastPriceDTO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult forecastPrice(String depLongitude, String depLatitude, String destLongitude, String destLatitude)"
+    ]
+  },
+  "com.jayden.servicemap.remote.MapDicDistrictClient": {
+    "qualifiedName": "com.jayden.servicemap.remote.MapDicDistrictClient",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/remote/MapDicDistrictClient.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.constant.AmapConfigConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String dicDistrict(String keywords)"
+    ]
+  },
+  "com.jayden.servicemap.controller.TerminalController": {
+    "qualifiedName": "com.jayden.servicemap.controller.TerminalController",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/controller/TerminalController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicemap.service.TerminalService",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult<TerminalResponse> add(String name, String desc)",
+      "public ResponseResult<List<TerminalResponse>> aroundsearch(String center, Integer radius)",
+      "public ResponseResult<TrsearchResponse> trsearch(String tid, Long starttime, Long endtime)"
+    ]
+  },
+  "com.jayden.serviceprice.controller.ForecastPriceController": {
+    "qualifiedName": "com.jayden.serviceprice.controller.ForecastPriceController",
+    "filePath": "service-price/src/main/java/com/jayden/serviceprice/controller/ForecastPriceController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.serviceprice.service.PriceService",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.request.ForecastPriceDTO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult forecastPrice(@RequestBody ForecastPriceDTO forecastPriceDTO)"
+    ]
+  },
+  "com.jayden.servicedriveruser.mapper.DriverCarBindingRelationshipMapper": {
+    "qualifiedName": "com.jayden.servicedriveruser.mapper.DriverCarBindingRelationshipMapper",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/mapper/DriverCarBindingRelationshipMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n Mapper 接口\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": []
+  },
+  "com.jayden.internalcommon.request.VerifyCodeDTO": {
+    "qualifiedName": "com.jayden.internalcommon.request.VerifyCodeDTO",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/request/VerifyCodeDTO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.servicemap.service.DicDistrictService": {
+    "qualifiedName": "com.jayden.servicemap.service.DicDistrictService",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/service/DicDistrictService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicemap.mapper.DicDistrictMapper",
+      "com.jayden.internalcommon.dto.DicDistrict",
+      "com.jayden.internalcommon.constant.AmapConfigConstants",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicemap.remote.MapDicDistrictClient",
+      "com.jayden.internalcommon.constant.CommonStatusEnum"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult initDicDistrict(String keywords)",
+      "private void insertDicDistrictFromJSON(JSONArray dicJsonArray, String countryParentAddressCode)",
+      "public void insertDicDistrict(String addressCode, String addressName, String level, String parentAddressCode)",
+      "public int generateLevel(String level)"
+    ]
+  },
+  "com.jayden.internalcommon.dto.TokenResult": {
+    "qualifiedName": "com.jayden.internalcommon.dto.TokenResult",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/dto/TokenResult.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.servicemap.service.TerminalService": {
+    "qualifiedName": "com.jayden.servicemap.service.TerminalService",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/service/TerminalService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicemap.remote.TerminalClient"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult add(String name, String desc)",
+      "public ResponseResult<List<TerminalResponse>> aroundsearch(String center, Integer radius)",
+      "public ResponseResult<TrsearchResponse> trsearch(String tid, Long starttime, Long endtime)"
+    ]
+  },
+  "com.jayden.internalcommon.response.ForecastPriceResponse": {
+    "qualifiedName": "com.jayden.internalcommon.response.ForecastPriceResponse",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/response/ForecastPriceResponse.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.serviceorder.service.OrderInfoService": {
+    "qualifiedName": "com.jayden.serviceorder.service.OrderInfoService",
+    "filePath": "service-order/src/main/java/com/jayden/serviceorder/service/OrderInfoService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.OrderRequest",
+      "com.jayden.serviceorder.entity.OrderInfo",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.serviceorder.mapper.OrderInfoMapper"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n 服务类\n</p>\n\n@author jayden\n@since 2023-03-10\n",
+    "methods": [
+      "public ResponseResult add(OrderRequest orderRequest)"
+    ]
+  },
+  "com.jayden.servicemap.remote.MapDirectionClient": {
+    "qualifiedName": "com.jayden.servicemap.remote.MapDirectionClient",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/remote/MapDirectionClient.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.response.DirectionResponse",
+      "com.jayden.internalcommon.constant.AmapConfigConstants"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public DirectionResponse direction(String depLongitude, String depLatitude, String destLongitude, String destLatitude)",
+      "private DirectionResponse parseDirectionEntity(String directionString)"
+    ]
+  },
+  "com.jayden.internalcommon.util.JwtUtils": {
+    "qualifiedName": "com.jayden.internalcommon.util.JwtUtils",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/util/JwtUtils.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.TokenResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static String generatorToken(String phone, String identity, String tokenType)",
+      "public static TokenResult parseToken(String token)",
+      "public static TokenResult checkToken(String token)",
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.apidriver.remote.ServiceMapClient": {
+    "qualifiedName": "com.jayden.apidriver.remote.ServiceMapClient",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/remote/ServiceMapClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.request.PointRequest"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult upload(@RequestBody PointRequest pointRequest)"
+    ]
+  },
+  "com.jayden.serviceprice.mapper.PriceRuleMapper": {
+    "qualifiedName": "com.jayden.serviceprice.mapper.PriceRuleMapper",
+    "filePath": "service-price/src/main/java/com/jayden/serviceprice/mapper/PriceRuleMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.serviceorder.controller.OrderInfoController": {
+    "qualifiedName": "com.jayden.serviceorder.controller.OrderInfoController",
+    "filePath": "service-order/src/main/java/com/jayden/serviceorder/controller/OrderInfoController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.OrderRequest",
+      "com.jayden.serviceorder.service.OrderInfoService",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult add(@RequestBody OrderRequest orderRequest)"
+    ]
+  },
+  "com.jayden.internalcommon.constant.TokenConstants": {
+    "qualifiedName": "com.jayden.internalcommon.constant.TokenConstants",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/constant/TokenConstants.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "token常量类\n",
+    "methods": []
+  },
+  "com.jayden.apiboss.service.DriverCarBindingRelationshipService": {
+    "qualifiedName": "com.jayden.apiboss.service.DriverCarBindingRelationshipService",
+    "filePath": "api-boss/src/main/java/com/jayden/apiboss/service/DriverCarBindingRelationshipService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apiboss.remote.ServiceDriverUserClient",
+      "com.jayden.internalcommon.dto.DriverCarBindingRelationship",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n服务类\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": [
+      "public ResponseResult bind(DriverCarBindingRelationship driverCarBindingRelationship)",
+      "public ResponseResult unbind(DriverCarBindingRelationship driverCarBindingRelationship)"
+    ]
+  },
+  "com.jayden.apidriver.controller.UserController": {
+    "qualifiedName": "com.jayden.apidriver.controller.UserController",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/controller/UserController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apidriver.service.UserService",
+      "com.jayden.internalcommon.dto.DriverUser",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult updateUser(@RequestBody DriverUser driverUser)"
+    ]
+  },
+  "com.jayden.servicedriveruser.controller.UserController": {
+    "qualifiedName": "com.jayden.servicedriveruser.controller.UserController",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/UserController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicedriveruser.service.DriverUserService",
+      "com.jayden.internalcommon.dto.DriverUser",
+      "com.jayden.internalcommon.constant.DriverCarConstants",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.response.DriverUserExistsResponse"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult addUser(@RequestBody DriverUser driverUser)",
+      "public ResponseResult updateUser(@RequestBody DriverUser driverUser)",
+      "public ResponseResult<DriverUserExistsResponse> getUser(@PathVariable(\"driverPhone\") String driverPhone)"
+    ]
+  },
+  "com.jayden.servicemap.service.TrackService": {
+    "qualifiedName": "com.jayden.servicemap.service.TrackService",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/service/TrackService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicemap.remote.TrackClient",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult add(String tid)"
+    ]
+  },
+  "com.jayden.apidriver.service.UserService": {
+    "qualifiedName": "com.jayden.apidriver.service.UserService",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/service/UserService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apidriver.remote.ServiceDriverUserClient",
+      "com.jayden.internalcommon.dto.DriverUser",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult updateUser(DriverUser driverUser)"
+    ]
+  },
+  "com.jayden.apipassenger.remote.ServiceVerifyCodeClient": {
+    "qualifiedName": "com.jayden.apipassenger.remote.ServiceVerifyCodeClient",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/remote/ServiceVerifyCodeClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult<NumberCodeResponse> verifyCodeGet(@PathVariable(\"size\") Integer verifyCodeSize)"
+    ]
+  },
+  "com.jayden.servicedriveruser.mapper.DriverUserMapper": {
+    "qualifiedName": "com.jayden.servicedriveruser.mapper.DriverUserMapper",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/mapper/DriverUserMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.internalcommon.constant.AmapConfigConstants": {
+    "qualifiedName": "com.jayden.internalcommon.constant.AmapConfigConstants",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/constant/AmapConfigConstants.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.servicedriveruser.controller.DriverUserWorkStatusController": {
+    "qualifiedName": "com.jayden.servicedriveruser.controller.DriverUserWorkStatusController",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/DriverUserWorkStatusController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicedriveruser.service.DriverUserWorkStatusService",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.dto.DriverUserWorkStatus"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n 前端控制器\n</p>\n\n@author jayden\n@since 2023-03-05\n",
+    "methods": [
+      "public ResponseResult changeWorkStatus(@RequestBody DriverUserWorkStatus driverUserWorkStatus)"
+    ]
+  },
+  "com.jayden.apidriver.interceptor.JwtInterceptor": {
+    "qualifiedName": "com.jayden.apidriver.interceptor.JwtInterceptor",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/interceptor/JwtInterceptor.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.constant.TokenConstants",
+      "com.jayden.internalcommon.dto.TokenResult",
+      "com.jayden.internalcommon.util.RedisPrefixUtils",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.util.JwtUtils"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception"
+    ]
+  },
+  "com.jayden.internalcommon.dto.PassengerUser": {
+    "qualifiedName": "com.jayden.internalcommon.dto.PassengerUser",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/dto/PassengerUser.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apiboss.service.DriverUserService": {
+    "qualifiedName": "com.jayden.apiboss.service.DriverUserService",
+    "filePath": "api-boss/src/main/java/com/jayden/apiboss/service/DriverUserService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apiboss.remote.ServiceDriverUserClient",
+      "com.jayden.internalcommon.dto.DriverUser",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult addDriverUser(DriverUser driverUser)",
+      "public ResponseResult updateDriverUser(DriverUser driverUser)"
+    ]
+  },
+  "com.jayden.apidriver.controller.PointController": {
+    "qualifiedName": "com.jayden.apidriver.controller.PointController",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/controller/PointController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.ApiDriverPointRequest",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.apidriver.service.PointService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult upload(@RequestBody ApiDriverPointRequest apiDriverPointRequest)"
+    ]
+  },
+  "com.jayden.apipassenger.controller.VerifyCodeController": {
+    "qualifiedName": "com.jayden.apipassenger.controller.VerifyCodeController",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/controller/VerifyCodeController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.VerifyCodeDTO",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.apipassenger.service.VerifyCodeService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult verifyCodeGet(@RequestBody VerifyCodeDTO verifycodeDTO)",
+      "public ResponseResult verifyCodeCheck(@RequestBody VerifyCodeDTO verifycodeDTO)"
+    ]
+  },
+  "com.jayden.internalcommon.response.NumberCodeResponse": {
+    "qualifiedName": "com.jayden.internalcommon.response.NumberCodeResponse",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/response/NumberCodeResponse.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.servicemap.controller.ServiceController": {
+    "qualifiedName": "com.jayden.servicemap.controller.ServiceController",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/controller/ServiceController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicemap.service.ServiceMapService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "服务管理控制器\n",
+    "methods": [
+      "public ResponseResult add(String name)"
+    ]
+  },
+  "com.jayden.apipassenger.remote.ServicePriceClient": {
+    "qualifiedName": "com.jayden.apipassenger.remote.ServicePriceClient",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/remote/ServicePriceClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.request.ForecastPriceDTO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult<ForecastPriceResponse> forecast(@RequestBody ForecastPriceDTO forecastPriceDTO)"
+    ]
+  },
+  "com.jayden.servicedriveruser.service.DriverUserService": {
+    "qualifiedName": "com.jayden.servicedriveruser.service.DriverUserService",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverUserService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.DriverUser",
+      "com.jayden.servicedriveruser.mapper.DriverUserMapper",
+      "com.jayden.internalcommon.constant.DriverCarConstants",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.dto.DriverUserWorkStatus",
+      "com.jayden.internalcommon.constant.CommonStatusEnum",
+      "com.jayden.servicedriveruser.mapper.DriverUserWorkStatusMapper"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult testGetDriverUser()",
+      "public ResponseResult addDriverUser(DriverUser driverUser)",
+      "public ResponseResult updateDriverUser(DriverUser driverUser)",
+      "public ResponseResult<DriverUser> getDriverUserByPhone(String driverPhone)"
+    ]
+  },
+  "com.jayden.serviceorder.controller.TestController": {
+    "qualifiedName": "com.jayden.serviceorder.controller.TestController",
+    "filePath": "service-order/src/main/java/com/jayden/serviceorder/controller/TestController.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String test()"
+    ]
+  },
+  "com.jayden.apipassenger.interceptor.JwtInterceptor": {
+    "qualifiedName": "com.jayden.apipassenger.interceptor.JwtInterceptor",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/interceptor/JwtInterceptor.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.constant.TokenConstants",
+      "com.jayden.internalcommon.dto.TokenResult",
+      "com.jayden.internalcommon.util.RedisPrefixUtils",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.util.JwtUtils"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler) throws Exception"
+    ]
+  },
+  "com.jayden.apidriver.service.VerifyCodeService": {
+    "qualifiedName": "com.jayden.apidriver.service.VerifyCodeService",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/service/VerifyCodeService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apidriver.remote.ServiceDriverUserClient",
+      "com.jayden.internalcommon.constant.TokenConstants",
+      "com.jayden.internalcommon.constant.IdentityConstants",
+      "com.jayden.apidriver.remote.ServiceVerifyCodeClient",
+      "com.jayden.internalcommon.util.RedisPrefixUtils",
+      "com.jayden.internalcommon.response.TokenResponse",
+      "com.jayden.internalcommon.constant.DriverCarConstants",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.util.JwtUtils",
+      "com.jayden.internalcommon.response.DriverUserExistsResponse",
+      "com.jayden.internalcommon.constant.CommonStatusEnum",
+      "com.jayden.internalcommon.response.NumberCodeResponse"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult checkAndSendVerifyCode(String driverPhone)",
+      "public ResponseResult verifyCodeCheck(String driverPhone, String verifyCode)"
+    ]
+  },
+  "com.jayden.servicemap.mapper.DicDistrictMapper": {
+    "qualifiedName": "com.jayden.servicemap.mapper.DicDistrictMapper",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/mapper/DicDistrictMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apipassenger.controller.OrderController": {
+    "qualifiedName": "com.jayden.apipassenger.controller.OrderController",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/controller/OrderController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.OrderRequest",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.apipassenger.service.OrderService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult add(@RequestBody OrderRequest orderRequest)"
+    ]
+  },
+  "com.jayden.internalcommon.request.OrderRequest": {
+    "qualifiedName": "com.jayden.internalcommon.request.OrderRequest",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/request/OrderRequest.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.servicemap.remote.TrackClient": {
+    "qualifiedName": "com.jayden.servicemap.remote.TrackClient",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/remote/TrackClient.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.constant.AmapConfigConstants",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.response.TrackResponse"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult add(String tid)"
+    ]
+  },
+  "com.jayden.internalcommon.response.TokenResponse": {
+    "qualifiedName": "com.jayden.internalcommon.response.TokenResponse",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/response/TokenResponse.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.servicedriveruser.controller.TestController": {
+    "qualifiedName": "com.jayden.servicedriveruser.controller.TestController",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/TestController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicedriveruser.service.DriverUserService",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String test()",
+      "public ResponseResult testGetUser()"
+    ]
+  },
+  "com.jayden.servicemap.controller.PointController": {
+    "qualifiedName": "com.jayden.servicemap.controller.PointController",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/controller/PointController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicemap.service.PointService",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.request.PointRequest"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult upload(@RequestBody PointRequest pointRequest)"
+    ]
+  },
+  "com.jayden.servicemap.controller.DirectionController": {
+    "qualifiedName": "com.jayden.servicemap.controller.DirectionController",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/controller/DirectionController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicemap.service.DirectionService",
+      "com.jayden.internalcommon.request.ForecastPriceDTO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult driving(@RequestBody ForecastPriceDTO forecastPriceDTO)"
+    ]
+  },
+  "com.jayden.servicedriveruser.mapper.DriverUserWorkStatusMapper": {
+    "qualifiedName": "com.jayden.servicedriveruser.mapper.DriverUserWorkStatusMapper",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/mapper/DriverUserWorkStatusMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n Mapper 接口\n</p>\n\n@author jayden\n@since 2023-03-05\n",
+    "methods": []
+  },
+  "com.jayden.apipassenger.remote.ServiceOrderClient": {
+    "qualifiedName": "com.jayden.apipassenger.remote.ServiceOrderClient",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/remote/ServiceOrderClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.request.OrderRequest",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult add(@RequestBody OrderRequest orderRequest)"
+    ]
+  },
+  "com.jayden.internalcommon.util.RedisPrefixUtils": {
+    "qualifiedName": "com.jayden.internalcommon.util.RedisPrefixUtils",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/util/RedisPrefixUtils.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static String generatorKeyByPhone(String phone, String identity)",
+      "public static String generatorTokenKey(String phone, String identity, String tokenType)"
+    ]
+  },
+  "com.jayden.apidriver.interceptor.InterceptorConfig": {
+    "qualifiedName": "com.jayden.apidriver.interceptor.InterceptorConfig",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/interceptor/InterceptorConfig.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apidriver.interceptor.JwtInterceptor"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public JwtInterceptor jwtInterceptor()",
+      "public void addInterceptors(InterceptorRegistry registry)"
+    ]
+  },
+  "com.jayden.internalcommon.dto.DriverUserWorkStatus": {
+    "qualifiedName": "com.jayden.internalcommon.dto.DriverUserWorkStatus",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/dto/DriverUserWorkStatus.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n\n</p>\n\n@author jayden\n@since 2023-03-05\n",
+    "methods": [
+      "public String toString()"
+    ]
+  },
+  "com.jayden.servicemap.remote.ServiceClient": {
+    "qualifiedName": "com.jayden.servicemap.remote.ServiceClient",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/remote/ServiceClient.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.constant.AmapConfigConstants",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.response.ServiceResponse"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult add(String name)"
+    ]
+  },
+  "com.jayden.serviceverifycode.ServiceVerifyCodeApplication": {
+    "qualifiedName": "com.jayden.serviceverifycode.ServiceVerifyCodeApplication",
+    "filePath": "service-verifycode/src/main/java/com/jayden/serviceverifycode/ServiceVerifyCodeApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.servicepassengeruser.ServicePassengerUserApplication": {
+    "qualifiedName": "com.jayden.servicepassengeruser.ServicePassengerUserApplication",
+    "filePath": "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/ServicePassengerUserApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.servicedriveruser.controller.CarController": {
+    "qualifiedName": "com.jayden.servicedriveruser.controller.CarController",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/controller/CarController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicedriveruser.service.CarService",
+      "com.jayden.internalcommon.dto.Car"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n 前端控制器\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": [
+      "public ResponseResult addCar(@RequestBody Car car)",
+      "public ResponseResult<Car> getCarById(Long carId)"
+    ]
+  },
+  "com.jayden.internalcommon.dto.DriverCarBindingRelationship": {
+    "qualifiedName": "com.jayden.internalcommon.dto.DriverCarBindingRelationship",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/dto/DriverCarBindingRelationship.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": []
+  },
+  "com.jayden.apipassenger.service.TokenService": {
+    "qualifiedName": "com.jayden.apipassenger.service.TokenService",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/service/TokenService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.constant.TokenConstants",
+      "com.jayden.internalcommon.dto.TokenResult",
+      "com.jayden.internalcommon.util.RedisPrefixUtils",
+      "com.jayden.internalcommon.response.TokenResponse",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.util.JwtUtils",
+      "com.jayden.internalcommon.constant.CommonStatusEnum"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult refreshToken(String refreshTokenSrc)"
+    ]
+  },
+  "com.jayden.internalcommon.dto.ResponseResult": {
+    "qualifiedName": "com.jayden.internalcommon.dto.ResponseResult",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/dto/ResponseResult.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.constant.CommonStatusEnum"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static ResponseResult success()",
+      "public static ResponseResult success(T data)",
+      "public static ResponseResult fail(T data)",
+      "public static ResponseResult fail(int code, String message)",
+      "public static ResponseResult fail(int code, String message, String data)"
+    ]
+  },
+  "com.jayden.apidriver.ApiDriverApplication": {
+    "qualifiedName": "com.jayden.apidriver.ApiDriverApplication",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/ApiDriverApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)",
+      "public String test()"
+    ]
+  },
+  "com.jayden.apipassenger.controller.TestController": {
+    "qualifiedName": "com.jayden.apipassenger.controller.TestController",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/controller/TestController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String test()",
+      "public ResponseResult authTest()",
+      "public ResponseResult noauthTest()"
+    ]
+  },
+  "com.jayden.serviceorder.mapper.OrderInfoMapper": {
+    "qualifiedName": "com.jayden.serviceorder.mapper.OrderInfoMapper",
+    "filePath": "service-order/src/main/java/com/jayden/serviceorder/mapper/OrderInfoMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n Mapper 接口\n</p>\n\n@author jayden\n@since 2023-03-10\n",
+    "methods": []
+  },
+  "com.jayden.apipassenger.service.VerifyCodeService": {
+    "qualifiedName": "com.jayden.apipassenger.service.VerifyCodeService",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/service/VerifyCodeService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.VerifyCodeDTO",
+      "com.jayden.internalcommon.constant.TokenConstants",
+      "com.jayden.internalcommon.constant.IdentityConstants",
+      "com.jayden.apipassenger.remote.ServiceVerifyCodeClient",
+      "com.jayden.apipassenger.remote.ServicePassengerUserClient",
+      "com.jayden.internalcommon.util.RedisPrefixUtils",
+      "com.jayden.internalcommon.response.TokenResponse",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.util.JwtUtils",
+      "com.jayden.internalcommon.constant.CommonStatusEnum"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult verifyCodeGet(String passengerPhone)",
+      "public ResponseResult verifyCodeCheck(String passengerPhone, String verifyCode)"
+    ]
+  },
+  "com.jayden.servicepassengeruser.controller.UserController": {
+    "qualifiedName": "com.jayden.servicepassengeruser.controller.UserController",
+    "filePath": "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/controller/UserController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.VerifyCodeDTO",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicepassengeruser.service.UserService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult loginOrRegisterUser(@RequestBody VerifyCodeDTO verifyCodeDTO)",
+      "public ResponseResult getUser(@PathVariable(\"phone\") String passengerPhone)"
+    ]
+  },
+  "com.jayden.apiboss.controller.DriverUserController": {
+    "qualifiedName": "com.jayden.apiboss.controller.DriverUserController",
+    "filePath": "api-boss/src/main/java/com/jayden/apiboss/controller/DriverUserController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.DriverUser",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.apiboss.service.DriverUserService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "private ResponseResult addDriverUser(@RequestBody DriverUser driverUser)",
+      "private ResponseResult updateDriverUser(@RequestBody DriverUser driverUser)"
+    ]
+  },
+  "com.jayden.internalcommon.request.PointRequest": {
+    "qualifiedName": "com.jayden.internalcommon.request.PointRequest",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/request/PointRequest.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.request.PointDTO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.servicepassengeruser.mapper.UserMapper": {
+    "qualifiedName": "com.jayden.servicepassengeruser.mapper.UserMapper",
+    "filePath": "service-passenger-user/src/main/java/com/jayden/servicepassengeruser/mapper/UserMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apipassenger.controller.TokenController": {
+    "qualifiedName": "com.jayden.apipassenger.controller.TokenController",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/controller/TokenController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apipassenger.service.TokenService",
+      "com.jayden.internalcommon.response.TokenResponse",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult refreshToken(@RequestBody TokenResponse tokenResponse)"
+    ]
+  },
+  "com.jayden.servicedriveruser.ServiceDriverUserApplication": {
+    "qualifiedName": "com.jayden.servicedriveruser.ServiceDriverUserApplication",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/ServiceDriverUserApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.internalcommon.util.BigDecimalUtils": {
+    "qualifiedName": "com.jayden.internalcommon.util.BigDecimalUtils",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/util/BigDecimalUtils.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static double add(double v1, double v2)",
+      "public static double substract(double v1, double v2)",
+      "public static double multiply(double v1, double v2)",
+      "public static double divide(int v1, int v2)"
+    ]
+  },
+  "com.jayden.servicemap.controller.DicDistrictController": {
+    "qualifiedName": "com.jayden.servicemap.controller.DicDistrictController",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/controller/DicDistrictController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.servicemap.service.DicDistrictService",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult initDicDistrict(String keywords)"
+    ]
+  },
+  "com.jayden.serviceprice.ServicePriceApplication": {
+    "qualifiedName": "com.jayden.serviceprice.ServicePriceApplication",
+    "filePath": "service-price/src/main/java/com/jayden/serviceprice/ServicePriceApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.servicedriveruser.service.DriverUserWorkStatusService": {
+    "qualifiedName": "com.jayden.servicedriveruser.service.DriverUserWorkStatusService",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/service/DriverUserWorkStatusService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.dto.DriverUserWorkStatus",
+      "com.jayden.servicedriveruser.mapper.DriverUserWorkStatusMapper"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n 服务类\n</p>\n\n@author jayden\n@since 2023-03-05\n",
+    "methods": [
+      "public ResponseResult changeWorkStatus(Long driverId, Integer workStatus)"
+    ]
+  },
+  "com.jayden.serviceprice.remote.ServiceMapClient": {
+    "qualifiedName": "com.jayden.serviceprice.remote.ServiceMapClient",
+    "filePath": "service-price/src/main/java/com/jayden/serviceprice/remote/ServiceMapClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.request.ForecastPriceDTO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult<DirectionResponse> direction(@RequestBody ForecastPriceDTO forecastPriceDTO)"
+    ]
+  },
+  "com.jayden.apipassenger.controller.ForecastPriceController": {
+    "qualifiedName": "com.jayden.apipassenger.controller.ForecastPriceController",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/controller/ForecastPriceController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.apipassenger.service.ForecastPriceService",
+      "com.jayden.internalcommon.request.ForecastPriceDTO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult forecastPrice(@RequestBody ForecastPriceDTO forecastPriceDTO)"
+    ]
+  },
+  "com.jayden.internalcommon.constant.IdentityConstants": {
+    "qualifiedName": "com.jayden.internalcommon.constant.IdentityConstants",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/constant/IdentityConstants.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apipassenger.service.UserService": {
+    "qualifiedName": "com.jayden.apipassenger.service.UserService",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/service/UserService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apipassenger.remote.ServicePassengerUserClient",
+      "com.jayden.internalcommon.dto.TokenResult",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.util.JwtUtils",
+      "com.jayden.internalcommon.constant.CommonStatusEnum"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult getUserByAccessToken(String accessToken)"
+    ]
+  },
+  "com.jayden.servicedriveruser.generator.MysqlGenerator": {
+    "qualifiedName": "com.jayden.servicedriveruser.generator.MysqlGenerator",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/generator/MysqlGenerator.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "自动生成代码的工具类\n",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "com.jayden.internalcommon.constant.CommonStatusEnum": {
+    "qualifiedName": "com.jayden.internalcommon.constant.CommonStatusEnum",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/constant/CommonStatusEnum.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apidriver.remote.ServiceVerifyCodeClient": {
+    "qualifiedName": "com.jayden.apidriver.remote.ServiceVerifyCodeClient",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/remote/ServiceVerifyCodeClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public abstract ResponseResult<NumberCodeResponse> verifyCodeGet(@PathVariable(\"size\") Integer size)"
+    ]
+  },
+  "com.jayden.servicemap.remote.PointClient": {
+    "qualifiedName": "com.jayden.servicemap.remote.PointClient",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/remote/PointClient.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.constant.AmapConfigConstants",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.internalcommon.request.PointDTO",
+      "com.jayden.internalcommon.request.PointRequest"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult upload(PointRequest pointRequest)"
+    ]
+  },
+  "com.jayden.internalcommon.constant.DriverCarConstants": {
+    "qualifiedName": "com.jayden.internalcommon.constant.DriverCarConstants",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/constant/DriverCarConstants.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apidriver.controller.TestController": {
+    "qualifiedName": "com.jayden.apidriver.controller.TestController",
+    "filePath": "api-driver/src/main/java/com/jayden/apidriver/controller/TestController.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public String testAuth()",
+      "public String testNoAuth()"
+    ]
+  },
+  "com.jayden.internalcommon.request.PointDTO": {
+    "qualifiedName": "com.jayden.internalcommon.request.PointDTO",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/request/PointDTO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.servicedriveruser.mapper.CarMapper": {
+    "qualifiedName": "com.jayden.servicedriveruser.mapper.CarMapper",
+    "filePath": "service-driver-user/src/main/java/com/jayden/servicedriveruser/mapper/CarMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n Mapper 接口\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": []
+  },
+  "com.jayden.servicemap.service.DirectionService": {
+    "qualifiedName": "com.jayden.servicemap.service.DirectionService",
+    "filePath": "service-map/src/main/java/com/jayden/servicemap/service/DirectionService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.internalcommon.response.DirectionResponse",
+      "com.jayden.internalcommon.dto.ResponseResult",
+      "com.jayden.servicemap.remote.MapDirectionClient"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult driving(String depLongitude, String depLatitude, String destLongitude, String destLatitude)"
+    ]
+  },
+  "com.jayden.internalcommon.request.ForecastPriceDTO": {
+    "qualifiedName": "com.jayden.internalcommon.request.ForecastPriceDTO",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/request/ForecastPriceDTO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.apipassenger.service.OrderService": {
+    "qualifiedName": "com.jayden.apipassenger.service.OrderService",
+    "filePath": "api-passenger/src/main/java/com/jayden/apipassenger/service/OrderService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "com.jayden.apipassenger.remote.ServiceOrderClient",
+      "com.jayden.internalcommon.request.OrderRequest",
+      "com.jayden.internalcommon.dto.ResponseResult"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public ResponseResult add(OrderRequest orderRequest)"
+    ]
+  },
+  "com.jayden.internalcommon.response.ServiceResponse": {
+    "qualifiedName": "com.jayden.internalcommon.response.ServiceResponse",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/response/ServiceResponse.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": []
+  },
+  "com.jayden.internalcommon.dto.Car": {
+    "qualifiedName": "com.jayden.internalcommon.dto.Car",
+    "filePath": "internal-common/src/main/java/com/jayden/internalcommon/dto/Car.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "<p>\n\n</p>\n\n@author jayden\n@since 2023-02-26\n",
+    "methods": []
+  }
+}

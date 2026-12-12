@@ -1,0 +1,18 @@
+# Ignore Markdown files and their backup copies at every depth
+*.[mM][dD]
+*.[mM][dD].*
+*.[mM][dD]-*
+
+# Local system and Python cache files
+.DS_Store
+__pycache__/
+*.pyc
+
+# Exclude text reports and macOS metadata at every depth
+*.[tT][xX][tT]
+*.[tT][xX][tT].*
+*.[tT][xX][tT]-*
+._*
+
+# Exclude HTML reports at every depth
+*.[hH][tT][mM][lL]

@@ -1,0 +1,267 @@
+{
+  "status": "success",
+  "started": "2026-12-03T22:18:15.473651+08:00",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "arms": [
+    "jev"
+  ],
+  "lossTolerance": 0.5,
+  "workers": 4,
+  "stages": [
+    {
+      "name": "snapshot",
+      "status": "success",
+      "seconds": 0.41196625,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/snapshot.log"
+    },
+    {
+      "name": "calibrate",
+      "status": "success",
+      "seconds": 18.692905875,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/calibrate.log"
+    },
+    {
+      "name": "select",
+      "status": "success",
+      "seconds": 1.0012227500000002,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/select.log"
+    },
+    {
+      "name": "run-109-jev",
+      "status": "success",
+      "seconds": 803.6876885419999,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-109-jev.log"
+    },
+    {
+      "name": "run-101-jev",
+      "status": "success",
+      "seconds": 838.717332917,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-101-jev.log"
+    },
+    {
+      "name": "run-103-jev",
+      "status": "success",
+      "seconds": 929.089034708,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-103-jev.log"
+    },
+    {
+      "name": "run-107-jev",
+      "status": "success",
+      "seconds": 966.04319425,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-107-jev.log"
+    },
+    {
+      "name": "run-131-jev",
+      "status": "success",
+      "seconds": 734.2770844580001,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-131-jev.log"
+    },
+    {
+      "name": "run-113-jev",
+      "status": "success",
+      "seconds": 923.1868668330001,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-113-jev.log"
+    },
+    {
+      "name": "run-127-jev",
+      "status": "success",
+      "seconds": 897.336348958,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-127-jev.log"
+    },
+    {
+      "name": "run-137-jev",
+      "status": "success",
+      "seconds": 855.9163169999999,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-137-jev.log"
+    },
+    {
+      "name": "run-139-jev",
+      "status": "success",
+      "seconds": 774.4723196669997,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-139-jev.log"
+    },
+    {
+      "name": "run-149-jev",
+      "status": "success",
+      "seconds": 785.1707014999997,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/run-149-jev.log"
+    },
+    {
+      "name": "report",
+      "status": "success",
+      "seconds": 0.4578014999997322,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/report.log"
+    },
+    {
+      "name": "ten-run-summary",
+      "status": "success",
+      "seconds": 1.6298310830002265,
+      "log": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/logs/ten-run-summary.log"
+    }
+  ],
+  "runs": [
+    {
+      "seed": 109,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-109.json",
+      "hv": 0.48034405336517066,
+      "metrics": [
+        1.4286,
+        0.2873,
+        0.1666,
+        0.369,
+        0.1882
+      ],
+      "evaluations": 156297,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 101,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-101.json",
+      "hv": 0.49762624246843135,
+      "metrics": [
+        1.5833,
+        0.249,
+        0.2472,
+        0.375,
+        0.0852
+      ],
+      "evaluations": 156284,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 103,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-103.json",
+      "hv": 0.5278971465442744,
+      "metrics": [
+        1.2857,
+        0.2599,
+        0.1666,
+        0.3452,
+        0.2131
+      ],
+      "evaluations": 156300,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 107,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-107.json",
+      "hv": 0.4693557065818017,
+      "metrics": [
+        1.3077,
+        0.193,
+        0.1098,
+        0.4231,
+        0.2059
+      ],
+      "evaluations": 156297,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 131,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-131.json",
+      "hv": 0.5959529837273667,
+      "metrics": [
+        1.4167,
+        0.317,
+        0.2472,
+        0.375,
+        0.1877
+      ],
+      "evaluations": 156295,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 113,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-113.json",
+      "hv": 0.5654905914406928,
+      "metrics": [
+        1.6667,
+        0.2936,
+        0.2472,
+        0.4167,
+        0.1389
+      ],
+      "evaluations": 156277,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 127,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-127.json",
+      "hv": 0.5476090112665689,
+      "metrics": [
+        1.0769,
+        0.1989,
+        0.1282,
+        0.3846,
+        0.2382
+      ],
+      "evaluations": 156313,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 137,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-137.json",
+      "hv": 0.5435927174868393,
+      "metrics": [
+        1.1875,
+        0.225,
+        0.1666,
+        0.375,
+        0.2954
+      ],
+      "evaluations": 156289,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 139,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-139.json",
+      "hv": 0.48782985229445713,
+      "metrics": [
+        1.3125,
+        0.1762,
+        0.2472,
+        0.3646,
+        0.1864
+      ],
+      "evaluations": 156311,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 149,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-149.json",
+      "hv": 0.5240487160127328,
+      "metrics": [
+        1.7273,
+        0.2838,
+        0.2472,
+        0.4091,
+        0.1188
+      ],
+      "evaluations": 156302,
+      "completedGenerations": 200
+    }
+  ],
+  "report": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/report/analysis.md",
+  "finished": "2026-12-03T23:00:29.757152+08:00"
+}

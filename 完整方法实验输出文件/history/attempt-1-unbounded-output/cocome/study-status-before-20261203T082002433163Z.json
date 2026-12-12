@@ -1,0 +1,37 @@
+{
+  "status": "failed",
+  "started": "2026-12-03T16:12:03.266097+08:00",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "arms": [
+    "jev"
+  ],
+  "lossTolerance": 0.5,
+  "workers": 2,
+  "stages": [
+    {
+      "name": "calibrate",
+      "status": "success",
+      "seconds": 9.710375458,
+      "log": "/Users/yuanyaowu/Desktop/新实验/cocome/logs/calibrate.log"
+    },
+    {
+      "name": "select",
+      "status": "failed",
+      "seconds": 0.872540625000001,
+      "log": "/Users/yuanyaowu/Desktop/新实验/cocome/logs/select.log"
+    }
+  ],
+  "runs": [],
+  "error": "RuntimeError: select failed: /Users/yuanyaowu/Desktop/新实验/cocome/logs/select.log"
+}

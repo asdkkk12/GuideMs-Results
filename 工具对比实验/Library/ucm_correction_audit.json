@@ -1,0 +1,102 @@
+{
+  "version": "partition-aware-ucm-v1",
+  "updated_at": "2026-12-03T11:09:53.035707+08:00",
+  "definition": "mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE within services) - mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE across services); distinct unordered pairs; empty pair-set mean=0",
+  "model": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Library/input/library.remodel",
+  "model_sha256": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79",
+  "changes": {
+    "protocol/compute_airms_metrics.py": {
+      "previous_sha256": "9884cba3b79daef9a7a2f2aa9b2ab5abd4b3b8692aa9f65af8217258d57a7bff",
+      "sha256": "2bf230042f3bdbf0cd0f6f9bb57a10fc510f1de4dfa5c81f16a937f790d299c4"
+    },
+    "protocol/ucm_metrics.py": {
+      "previous_sha256": null,
+      "sha256": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f"
+    },
+    "microminer/metrics.json": {
+      "previous_sha256": "c28ab97d70f345c5e044735dc7962a2fc05433b321fd637abf4544ff01e4cbbc",
+      "sha256": "c28ab97d70f345c5e044735dc7962a2fc05433b321fd637abf4544ff01e4cbbc",
+      "superseded_corrected_sha256": "8a3d20aa4036476a102037564e3ac1489a7bf3f753e98071c95b4dffa745fce4",
+      "original_restored": true
+    },
+    "monoembed/metrics.json": {
+      "previous_sha256": "2eb5e3bcda14fca9eaad011355f3e24e85aa837e0617c3238a6eafe764159f37",
+      "sha256": "2eb5e3bcda14fca9eaad011355f3e24e85aa837e0617c3238a6eafe764159f37",
+      "superseded_corrected_sha256": "97eab4a880929756210043e98d4271088590e60bdf91143947db3d3a79fd66ef",
+      "original_restored": true
+    },
+    "servicecutter/metrics.json": {
+      "previous_sha256": "378893ee32d32a22427ed0b7354957c44f6cf4f01bf0c3d66cfc3475fe4a0f42",
+      "sha256": "378893ee32d32a22427ed0b7354957c44f6cf4f01bf0c3d66cfc3475fe4a0f42",
+      "superseded_corrected_sha256": "1d3836cdb0716b6ad72b177e0038d462ccaf57500b72947574025a4c46bf3bb5",
+      "original_restored": true
+    },
+    "manifest.json": {
+      "previous_sha256": "96bfaeddd33178562c1da2d61f148d14765426407e4eb0ee5de6b85f440b2567",
+      "sha256": "13cd5a437ee83d1e9c6733dcf230c951875f01e39adf5652730ba89ad6e1b21b"
+    },
+    "validation.json": {
+      "previous_sha256": "fa17fa5fb232aa878e1acfa1096ad48df006fcdcb30000b735566c1802270448",
+      "sha256": "015e1185dece81567c4b28834d8da86083c1dd6115467d4be220d2fd133a1895"
+    }
+  },
+  "results": [
+    {
+      "case": "Library",
+      "method": "microminer",
+      "previous_UCM": 0.1583171365993568,
+      "UCM": 0.1583171365993568,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 13,
+      "total_use_cases": 14,
+      "issues": {
+        "cancelReservation": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    },
+    {
+      "case": "Library",
+      "method": "monoembed",
+      "previous_UCM": 0.1583171365993568,
+      "UCM": 0.1583171365993568,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 13,
+      "total_use_cases": 14,
+      "issues": {
+        "cancelReservation": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    },
+    {
+      "case": "Library",
+      "method": "servicecutter",
+      "previous_UCM": 0.1583171365993568,
+      "UCM": 0.1583171365993568,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 13,
+      "total_use_cases": 14,
+      "issues": {
+        "cancelReservation": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    }
+  ],
+  "scope": "Corrected evaluator retained; all current baseline metrics restored byte-for-byte to the original experiment. No changes to UnifyMS, decompositions or Markdown.",
+  "no_api_calls": true,
+  "no_decomposition_changes": true,
+  "active_result_policy": "original_experiment_values_preserved",
+  "original_results_restored_at": "2026-12-03T11:17:31.147649+08:00",
+  "recomputed_results_role": "historical_diagnostic_only_not_active_results"
+}

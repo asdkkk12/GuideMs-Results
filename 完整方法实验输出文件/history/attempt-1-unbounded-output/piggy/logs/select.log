@@ -1,0 +1,5 @@
+PiggyMetrics: select (formal)
+PiggyMetrics: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/selection-jev.json
+Exception in thread "main" java.lang.IllegalStateException: Some systems failed; see /Users/yuanyaowu/Desktop/新实验/piggy/experiment/executions/1796285624636-beed6649-f423-4557-a040-63d3f44e3ced.json
+	at tuning.TuningCli.execute(TuningCli.java:70)
+	at tuning.TuningCli.main(TuningCli.java:40)

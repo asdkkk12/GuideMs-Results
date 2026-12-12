@@ -1,0 +1,14 @@
+{
+  "inputHash": "327dbbb9360bd666b1ccbe5828e65b5e9f49c82db15feb3e63c78bb3914103a1",
+  "counts": {
+    "uc": 10,
+    "actor": 3,
+    "userinterface": 10,
+    "entity": 13,
+    "systeminterface": 29,
+    "services": 5,
+    "interfaceEdges": 16,
+    "serviceEdges": 10
+  },
+  "diagnostics": []
+}

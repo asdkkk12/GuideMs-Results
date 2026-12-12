@@ -1,0 +1,37 @@
+{
+  "profile": "formal",
+  "selector": "jev",
+  "outputDirectory": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/experiment",
+  "systems": [
+    {
+      "id": "Trainticket",
+      "input": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/shared/Trainticket.remodel"
+    }
+  ],
+  "jev": {
+    "endpoint": "https://api.jevgo.cn/v1/systemone",
+    "model": "jev-1.14.0",
+    "timeoutMillis": 60000,
+    "guidanceMaxRequestBytes": 24000
+  },
+  "onlineControl": {
+    "mode": "jev",
+    "monitor": true,
+    "intervalGenerations": 10,
+    "historyWindows": 3,
+    "step": 0.05,
+    "minProbability": 0.1,
+    "maxProbability": 0.9,
+    "noveltyThreshold": 0.2,
+    "gainThreshold": 0.0002,
+    "requestTimeoutMillis": 5000
+  },
+  "guidance": {
+    "mode": "jev",
+    "intervalGenerations": 10,
+    "maxTasks": 4,
+    "candidatesPerTask": 2,
+    "maxSelected": 3,
+    "lossTolerance": 0.5
+  }
+}

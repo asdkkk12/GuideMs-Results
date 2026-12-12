@@ -1,0 +1,329 @@
+{
+  "input_sha256": "50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3",
+  "counts": {
+    "services": 7,
+    "entities": 58,
+    "use_cases": 50,
+    "declared_operations": 30,
+    "contracts": 24,
+    "declared_operations_with_contract": 3,
+    "declared_operations_without_contract": [
+      [
+        "CancelTicketService",
+        "caculate"
+      ],
+      [
+        "CancelTicketService",
+        "drawback"
+      ],
+      [
+        "CancelTicketService",
+        "modifyOrder"
+      ],
+      [
+        "CancelTicketService",
+        "queryOrder"
+      ],
+      [
+        "CancelTicketService",
+        "queryUser"
+      ],
+      [
+        "CancelTicketService",
+        "sendNotification"
+      ],
+      [
+        "PayService",
+        "queryAccout"
+      ],
+      [
+        "PayService",
+        "queryOder"
+      ],
+      [
+        "PayService",
+        "sendEmial"
+      ],
+      [
+        "PreserveService",
+        "addConsign"
+      ],
+      [
+        "PreserveService",
+        "addFoodOrder"
+      ],
+      [
+        "PreserveService",
+        "buyAssurance"
+      ],
+      [
+        "PreserveService",
+        "checkSecurity"
+      ],
+      [
+        "PreserveService",
+        "createNewOrder"
+      ],
+      [
+        "PreserveService",
+        "queryContacts"
+      ],
+      [
+        "PreserveService",
+        "queryTravelInfo"
+      ],
+      [
+        "PreserveService",
+        "queryTravels"
+      ],
+      [
+        "QueryForTravelService",
+        "queryRoute"
+      ],
+      [
+        "QueryForTravelService",
+        "queryStation"
+      ],
+      [
+        "QueryForTravelService",
+        "queryTrain"
+      ],
+      [
+        "QueryForTravelService",
+        "showPrice"
+      ],
+      [
+        "RebookService",
+        "getOrder"
+      ],
+      [
+        "RebookService",
+        "getTrip"
+      ],
+      [
+        "RebookService",
+        "modifyNewOder"
+      ],
+      [
+        "RebookService",
+        "setNewRoute"
+      ],
+      [
+        "RebookService",
+        "setNewSeat"
+      ],
+      [
+        "RebookService",
+        "setNewTrain"
+      ]
+    ],
+    "contracts_not_declared_as_operations": [
+      [
+        "TrainticketSystem",
+        "distributeSeat"
+      ],
+      [
+        "TrainticketSystem",
+        "excuteOrder"
+      ],
+      [
+        "TrainticketSystem",
+        "executeTicket"
+      ],
+      [
+        "TrainticketSystem",
+        "getByCheapest"
+      ],
+      [
+        "TrainticketSystem",
+        "getByMinStation"
+      ],
+      [
+        "TrainticketSystem",
+        "getByQuickest"
+      ],
+      [
+        "TrainticketSystem",
+        "getCheapestRoutes"
+      ],
+      [
+        "TrainticketSystem",
+        "getLeftTicketOfInterval"
+      ],
+      [
+        "TrainticketSystem",
+        "getMinStopRoutes"
+      ],
+      [
+        "TrainticketSystem",
+        "getPriceByWeightAndRegion"
+      ],
+      [
+        "TrainticketSystem",
+        "getQuickestRoutes"
+      ],
+      [
+        "TrainticketSystem",
+        "getTransferResult"
+      ],
+      [
+        "TrainticketSystem",
+        "order_cancel_success"
+      ],
+      [
+        "TrainticketSystem",
+        "order_changed_success"
+      ],
+      [
+        "TrainticketSystem",
+        "order_create_success"
+      ],
+      [
+        "TrainticketSystem",
+        "pay"
+      ],
+      [
+        "TrainticketSystem",
+        "payDifference"
+      ],
+      [
+        "TrainticketSystem",
+        "preserve"
+      ],
+      [
+        "TrainticketSystem",
+        "preserve_success"
+      ],
+      [
+        "TrainticketSystem",
+        "rebook"
+      ],
+      [
+        "TrainticketSystem",
+        "securityInfoCheck"
+      ]
+    ]
+  },
+  "methods": {
+    "microminer": {
+      "service_count": 7,
+      "service_complete_unique": true,
+      "operations": 30,
+      "operations_complete_unique": true,
+      "entities_assigned_unique": 17,
+      "unassigned_entities": [
+        "AdminTrip",
+        "AllTripFood",
+        "AssuranceTypeBean",
+        "AuthDto",
+        "Balance",
+        "BasicAuthDto",
+        "ConsignPrice",
+        "ConsignRecord",
+        "Delivery",
+        "DeliveryInfo",
+        "FoodDeliveryOrder",
+        "GetAccountByIdInfo",
+        "GetAccountByIdResult",
+        "GetOrderByIdInfo",
+        "GetPriceDomain",
+        "InsertConsignRecordResult",
+        "Mail",
+        "Money",
+        "NotifyInfo",
+        "OrderAlterInfo",
+        "OrderInfo",
+        "OutsidePaymentInfo",
+        "PaymentInfo",
+        "PlainAssurance",
+        "PriceInfo",
+        "RebookInfo",
+        "RouteInfo",
+        "SeatInfo",
+        "StationFoodStore",
+        "TokenDto",
+        "TrainFood",
+        "TransferTravelResult",
+        "TravelAdvanceResultInfo",
+        "TravelAdvanceResultUnit",
+        "Trip",
+        "TripAllDetail",
+        "TripId",
+        "TripOrderInfo",
+        "TripResponse",
+        "WaitListOrder",
+        "WaitListOrderVO"
+      ],
+      "zero_operation_clusters": 1
+    },
+    "monoembed": {
+      "service_count": 7,
+      "service_complete_unique": true,
+      "operations": 30,
+      "operations_complete_unique": true,
+      "entities_assigned_unique": 58,
+      "unassigned_entities": [],
+      "zero_operation_clusters": 11
+    },
+    "servicecutter": {
+      "service_count": 7,
+      "service_complete_unique": true,
+      "operations": 30,
+      "operations_complete_unique": true,
+      "entities_assigned_unique": 58,
+      "unassigned_entities": [],
+      "zero_operation_clusters": 32,
+      "native_nanoentities_complete_unique": true,
+      "native_nanoentities": 355
+    }
+  },
+  "api": {
+    "fresh_requests": 7,
+    "cache_hits": 0,
+    "total_tokens": 5092,
+    "response_usage_crosschecked": true
+  },
+  "source_files_unchanged": true,
+  "ucm_revision": {
+    "version": "original-experiment-values-preserved",
+    "restored_at": "2026-12-03T11:17:31.147649+08:00",
+    "methods": {
+      "microminer": {
+        "UCM": 0.07304151793467566,
+        "status": "original_experiment_value_preserved"
+      },
+      "monoembed": {
+        "UCM": 0.07304151793467566,
+        "status": "original_experiment_value_preserved"
+      },
+      "servicecutter": {
+        "UCM": 0.07304151793467566,
+        "status": "original_experiment_value_preserved"
+      }
+    },
+    "corrected_evaluator_retained": true
+  },
+  "diagnostic_ucm_revision": {
+    "version": "partition-aware-ucm-v1",
+    "methods": {
+      "microminer": {
+        "status": "not_computable",
+        "resolved_use_cases": 15,
+        "total_use_cases": 50,
+        "UCM": null
+      },
+      "monoembed": {
+        "status": "not_computable",
+        "resolved_use_cases": 15,
+        "total_use_cases": 50,
+        "UCM": null
+      },
+      "servicecutter": {
+        "status": "not_computable",
+        "resolved_use_cases": 15,
+        "total_use_cases": 50,
+        "UCM": null
+      }
+    }
+  }
+}

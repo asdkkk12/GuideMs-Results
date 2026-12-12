@@ -1,0 +1,63 @@
+{
+  "0": [
+    "com.jayden.apiboss.service.CarService",
+    "com.jayden.apipassenger.service.UserService",
+    "com.jayden.apipassenger.service.VerifyCodeService",
+    "com.jayden.servicemap.service.TrackService",
+    "com.jayden.servicepassengeruser.service.UserService"
+  ],
+  "1": [
+    "com.jayden.apiboss.service.DriverCarBindingRelationshipService",
+    "com.jayden.servicedriveruser.service.DriverUserWorkStatusService",
+    "com.jayden.servicemap.remote.MapDicDistrictClient",
+    "com.jayden.servicemap.remote.TerminalClient",
+    "com.jayden.servicemap.service.ServiceMapService",
+    "com.jayden.serviceverifycode.service.VerifyCodeService"
+  ],
+  "10": [
+    "com.jayden.internalcommon.dto.DriverCarBindingRelationship",
+    "com.jayden.internalcommon.dto.DriverUserWorkStatus",
+    "com.jayden.internalcommon.dto.PassengerUser",
+    "com.jayden.servicemap.service.DirectionService"
+  ],
+  "2": [
+    "com.jayden.apiboss.service.DriverUserService",
+    "com.jayden.apipassenger.service.TokenService",
+    "com.jayden.servicedriveruser.service.DriverUserService"
+  ],
+  "3": [
+    "com.jayden.apidriver.service.PointService",
+    "com.jayden.internalcommon.dto.Car",
+    "com.jayden.servicedriveruser.service.CarService"
+  ],
+  "4": [
+    "com.jayden.apidriver.service.UserService",
+    "com.jayden.apidriver.service.VerifyCodeService",
+    "com.jayden.serviceorder.entity.OrderInfo"
+  ],
+  "5": [
+    "com.jayden.apipassenger.service.ForecastPriceService",
+    "com.jayden.internalcommon.dto.PriceRule",
+    "com.jayden.serviceprice.service.PriceService"
+  ],
+  "6": [
+    "com.jayden.apipassenger.service.OrderService",
+    "com.jayden.internalcommon.dto.DriverUser",
+    "com.jayden.servicemap.service.DicDistrictService",
+    "com.jayden.servicemap.service.PointService"
+  ],
+  "7": [
+    "com.jayden.servicedriveruser.service.DriverCarBindingRelationshipService"
+  ],
+  "8": [
+    "com.jayden.servicemap.remote.MapDirectionClient",
+    "com.jayden.servicemap.remote.PointClient",
+    "com.jayden.servicemap.remote.ServiceClient",
+    "com.jayden.servicemap.service.TerminalService",
+    "com.jayden.serviceorder.service.OrderInfoService"
+  ],
+  "9": [
+    "com.jayden.internalcommon.dto.DicDistrict",
+    "com.jayden.servicemap.remote.TrackClient"
+  ]
+}

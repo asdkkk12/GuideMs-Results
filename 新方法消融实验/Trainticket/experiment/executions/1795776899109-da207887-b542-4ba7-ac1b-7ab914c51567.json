@@ -1,0 +1,21 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"702bac8587f29e7af1f50f555b14f7fee9973b1fe957f634773055788415af3c",
+	"systems":[
+		{
+			"system":"Trainticket",
+			"status":"success",
+			"elapsedMillis":788.545958
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"Trainticket",
+			"status":"success",
+			"elapsedMillis":786.3845
+		}
+	],
+	"endToEndMillis":788.559041
+}

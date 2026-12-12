@@ -1,0 +1,15 @@
+{
+  "case": "PiggyMetrics",
+  "input": "/Users/yuanyaowu/Desktop/新实验/piggy/input/PiggyMetrics.remodel",
+  "mode": "report",
+  "stages": [
+    {
+      "stage": "export-visualize-report",
+      "status": "success",
+      "seconds": 0.16140529199999998
+    }
+  ],
+  "status": "success",
+  "report": "/Users/yuanyaowu/Desktop/新实验/piggy/report/analysis.md",
+  "elapsedSeconds": 0.1615525
+}

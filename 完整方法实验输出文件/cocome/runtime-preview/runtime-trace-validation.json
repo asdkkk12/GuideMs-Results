@@ -1,0 +1,156 @@
+{
+  "status": "partial",
+  "seedCount": 8,
+  "checks": [
+    "one complete population per stage per generation",
+    "fixed population size",
+    "HV accounting reconciliation",
+    "parent/union HV matches independent observer",
+    "selected-to-next-parent HV continuity",
+    "last selected HV matches final run",
+    "injected counts match preceding guidance window",
+    "shortfall metric matches maximum median loss"
+  ],
+  "runs": [
+    {
+      "seed": 101,
+      "generations": 200,
+      "finalHv": 0.7091494974097796,
+      "traceSha256": "171eef3897eb0c22e13c9bdc5909773f5d198d7038465ebc44acbd4ebc9c4c6a",
+      "populationDictionarySize": 28111,
+      "windows": 19,
+      "attemptedWindows": 19,
+      "eligibleWindows": 3,
+      "injectedWindows": 2,
+      "retainedWindows": 1,
+      "injectedCandidates": 2,
+      "retainedCandidates": 1,
+      "targets": {
+        "CHD": 12,
+        "CMQ": 7
+      }
+    },
+    {
+      "seed": 103,
+      "generations": 200,
+      "finalHv": 0.7380105033869931,
+      "traceSha256": "0f6cd92c7b64f7ef7cce3e99622bed9993d4444bb1e24fd1bdff6b5445d0dc1e",
+      "populationDictionarySize": 28203,
+      "windows": 19,
+      "attemptedWindows": 19,
+      "eligibleWindows": 6,
+      "injectedWindows": 2,
+      "retainedWindows": 2,
+      "injectedCandidates": 2,
+      "retainedCandidates": 2,
+      "targets": {
+        "CHD": 16,
+        "CMQ": 3
+      }
+    },
+    {
+      "seed": 107,
+      "generations": 200,
+      "finalHv": 0.7174114249790888,
+      "traceSha256": "720dc72d918562d9fb2b9700402a811b1bec9e785386b11bb39a2f6b4bdbbd99",
+      "populationDictionarySize": 28143,
+      "windows": 19,
+      "attemptedWindows": 19,
+      "eligibleWindows": 2,
+      "injectedWindows": 0,
+      "retainedWindows": 0,
+      "injectedCandidates": 0,
+      "retainedCandidates": 0,
+      "targets": {
+        "CHD": 16,
+        "CMQ": 3
+      }
+    },
+    {
+      "seed": 109,
+      "generations": 200,
+      "finalHv": 0.6827160318435349,
+      "traceSha256": "0e2e1c308f45c236a23db847f619906f26933f2faf0ddbf22eb7e84c96a57a40",
+      "populationDictionarySize": 26758,
+      "windows": 19,
+      "attemptedWindows": 19,
+      "eligibleWindows": 3,
+      "injectedWindows": 0,
+      "retainedWindows": 0,
+      "injectedCandidates": 0,
+      "retainedCandidates": 0,
+      "targets": {
+        "CHD": 19
+      }
+    },
+    {
+      "seed": 113,
+      "generations": 200,
+      "finalHv": 0.7056339580821335,
+      "traceSha256": "0173c7c905728e9259a9cd6541e3743ea34b3456b6f91bcbb1c74aed0bf5efe2",
+      "populationDictionarySize": 26887,
+      "windows": 19,
+      "attemptedWindows": 19,
+      "eligibleWindows": 1,
+      "injectedWindows": 1,
+      "retainedWindows": 1,
+      "injectedCandidates": 2,
+      "retainedCandidates": 2,
+      "targets": {
+        "CHD": 19
+      }
+    },
+    {
+      "seed": 127,
+      "generations": 200,
+      "finalHv": 0.7502227522404787,
+      "traceSha256": "d6f7be24c94bc60ffe3304f4d420309cff9e5b221bc88ec512fa5f41b2e28cd8",
+      "populationDictionarySize": 23277,
+      "windows": 19,
+      "attemptedWindows": 19,
+      "eligibleWindows": 0,
+      "injectedWindows": 0,
+      "retainedWindows": 0,
+      "injectedCandidates": 0,
+      "retainedCandidates": 0,
+      "targets": {
+        "CHD": 19
+      }
+    },
+    {
+      "seed": 131,
+      "generations": 200,
+      "finalHv": 0.7031631072201133,
+      "traceSha256": "3ec6484c805ae786d01aacdf1267ece589b71c1ff52ca7662bef17e45fe9ca59",
+      "populationDictionarySize": 28139,
+      "windows": 19,
+      "attemptedWindows": 19,
+      "eligibleWindows": 1,
+      "injectedWindows": 0,
+      "retainedWindows": 0,
+      "injectedCandidates": 0,
+      "retainedCandidates": 0,
+      "targets": {
+        "CHD": 19
+      }
+    },
+    {
+      "seed": 137,
+      "generations": 200,
+      "finalHv": 0.7064946767578187,
+      "traceSha256": "8bf448f7de7269e2debd593159b91383993d90214103d7281bf1d77abb94e7c4",
+      "populationDictionarySize": 27032,
+      "windows": 19,
+      "attemptedWindows": 19,
+      "eligibleWindows": 1,
+      "injectedWindows": 1,
+      "retainedWindows": 1,
+      "injectedCandidates": 2,
+      "retainedCandidates": 1,
+      "targets": {
+        "CHD": 16,
+        "CMQ": 3
+      }
+    }
+  ]
+}

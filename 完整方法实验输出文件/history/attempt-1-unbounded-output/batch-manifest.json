@@ -1,0 +1,85 @@
+{
+  "protocol": "fresh-eight-case-full-v1",
+  "created": "2026-12-03T16:08:40.955960+08:00",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "calibrationSeeds": [
+    11
+  ],
+  "fullComponents": [
+    "offline-jev",
+    "online-jev",
+    "llm-generation",
+    "jev-candidate-selection"
+  ],
+  "seedPolicy": "fixed ten runs; no outcome-conditioned selection",
+  "edPolicy": "same frozen calibration loss normalization used by Quality.Normalization; ideal 0; no clipping; zero-span denominator 1; per-run ED then mean and sample SD; case-specific scales; no cross-case ED ranking",
+  "cases": [
+    {
+      "folder": "cocome",
+      "id": "CoCoME",
+      "source": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/cocome.remodel",
+      "input": "/Users/yuanyaowu/Desktop/新实验/cocome/input/cocome.remodel",
+      "inputSha256": "b0d36476c404b6692ddd7ceb82089cde7388e2804d26b2580cdf89e06e075f1c"
+    },
+    {
+      "folder": "loan",
+      "id": "Loan",
+      "source": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/loan.remodel",
+      "input": "/Users/yuanyaowu/Desktop/新实验/loan/input/loan.remodel",
+      "inputSha256": "d2571e3c889b921a0a10548a2f6ba554e203059de7fc08f3efa2020fd492aed5"
+    },
+    {
+      "folder": "library",
+      "id": "Library",
+      "source": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/library.remodel",
+      "input": "/Users/yuanyaowu/Desktop/新实验/library/input/library.remodel",
+      "inputSha256": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79"
+    },
+    {
+      "folder": "trainticket",
+      "id": "Trainticket",
+      "source": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/trainticket.remodel",
+      "input": "/Users/yuanyaowu/Desktop/新实验/trainticket/input/trainticket.remodel",
+      "inputSha256": "50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3"
+    },
+    {
+      "folder": "piggy",
+      "id": "PiggyMetrics",
+      "source": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/piggyMetrics/shared/PiggyMetrics.remodel",
+      "input": "/Users/yuanyaowu/Desktop/新实验/piggy/input/PiggyMetrics.remodel",
+      "inputSha256": "88bcf174ce5a8d9c719dda60f8f9f3380005c52064b48bd5b213c5bb0cec7af2"
+    },
+    {
+      "folder": "spring",
+      "id": "Spring",
+      "source": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/Spring/shared/Spring.remodel",
+      "input": "/Users/yuanyaowu/Desktop/新实验/spring/input/Spring.remodel",
+      "inputSha256": "11b712b6f27c990ddb86be946ceb57f0e1dd4b4cbc2787089db4df647bacfa02"
+    },
+    {
+      "folder": "java-online-taxi",
+      "id": "JavaOnlineTaxi",
+      "source": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/java-online-taxi/shared/java-online-taxi.remodel",
+      "input": "/Users/yuanyaowu/Desktop/新实验/java-online-taxi/input/java-online-taxi.remodel",
+      "inputSha256": "970acf9f42c1daed1596f693c35ee1ccaa0fd5cf0b0f7013309add7ac177e1c3"
+    },
+    {
+      "folder": "light-reading",
+      "id": "LightReading",
+      "source": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/light-reading/shared/light-reading.remodel",
+      "input": "/Users/yuanyaowu/Desktop/新实验/light-reading/input/light-reading.remodel",
+      "inputSha256": "ea351f34e84f80608396be88552199eaadf18e39a5778f1738b8adbd4cc49530"
+    }
+  ]
+}

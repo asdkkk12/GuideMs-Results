@@ -1,0 +1,125 @@
+{
+  "seed": 43,
+  "solverSeed": 43,
+  "cases": [
+    {
+      "case": "Spring-cloud-shop",
+      "seed": 43,
+      "solverSeed": 43,
+      "javaFiles": 767,
+      "classes": 735,
+      "useCases": 66,
+      "operations": 359,
+      "entities": 58,
+      "services": 8,
+      "IFN": 4.875,
+      "CHD": 0.0537291420164956,
+      "CMQ": 0.03903340270508637,
+      "Instability": 0.6799242424242424,
+      "isolatedServices": 3,
+      "servicesWithoutFunctionalProxies": 2,
+      "isolatedZeroSensitivity": 0.30492424242424243,
+      "solverStatus": "FEASIBLE"
+    },
+    {
+      "case": "PiggyMetrics",
+      "seed": 43,
+      "solverSeed": 43,
+      "javaFiles": 88,
+      "classes": 88,
+      "useCases": 6,
+      "operations": 14,
+      "entities": 13,
+      "services": 4,
+      "IFN": 3.5,
+      "CHD": 0.12276623376623377,
+      "CMQ": -0.03272864701436129,
+      "Instability": 0.75,
+      "isolatedServices": 2,
+      "servicesWithoutFunctionalProxies": 2,
+      "isolatedZeroSensitivity": 0.25,
+      "solverStatus": "OPTIMAL"
+    },
+    {
+      "case": "Light-Reading",
+      "seed": 43,
+      "solverSeed": 43,
+      "javaFiles": 130,
+      "classes": 129,
+      "useCases": 12,
+      "operations": 30,
+      "entities": 12,
+      "services": 4,
+      "IFN": 1.5,
+      "CHD": 0.12752645502645502,
+      "CMQ": 0.07148335916325949,
+      "Instability": 0.5416666666666666,
+      "isolatedServices": 1,
+      "servicesWithoutFunctionalProxies": 1,
+      "isolatedZeroSensitivity": 0.29166666666666663,
+      "solverStatus": "FEASIBLE"
+    },
+    {
+      "case": "java-online-taxi",
+      "seed": 43,
+      "solverSeed": 43,
+      "javaFiles": 126,
+      "classes": 126,
+      "useCases": 31,
+      "operations": 49,
+      "entities": 8,
+      "services": 4,
+      "IFN": 1.0,
+      "CHD": 0.10196536176198874,
+      "CMQ": 0.008610973620552395,
+      "Instability": 0.75,
+      "isolatedServices": 2,
+      "servicesWithoutFunctionalProxies": 1,
+      "isolatedZeroSensitivity": 0.25,
+      "solverStatus": "FEASIBLE"
+    }
+  ],
+  "seed42Changes": [
+    {
+      "case": "Spring-cloud-shop",
+      "sameGroupsIgnoringLabels": false,
+      "sameSelectedElementGroupsIgnoringLabels": false,
+      "IFN": 1.25,
+      "CHD": -0.0024571854139643357,
+      "CMQ": 0.014289319133994671,
+      "Instability": -0.07007575757575757
+    },
+    {
+      "case": "PiggyMetrics",
+      "sameGroupsIgnoringLabels": false,
+      "sameSelectedElementGroupsIgnoringLabels": true,
+      "IFN": 0.0,
+      "CHD": 0.0,
+      "CMQ": 0.0,
+      "Instability": 0.0
+    },
+    {
+      "case": "java-online-taxi",
+      "sameGroupsIgnoringLabels": false,
+      "sameSelectedElementGroupsIgnoringLabels": false,
+      "IFN": 0.5,
+      "CHD": 0.0044561790255332745,
+      "CMQ": -0.0058834534640986175,
+      "Instability": 0.0
+    }
+  ],
+  "metricSpecification": {
+    "path": "/Volumes/PPLE/UnifyMs/UnifyMS_最新完整修改版_20261126.pdf",
+    "sha256": "4b5cade891a7a3855c6e08df85cc2b2dde5522bb23d147ab11cb3b1cf12022cc",
+    "pages": [
+      8,
+      9
+    ],
+    "equations": [
+      "4",
+      "6",
+      "7",
+      "8"
+    ]
+  }
+}

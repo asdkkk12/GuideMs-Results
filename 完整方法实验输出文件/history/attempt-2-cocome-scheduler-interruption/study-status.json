@@ -1,0 +1,36 @@
+{
+  "status": "running",
+  "started": "2026-12-03T18:12:21.663987+08:00",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "arms": [
+    "jev"
+  ],
+  "lossTolerance": 0.5,
+  "workers": 4,
+  "stages": [
+    {
+      "name": "calibrate",
+      "status": "success",
+      "seconds": 9.976858333,
+      "log": "/Users/yuanyaowu/Desktop/新实验/cocome/logs/calibrate.log"
+    },
+    {
+      "name": "select",
+      "status": "success",
+      "seconds": 1.8578100000000006,
+      "log": "/Users/yuanyaowu/Desktop/新实验/cocome/logs/select.log"
+    }
+  ],
+  "runs": []
+}

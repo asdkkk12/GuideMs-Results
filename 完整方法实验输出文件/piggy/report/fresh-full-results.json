@@ -1,0 +1,537 @@
+{
+  "case": "piggy",
+  "sampleCount": 10,
+  "selectedConfig": "C3",
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "normalization": {
+    "max": [
+      10.0,
+      -0.0803,
+      0.0625,
+      -0.0,
+      0.2059
+    ],
+    "min": [
+      -0.0,
+      -0.3984,
+      -0.3625,
+      -0.7238,
+      -0.4647
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1,
+      1.1,
+      1.1
+    ],
+    "zeroSpan": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "edPolicy": "same frozen calibration loss normalization used by Quality.Normalization; ideal 0; no clipping; zero-span denominator 1; per-run ED then mean and sample SD; case-specific scales; no cross-case ED ranking",
+  "aggregates": {
+    "MS_Num": {
+      "mean": 3.6,
+      "sampleSD": 0.5163977794943222
+    },
+    "IFN": {
+      "mean": 3.54167,
+      "sampleSD": 1.6368847445002894
+    },
+    "CHD": {
+      "mean": 0.38109,
+      "sampleSD": 0.030935863761444683
+    },
+    "Instability": {
+      "mean": 0.57947,
+      "sampleSD": 0.0549590564774259
+    },
+    "UCM": {
+      "mean": 0.39148,
+      "sampleSD": 0.0558475862404893
+    },
+    "CMQ": {
+      "mean": 0.17784,
+      "sampleSD": 0.058904785695033116
+    },
+    "ED": {
+      "mean": 0.6541409024008809,
+      "sampleSD": 0.05067394370362247
+    },
+    "HV": {
+      "mean": 0.8988903880131068,
+      "sampleSD": 0.041851735143800785
+    }
+  },
+  "rankings": {
+    "IFN": [
+      {
+        "seed": 109,
+        "value": 2.0
+      },
+      {
+        "seed": 149,
+        "value": 2.0
+      },
+      {
+        "seed": 101,
+        "value": 2.5
+      },
+      {
+        "seed": 131,
+        "value": 2.5
+      },
+      {
+        "seed": 139,
+        "value": 2.5
+      },
+      {
+        "seed": 103,
+        "value": 2.6667
+      },
+      {
+        "seed": 107,
+        "value": 4.0
+      },
+      {
+        "seed": 127,
+        "value": 5.25
+      },
+      {
+        "seed": 137,
+        "value": 5.75
+      },
+      {
+        "seed": 113,
+        "value": 6.25
+      }
+    ],
+    "CHD": [
+      {
+        "seed": 103,
+        "value": 0.3984
+      },
+      {
+        "seed": 107,
+        "value": 0.3984
+      },
+      {
+        "seed": 109,
+        "value": 0.3984
+      },
+      {
+        "seed": 149,
+        "value": 0.3984
+      },
+      {
+        "seed": 101,
+        "value": 0.3844
+      },
+      {
+        "seed": 113,
+        "value": 0.3844
+      },
+      {
+        "seed": 127,
+        "value": 0.3844
+      },
+      {
+        "seed": 137,
+        "value": 0.3844
+      },
+      {
+        "seed": 139,
+        "value": 0.3844
+      },
+      {
+        "seed": 131,
+        "value": 0.2953
+      }
+    ],
+    "Instability": [
+      {
+        "seed": 101,
+        "value": 0.6458
+      },
+      {
+        "seed": 113,
+        "value": 0.6288
+      },
+      {
+        "seed": 149,
+        "value": 0.6111
+      },
+      {
+        "seed": 137,
+        "value": 0.5903
+      },
+      {
+        "seed": 127,
+        "value": 0.5896
+      },
+      {
+        "seed": 103,
+        "value": 0.5833
+      },
+      {
+        "seed": 139,
+        "value": 0.5833
+      },
+      {
+        "seed": 131,
+        "value": 0.5625
+      },
+      {
+        "seed": 107,
+        "value": 0.5556
+      },
+      {
+        "seed": 109,
+        "value": 0.4444
+      }
+    ],
+    "UCM": [
+      {
+        "seed": 103,
+        "value": 0.4554
+      },
+      {
+        "seed": 107,
+        "value": 0.4554
+      },
+      {
+        "seed": 109,
+        "value": 0.4554
+      },
+      {
+        "seed": 149,
+        "value": 0.4554
+      },
+      {
+        "seed": 131,
+        "value": 0.3752
+      },
+      {
+        "seed": 101,
+        "value": 0.3436
+      },
+      {
+        "seed": 113,
+        "value": 0.3436
+      },
+      {
+        "seed": 127,
+        "value": 0.3436
+      },
+      {
+        "seed": 137,
+        "value": 0.3436
+      },
+      {
+        "seed": 139,
+        "value": 0.3436
+      }
+    ],
+    "CMQ": [
+      {
+        "seed": 127,
+        "value": 0.2982
+      },
+      {
+        "seed": 137,
+        "value": 0.2512
+      },
+      {
+        "seed": 113,
+        "value": 0.212
+      },
+      {
+        "seed": 131,
+        "value": 0.1774
+      },
+      {
+        "seed": 103,
+        "value": 0.166
+      },
+      {
+        "seed": 107,
+        "value": 0.1567
+      },
+      {
+        "seed": 109,
+        "value": 0.1388
+      },
+      {
+        "seed": 101,
+        "value": 0.1299
+      },
+      {
+        "seed": 139,
+        "value": 0.126
+      },
+      {
+        "seed": 149,
+        "value": 0.1222
+      }
+    ],
+    "ED": [
+      {
+        "seed": 103,
+        "value": 0.5681160588269719
+      },
+      {
+        "seed": 127,
+        "value": 0.6061680280844615
+      },
+      {
+        "seed": 149,
+        "value": 0.6197799184010984
+      },
+      {
+        "seed": 101,
+        "value": 0.6388989209365237
+      },
+      {
+        "seed": 131,
+        "value": 0.651697400949067
+      },
+      {
+        "seed": 139,
+        "value": 0.6666240998899393
+      },
+      {
+        "seed": 107,
+        "value": 0.6698348794812264
+      },
+      {
+        "seed": 109,
+        "value": 0.6828248856033358
+      },
+      {
+        "seed": 137,
+        "value": 0.6839403797095558
+      },
+      {
+        "seed": 113,
+        "value": 0.7535244521266292
+      }
+    ]
+  },
+  "runs": [
+    {
+      "seed": 101,
+      "MS_Num": 4,
+      "HV": 0.9020805071409639,
+      "evaluations": 42161,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-101.json",
+      "sha256": "303ab77016d533b4bcff5d223893eef0127bd529638232cf5cdf9075247d6133",
+      "IFN": 2.5,
+      "CHD": 0.3844,
+      "CMQ": 0.1299,
+      "Instability": 0.6458,
+      "UCM": 0.3436,
+      "ED": 0.6388989209365237,
+      "normalizedLosses": [
+        0.25,
+        0.044011317195850226,
+        0.5472941176470588,
+        0.10776457584968217,
+        0.18058455114822544
+      ]
+    },
+    {
+      "seed": 103,
+      "MS_Num": 3,
+      "HV": 0.9509186296340388,
+      "evaluations": 42162,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-103.json",
+      "sha256": "830dcadc47115c6136b534d027e53116f9e0f5faa823afaf17cb9307fe680aa4",
+      "IFN": 2.6667,
+      "CHD": 0.3984,
+      "CMQ": 0.166,
+      "Instability": 0.5833,
+      "UCM": 0.4554,
+      "ED": 0.5681160588269719,
+      "normalizedLosses": [
+        0.26667,
+        0.0,
+        0.4623529411764706,
+        0.19411439624205576,
+        0.013868177751267485
+      ]
+    },
+    {
+      "seed": 107,
+      "MS_Num": 3,
+      "HV": 0.8832578044513513,
+      "evaluations": 42156,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-107.json",
+      "sha256": "c98d2f6f262a8d6c7f6c3030a8fa7d9b989eba6eec9a8f53b49ebe64fd782f17",
+      "IFN": 4.0,
+      "CHD": 0.3984,
+      "CMQ": 0.1567,
+      "Instability": 0.5556,
+      "UCM": 0.4554,
+      "ED": 0.6698348794812264,
+      "normalizedLosses": [
+        0.4,
+        0.0,
+        0.48423529411764704,
+        0.23238463663995582,
+        0.013868177751267485
+      ]
+    },
+    {
+      "seed": 109,
+      "MS_Num": 3,
+      "HV": 0.8890336320837503,
+      "evaluations": 42160,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-109.json",
+      "sha256": "bb1ac577469bcd1e067eaa18850d078a5a1ffe1d1815047f6bfcecb6b640cad6",
+      "IFN": 2.0,
+      "CHD": 0.3984,
+      "CMQ": 0.1388,
+      "Instability": 0.4444,
+      "UCM": 0.4554,
+      "ED": 0.6828248856033358,
+      "normalizedLosses": [
+        0.2,
+        0.0,
+        0.5263529411764706,
+        0.38601823708206684,
+        0.013868177751267485
+      ]
+    },
+    {
+      "seed": 113,
+      "MS_Num": 4,
+      "HV": 0.8742770651922083,
+      "evaluations": 42158,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-113.json",
+      "sha256": "4df453afd5126282ec49764198cca6186e8bad218d5f5f47082f5e7aadcd219c",
+      "IFN": 6.25,
+      "CHD": 0.3844,
+      "CMQ": 0.212,
+      "Instability": 0.6288,
+      "UCM": 0.3436,
+      "ED": 0.7535244521266292,
+      "normalizedLosses": [
+        0.625,
+        0.044011317195850226,
+        0.35411764705882354,
+        0.1312517269964078,
+        0.18058455114822544
+      ]
+    },
+    {
+      "seed": 127,
+      "MS_Num": 4,
+      "HV": 0.9454773820046852,
+      "evaluations": 42167,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-127.json",
+      "sha256": "16166c9bd91289b65453c6e6e3bfe135182354e9128c12a458fe3cfa4697be01",
+      "IFN": 5.25,
+      "CHD": 0.3844,
+      "CMQ": 0.2982,
+      "Instability": 0.5896,
+      "UCM": 0.3436,
+      "ED": 0.6061680280844615,
+      "normalizedLosses": [
+        0.525,
+        0.044011317195850226,
+        0.15129411764705875,
+        0.18541033434650453,
+        0.18058455114822544
+      ]
+    },
+    {
+      "seed": 131,
+      "MS_Num": 4,
+      "HV": 0.8707545720536701,
+      "evaluations": 42157,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-131.json",
+      "sha256": "b9c3dd4ce34c00995a4fbf0fd9902164f1682bb4126a90aacee906ad2c84a654",
+      "IFN": 2.5,
+      "CHD": 0.2953,
+      "CMQ": 0.1774,
+      "Instability": 0.5625,
+      "UCM": 0.3752,
+      "ED": 0.651697400949067,
+      "normalizedLosses": [
+        0.25,
+        0.3241119144922979,
+        0.4355294117647059,
+        0.22285161646863774,
+        0.1334625708320907
+      ]
+    },
+    {
+      "seed": 137,
+      "MS_Num": 4,
+      "HV": 0.8638135055920032,
+      "evaluations": 42163,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-137.json",
+      "sha256": "cdb6197a48c2617222ce7f5e8905bbdab5333532af3221801ab4412589be4953",
+      "IFN": 5.75,
+      "CHD": 0.3844,
+      "CMQ": 0.2512,
+      "Instability": 0.5903,
+      "UCM": 0.3436,
+      "ED": 0.6839403797095558,
+      "normalizedLosses": [
+        0.575,
+        0.044011317195850226,
+        0.2618823529411765,
+        0.1844432163581099,
+        0.18058455114822544
+      ]
+    },
+    {
+      "seed": 139,
+      "MS_Num": 4,
+      "HV": 0.8420313114607674,
+      "evaluations": 42159,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-139.json",
+      "sha256": "54ea48f4f755bd492c6afd7af875a19d6e0395a454d44656f2f108eeb5a6c50c",
+      "IFN": 2.5,
+      "CHD": 0.3844,
+      "CMQ": 0.126,
+      "Instability": 0.5833,
+      "UCM": 0.3436,
+      "ED": 0.6666240998899393,
+      "normalizedLosses": [
+        0.25,
+        0.044011317195850226,
+        0.556470588235294,
+        0.19411439624205576,
+        0.18058455114822544
+      ]
+    },
+    {
+      "seed": 149,
+      "MS_Num": 3,
+      "HV": 0.9672594705176302,
+      "evaluations": 42160,
+      "runFile": "piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-149.json",
+      "sha256": "193ea36bf57be8616398b01c247b9aa81a61c74a1166cd4b3e67e773b84a2831",
+      "IFN": 2.0,
+      "CHD": 0.3984,
+      "CMQ": 0.1222,
+      "Instability": 0.6111,
+      "UCM": 0.4554,
+      "ED": 0.6197799184010984,
+      "normalizedLosses": [
+        0.2,
+        0.0,
+        0.5654117647058823,
+        0.15570599613152808,
+        0.013868177751267485
+      ]
+    }
+  ]
+}

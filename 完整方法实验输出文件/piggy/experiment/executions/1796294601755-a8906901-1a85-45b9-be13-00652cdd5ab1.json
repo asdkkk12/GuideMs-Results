@@ -1,0 +1,21 @@
+{
+	"command":"calibrate",
+	"profile":"formal",
+	"binding":"08009d7574d669d131228f010a8adbd4ccecf5c2ffaba11f8b5040ce15f9b68a",
+	"systems":[
+		{
+			"system":"PiggyMetrics",
+			"status":"success",
+			"elapsedMillis":6698.145875
+		}
+	],
+	"events":[
+		{
+			"stage":"calibrate",
+			"system":"PiggyMetrics",
+			"status":"success",
+			"elapsedMillis":6696.214625
+		}
+	],
+	"endToEndMillis":6698.1615
+}

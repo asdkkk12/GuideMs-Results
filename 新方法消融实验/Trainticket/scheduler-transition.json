@@ -1,0 +1,6 @@
+{
+  "reason": "increase parallel scheduling from 4 to 8 after all eight started searches completed",
+  "completedSearches": 8,
+  "interruptedSearches": 0,
+  "repeatedSearches": 0
+}

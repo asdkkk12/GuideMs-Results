@@ -1,0 +1,45 @@
+START calibrate
+DONE calibrate
+START select
+DONE select
+START run-101-jev
+START run-103-jev
+START run-107-jev
+START run-109-jev
+DONE run-103-jev
+RESULT 103 jev 0.7116220124741302
+START run-113-jev
+DONE run-107-jev
+RESULT 107 jev 0.6603455792607943
+START run-127-jev
+DONE run-109-jev
+RESULT 109 jev 0.6817084102632294
+START run-131-jev
+DONE run-101-jev
+RESULT 101 jev 0.7186682921977908
+START run-137-jev
+DONE run-127-jev
+RESULT 127 jev 0.6350531996586527
+START run-139-jev
+DONE run-113-jev
+RESULT 113 jev 0.6295501519068512
+START run-149-jev
+DONE run-131-jev
+RESULT 131 jev 0.6827628293390274
+DONE run-137-jev
+RESULT 137 jev 0.6508480573516057
+DONE run-139-jev
+RESULT 139 jev 0.5846036395106554
+DONE run-149-jev
+RESULT 149 jev 0.6786492533556433
+START report
+DONE report
+START ten-run-summary
+Traceback (most recent call last):
+  File "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/scripts/run-guidance-study.py", line 158, in <module>
+    main()
+  File "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/scripts/run-guidance-study.py", line 145, in main
+    command('ten-run-summary',['python3',str(ROOT/'scripts/summarize-guidance-single.py'),str(output)])
+  File "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/scripts/run-guidance-study.py", line 90, in command
+    raise RuntimeError(name+' failed: '+str(log))
+RuntimeError: ten-run-summary failed: /Users/yuanyaowu/Desktop/新实验/loan/logs/ten-run-summary.log

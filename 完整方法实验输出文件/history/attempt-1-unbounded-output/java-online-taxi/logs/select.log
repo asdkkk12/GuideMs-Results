@@ -1,0 +1,5 @@
+JavaOnlineTaxi: select (formal)
+JavaOnlineTaxi: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/selection-jev.json
+Exception in thread "main" java.lang.IllegalStateException: Some systems failed; see /Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/executions/1796285734815-4a4c0908-2443-4530-aedf-916de9701c0b.json
+	at tuning.TuningCli.execute(TuningCli.java:70)
+	at tuning.TuningCli.main(TuningCli.java:40)

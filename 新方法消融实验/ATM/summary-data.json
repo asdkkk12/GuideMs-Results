@@ -1,0 +1,185 @@
+{
+  "groups": {
+   
+    "without-offline": {
+      "MS_Num": {
+        "mean": 3,
+        "sampleStd": 0.0
+      },
+      "IFN": {
+        "mean": 0.6667,
+        "sampleStd": 0.0
+      },
+      "CHD": {
+        "mean": 0.553,
+        "sampleStd": 0.0
+      },
+      "Instability": {
+        "mean": 0.3333,
+        "sampleStd": 0.0
+      },
+      "UCM": {
+        "mean": 0.5111,
+        "sampleStd": 0.0
+      },
+      "CMQ": {
+        "mean": 0.0,
+        "sampleStd": 0.0
+      },
+      "HV": {
+        "mean": 0.24125731312371923,
+        "sampleStd": 0.0
+      },
+      "ED": {
+        "mean": 0.0,
+        "sampleStd": 0.0
+      }
+    },
+    "without-probability": {
+      "MS_Num": {
+        "mean": 3,
+        "sampleStd": 0.0
+      },
+      "IFN": {
+        "mean": 0.6667,
+        "sampleStd": 0.0
+      },
+      "CHD": {
+        "mean": 0.553,
+        "sampleStd": 0.0
+      },
+      "Instability": {
+        "mean": 0.3333,
+        "sampleStd": 0.0
+      },
+      "UCM": {
+        "mean": 0.5111,
+        "sampleStd": 0.0
+      },
+      "CMQ": {
+        "mean": 0.0,
+        "sampleStd": 0.0
+      },
+      "HV": {
+        "mean": 0.24125731312371923,
+        "sampleStd": 0.0
+      },
+      "ED": {
+        "mean": 0.0,
+        "sampleStd": 0.0
+      }
+    },
+    "without-guidance": {
+      "MS_Num": {
+        "mean": 3,
+        "sampleStd": 0.0
+      },
+      "IFN": {
+        "mean": 0.6667,
+        "sampleStd": 0.0
+      },
+      "CHD": {
+        "mean": 0.553,
+        "sampleStd": 0.0
+      },
+      "Instability": {
+        "mean": 0.3333,
+        "sampleStd": 0.0
+      },
+      "UCM": {
+        "mean": 0.5111,
+        "sampleStd": 0.0
+      },
+      "CMQ": {
+        "mean": 0.0,
+        "sampleStd": 0.0
+      },
+      "HV": {
+        "mean": 0.24125731312371923,
+        "sampleStd": 0.0
+      },
+      "ED": {
+        "mean": 0.0,
+        "sampleStd": 0.0
+      }
+    }
+  },
+  "rankings": {
+    "IFN": [
+      [
+        "full",
+        "without-offline",
+        "without-probability",
+        "without-guidance"
+      ]
+    ],
+    "CHD": [
+      [
+        "full",
+        "without-offline",
+        "without-probability",
+        "without-guidance"
+      ]
+    ],
+    "Instability": [
+      [
+        "full",
+        "without-offline",
+        "without-probability",
+        "without-guidance"
+      ]
+    ],
+    "UCM": [
+      [
+        "full",
+        "without-offline",
+        "without-probability",
+        "without-guidance"
+      ]
+    ],
+    "CMQ": [
+      [
+        "full",
+        "without-offline",
+        "without-probability",
+        "without-guidance"
+      ]
+    ],
+    "ED": [
+      [
+        "full",
+        "without-offline",
+        "without-probability",
+        "without-guidance"
+      ]
+    ],
+    "HV": [
+      [
+        "full",
+        "without-offline",
+        "without-probability",
+        "without-guidance"
+      ]
+    ]
+  },
+  "attachmentMeans": {
+    "MS_Num": 3.0,
+    "IFN": 0.6667,
+    "CHD": 0.553,
+    "Instability": 0.53333,
+    "UCM": 0.5111,
+    "CMQ": 0.0
+  },
+  "verifiedFullMeans": {
+    "MS_Num": 3,
+    "IFN": 0.6667,
+    "CHD": 0.553,
+    "Instability": 0.3333,
+    "UCM": 0.5111,
+    "CMQ": 0.0,
+    "HV": 0.24125731312371923,
+    "ED": 0.0
+  },
+  "fullSource": "/Users/yuanyaowu/Desktop/输出/ATN/unifyms",
+  "sourceSummary": "/Users/yuanyaowu/Desktop/输出/汇总Case.md.md"
+}

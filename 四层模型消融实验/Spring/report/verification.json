@@ -1,0 +1,14 @@
+{
+  "status": "filtered",
+  "case": "Spring",
+  "formalRuns": 40,
+  "calibrationRuns": 4,
+  "independentlyReevaluated": 40,
+  "EDRecomputed": 40,
+  "maskSnapshotsChecked": 40,
+  "meanAndStdChecks": 0,
+  "rankingChecks": 0,
+  "pairedSeedsChecked": true,
+  "inputUnchanged": true,
+  "resultDependentRetries": false
+}

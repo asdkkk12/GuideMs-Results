@@ -1,0 +1,47 @@
+{
+  "primaryPdfScore": 0.5416666666666666,
+  "isolatedZeroSensitivity": 0.29166666666666663,
+  "services": [
+    {
+      "service": "0",
+      "classes": 17,
+      "functionalProxies": 1,
+      "operations": 5,
+      "P": 0,
+      "R": 1,
+      "isolated": false,
+      "Instability": 0.0
+    },
+    {
+      "service": "1",
+      "classes": 50,
+      "functionalProxies": 7,
+      "operations": 15,
+      "P": 1,
+      "R": 1,
+      "isolated": false,
+      "Instability": 0.5
+    },
+    {
+      "service": "2",
+      "classes": 46,
+      "functionalProxies": 4,
+      "operations": 10,
+      "P": 2,
+      "R": 1,
+      "isolated": false,
+      "Instability": 0.6666666666666666
+    },
+    {
+      "service": "3",
+      "classes": 16,
+      "functionalProxies": 0,
+      "operations": 0,
+      "P": 0,
+      "R": 0,
+      "isolated": true,
+      "Instability": 1
+    }
+  ],
+  "policy": "All groups retained; no post-hoc deletion or reassignment."
+}

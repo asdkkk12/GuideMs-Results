@@ -1,0 +1,22 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"53112863d5fced08406c50be28625fca7432fb0d44d6c966fdd6389882ee3509",
+	"systems":[
+		{
+			"system":"Library",
+			"status":"failed",
+			"error":"java.io.IOException: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/library/experiment/Library/selection-jev.json",
+			"elapsedMillis":599.257667
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"Library",
+			"status":"failed",
+			"elapsedMillis":597.604833
+		}
+	],
+	"endToEndMillis":599.273959
+}

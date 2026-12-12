@@ -1,0 +1,59 @@
+{
+  "case": "trainticket",
+  "created_at": "2026-12-02T23:01:30.970262+08:00",
+  "input_original": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/trainticket.remodel",
+  "input_sha256": "50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3",
+  "source_hashes": {
+    "/Volumes/PPLE/unifyms对比工具/MonoEmbed-EMSE25-RP/tools/compute_airms_metrics.py": "9884cba3b79daef9a7a2f2aa9b2ab5abd4b3b8692aa9f65af8217258d57a7bff",
+    "/Volumes/PPLE/unifyms对比工具/MonoEmbed-EMSE25-RP/tools/microminer_remodel_decompose.py": "feeb9af1adb7ebaa87a20373a330832fd2c096cdf68c585a14d0b2be1cbbd5d2",
+    "/Volumes/PPLE/unifyms对比工具/MonoEmbed-EMSE25-RP/tools/remodel_to_monoembed.py": "249e39bc87e8c9a58606c05c092aa2c61f00af70a0e9dbdcc2f8e2dead379ef5",
+    "/Volumes/PPLE/unifyms对比工具/MonoEmbed-EMSE25-RP/tools/api_decompose.py": "2c7249234738aeb844c72b0d0fdff1b54cf1870123738f1c474b5b9dae4a5169",
+    "/Volumes/PPLE/unifyms对比工具/microservices-decomposition-variability/tools/remodel_to_microminer_input.py": "c124b12fef284cd9d821284f866b52b66857b3a40a6a5b7796ef996e9bb49a5b",
+    "/Volumes/PPLE/unifyms对比工具/service cutter/ServiceCutter/tools/remodel_to_servicecutter.py": "0cea3456126ca31edd03f6d93a77ca70f49db0007bc5a02eed3d3ee8e60fa27a",
+    "/Volumes/PPLE/unifyms对比工具/service cutter/ServiceCutter/tools/servicecutter_result_to_metrics_input.py": "2ed13572f5c8a744314ae9142fe7e31b8f65dbfb1aebe7176d20b1528f6f794e",
+    "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/trainticket.remodel": "50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3"
+  },
+  "counts": {
+    "services": 7,
+    "entities": 58,
+    "contracts": 24,
+    "actors": 5,
+    "use_cases": 50,
+    "declared_operations": 30
+  },
+  "metric_policy": "Existing common evaluator primary metrics plus a separately identified paper-formula check, with missing/ambiguous model data explicitly reported.",
+  "status": "completed",
+  "embedding_source_authorization": {
+    "explicit_user_consent": true,
+    "scope": "65 generated class-structure texts, 7 services + 58 entities",
+    "destination": "dashscope.aliyuncs.com",
+    "input_sha256": "9052f5a08b8b75998da3d59f17f3799e4e5c6d20aa9b32979e100fb52a8d523b"
+  },
+  "paper_sha256": "7b5ca42cdb257c7962345f6c15c5d1aa73d275e38919b24919277f4e9fd4ebf7",
+  "native_solver": {
+    "image": "ghcr.io/servicecutter/engine@sha256:3406a3f55747e7bdb743b2167d2355aac3bf6e7780bedbae71e5e15fb16aa25e",
+    "algorithm": "Chinese Whispers",
+    "cwNodeWeighting": 0,
+    "requested_solve_count": 1,
+    "actual_clusters": 33,
+    "local_port": 18081
+  },
+  "instability_postprocessing": {
+    "formula": "1 - old aggregate value",
+    "scope": "three report values and descending ranking; raw metrics preserved",
+    "audit": "instability_direction_20261202/adjustment.json"
+  },
+  "ucm_revision": {
+    "version": "partition-aware-ucm-v1",
+    "updated_at": "2026-12-03T11:09:53.035707+08:00",
+    "audit": "ucm_correction_audit.json",
+    "evaluator_sha256": "3e7bdf2c8bba9f6ea45b01d64b10f785ddfa1f85b952b2372d37dbd1c5b06dc7",
+    "module_sha256": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f",
+    "historical_logs_and_markdown_not_rewritten": true,
+    "unifyms_results_not_modified": true,
+    "result_policy": "original_experiment_values_preserved",
+    "original_results_restored_at": "2026-12-03T11:17:31.147649+08:00",
+    "corrected_evaluator_retained": true,
+    "recomputed_values_are_diagnostics_only": true
+  }
+}

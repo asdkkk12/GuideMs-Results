@@ -1,0 +1,59 @@
+{
+  "status": "success",
+  "started": "2026-12-03T18:11:53.094365+08:00",
+  "cases": [
+    {
+      "case": "cocome",
+      "status": "success",
+      "started": "2026-12-03T18:12:21.595381+08:00",
+      "finished": "2026-12-03T18:47:42.250222+08:00"
+    },
+    {
+      "case": "loan",
+      "status": "success",
+      "started": "2026-12-03T18:16:50.014928+08:00",
+      "finished": "2026-12-03T18:41:42.509701+08:00",
+      "recoveredReportError": "Study failed; see /Users/yuanyaowu/Desktop/新实验/logs/loan-full-study.log"
+    },
+    {
+      "case": "library",
+      "status": "success",
+      "started": "2026-12-03T18:16:50.015774+08:00",
+      "finished": "2026-12-03T18:43:14.755618+08:00"
+    },
+    {
+      "case": "trainticket",
+      "status": "success",
+      "started": "2026-12-03T18:41:42.511015+08:00",
+      "finished": "2026-12-03T20:59:36.600719+08:00"
+    },
+    {
+      "case": "piggy",
+      "status": "success",
+      "started": "2026-12-03T18:43:14.756721+08:00",
+      "finished": "2026-12-03T18:54:40.811161+08:00"
+    },
+    {
+      "case": "spring",
+      "status": "success",
+      "started": "2026-12-03T18:47:42.251135+08:00",
+      "finished": "2026-12-03T19:34:54.839568+08:00"
+    },
+    {
+      "case": "java-online-taxi",
+      "status": "success",
+      "started": "2026-12-03T18:54:40.813448+08:00",
+      "finished": "2026-12-03T19:25:05.509399+08:00"
+    },
+    {
+      "case": "light-reading",
+      "status": "success",
+      "started": "2026-12-03T19:25:05.518544+08:00",
+      "finished": "2026-12-03T19:50:42.959666+08:00"
+    }
+  ],
+  "scheduling": "at most three Cases concurrently; four seeds each except Spring two",
+  "finished": "2026-12-03T21:01:07.619359+08:00",
+  "validatedCases": 8,
+  "validatedFormalRuns": 80
+}

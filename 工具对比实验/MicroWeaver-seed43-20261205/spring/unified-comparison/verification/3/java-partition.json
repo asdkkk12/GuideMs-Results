@@ -1,0 +1,178 @@
+{
+  "0": [
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.ActivityServiceImpl",
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.AssembleServiceImpl",
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.AssembleServiceRuleImpl",
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.ExchangeActivityRuleServiceImpl",
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.ExchangeServiceImpl",
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.AppGoodsSkuServiceImpl",
+    "shop-platform/shop-platform-api|quick.pager.shop.model.DynamicForm"
+  ],
+  "1": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.InviteCode",
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.AppDiscountCouponServiceImpl",
+    "shop-user/shop-user-api|quick.pager.shop.service.impl.NativeMessageServiceImpl"
+  ],
+  "10": [
+    "shop-elasticsearch/shop-elasticsearch-api|quick.pager.shop.service.impl.UserOrderServiceImpl",
+    "shop-goods/shop-goods-api|quick.pager.shop.model.Goods",
+    "shop-job/shop-job-api|quick.pager.shop.model.JobGroup",
+    "shop-manage|quick.pager.shop.service.system.impl.DynamicFormServiceImpl",
+    "shop-oss|quick.pager.shop.service.impl.AliyunServiceImpl",
+    "shop-platform/shop-platform-api|quick.pager.shop.model.Field",
+    "shop-platform/shop-platform-api|quick.pager.shop.model.SystemConfigDetail",
+    "shop-user/shop-user-api|quick.pager.shop.service.impl.GoodsCartServiceImpl"
+  ],
+  "11": [
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.GoodsApproveServiceImpl",
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.GoodsClassServiceImpl",
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.GoodsServiceImpl",
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.GoodsSkuImageServiceImpl",
+    "shop-order/shop-order-api|quick.pager.shop.model.UserOrder"
+  ],
+  "12": [
+    "shop-goods/shop-goods-api|quick.pager.shop.model.GoodsSkuTag",
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.GoodsSkuServiceImpl",
+    "shop-oss|quick.pager.shop.service.impl.QiniuServiceImpl",
+    "shop-user/shop-user-api|quick.pager.shop.model.UserInfo",
+    "shop-user/shop-user-api|quick.pager.shop.service.impl.UserAccountServiceImpl"
+  ],
+  "13": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.AssembleActivityRecord",
+    "shop-cart/shop-cart-api|quick.pager.shop.model.GoodsCart",
+    "shop-elasticsearch/shop-elasticsearch-api|quick.pager.shop.model.ESUserOrder",
+    "shop-goods/shop-goods-api|quick.pager.shop.model.GoodsSpu",
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.GoodsSkuStockServiceImpl",
+    "shop-manage|quick.pager.shop.service.system.impl.PermissionServiceImpl",
+    "shop-manage|quick.pager.shop.service.system.impl.SysUserClientService",
+    "shop-order/shop-order-api|quick.pager.shop.model.SaleAfterOrder",
+    "shop-platform/shop-platform-api|quick.pager.shop.service.SystemConfigDetailServiceImpl",
+    "shop-seller/shop-seller-api|quick.pager.shop.service.impl.SellerSubscribeServiceImpl"
+  ],
+  "14": [
+    "shop-goods/shop-goods-api|quick.pager.shop.model.GoodsSku",
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.GoodsSpuServiceImpl",
+    "shop-manage|quick.pager.shop.model.RoleMenu"
+  ],
+  "15": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.InviteRewardRecord",
+    "shop-job/shop-job-api|quick.pager.shop.model.JobLog",
+    "shop-manage|quick.pager.shop.service.dashboard.impl.DashboardServiceImpl",
+    "shop-manage|quick.pager.shop.service.system.impl.MenuServiceImpl",
+    "shop-order/shop-order-api|quick.pager.shop.model.OrderEvaluate",
+    "shop-user/shop-user-api|quick.pager.shop.model.UserAccount"
+  ],
+  "16": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.ExchangeActivityRule",
+    "shop-elasticsearch/shop-elasticsearch-api|quick.pager.shop.model.ESGoods",
+    "shop-manage|quick.pager.shop.service.system.impl.SysUserServiceImpl",
+    "shop-platform/shop-platform-api|quick.pager.shop.model.FieldProps",
+    "shop-platform/shop-platform-api|quick.pager.shop.service.impl.SMSServiceImpl"
+  ],
+  "17": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.IntegralLog",
+    "shop-manage|quick.pager.shop.model.Role",
+    "shop-manage|quick.pager.shop.service.system.impl.SystemConfigServiceImpl",
+    "shop-user/shop-user-api|quick.pager.shop.model.Feedback",
+    "shop-user/shop-user-api|quick.pager.shop.service.impl.SMSCodeServiceImpl"
+  ],
+  "18": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.AssembleActivityRule",
+    "shop-goods/shop-goods-api|quick.pager.shop.model.GoodsClass",
+    "shop-order/shop-order-api|quick.pager.shop.service.impl.AppUserOrderServiceImpl",
+    "shop-order/shop-order-api|quick.pager.shop.service.impl.OrderTradeServiceImpl"
+  ],
+  "19": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.ExchangeActivityMember",
+    "shop-order/shop-order-api|quick.pager.shop.service.impl.UserOrderServiceImpl",
+    "shop-user/shop-user-api|quick.pager.shop.model.Address"
+  ],
+  "2": [
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.BannerServiceImpl",
+    "shop-platform/shop-platform-api|quick.pager.shop.model.SystemConfig",
+    "shop-risk/shop-risk-api|quick.pager.shop.model.Whitelist",
+    "shop-user/shop-user-api|quick.pager.shop.model.User"
+  ],
+  "20": [
+    "shop-order/shop-order-api|quick.pager.shop.model.OrderItem",
+    "shop-order/shop-order-api|quick.pager.shop.model.SellerOrder",
+    "shop-platform/shop-platform-api|quick.pager.shop.service.impl.FieldServiceImpl",
+    "shop-platform/shop-platform-api|quick.pager.shop.service.impl.FormServiceImpl",
+    "shop-platform/shop-platform-api|quick.pager.shop.service.impl.SystemConfigServiceImpl",
+    "shop-user/shop-user-api|quick.pager.shop.service.impl.FeedbackServiceImpl"
+  ],
+  "21": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.Banner",
+    "shop-platform/shop-platform-api|quick.pager.shop.service.impl.SMSTemplateServiceImpl",
+    "shop-risk/shop-risk-api|quick.pager.shop.model.BlackList",
+    "shop-user/shop-user-api|quick.pager.shop.service.impl.AreaServiceImpl"
+  ],
+  "22": [
+    "shop-order/shop-order-api|quick.pager.shop.model.OrderTrade",
+    "shop-risk/shop-risk-api|quick.pager.shop.service.impl.WhiteListServiceImpl"
+  ],
+  "23": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.DiscountCouponTemplate",
+    "shop-seller/shop-seller-api|quick.pager.shop.service.impl.SellerLoginServiceImpl",
+    "shop-user/shop-user-api|quick.pager.shop.service.ReceiverService",
+    "shop-user/shop-user-api|quick.pager.shop.service.impl.AddressServiceImpl"
+  ],
+  "24": [
+    "shop-user/shop-user-api|quick.pager.shop.service.InitService"
+  ],
+  "25": [
+    "shop-user/shop-user-api|quick.pager.shop.service.impl.SignServiceImpl"
+  ],
+  "3": [
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.CouponTemplateServiceImpl",
+    "shop-elasticsearch/shop-elasticsearch-api|quick.pager.shop.service.impl.SellerOrderServiceImpl",
+    "shop-manage|quick.pager.shop.service.GeneratorService",
+    "shop-user/shop-user-api|quick.pager.shop.model.NativeMessage"
+  ],
+  "4": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.DiscountCoupon",
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.DiscountCouponServiceImpl",
+    "shop-manage|quick.pager.shop.model.SysRole"
+  ],
+  "5": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.AssembleActivityGoods",
+    "shop-activity/shop-activity-api|quick.pager.shop.model.AssembleActivityMember",
+    "shop-activity/shop-activity-api|quick.pager.shop.model.ExchangeActivityGoods",
+    "shop-activity/shop-activity-api|quick.pager.shop.service.impl.ExchangeActivityHistoryServiceImpl",
+    "shop-cart/shop-cart-api|quick.pager.shop.model.OrderCart",
+    "shop-goods/shop-goods-api|quick.pager.shop.model.GoodsSkuStock",
+    "shop-risk/shop-risk-api|quick.pager.shop.service.impl.BlackListServiceImpl"
+  ],
+  "6": [
+    "shop-activity/shop-activity-api|quick.pager.shop.model.Activity",
+    "shop-activity/shop-activity-api|quick.pager.shop.model.SecKillRule",
+    "shop-auth/shop-auth-server-api|quick.pager.shop.service.UserServiceImpl",
+    "shop-manage|quick.pager.shop.model.Menu"
+  ],
+  "7": [
+    "shop-cart/shop-cart-api|quick.pager.shop.service.impl.CartServiceImpl",
+    "shop-elasticsearch/shop-elasticsearch-api|quick.pager.shop.model.ESSellerOrder",
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.AppClassificationServiceImpl",
+    "shop-manage|quick.pager.shop.service.system.impl.RoleServiceImpl"
+  ],
+  "8": [
+    "shop-cart/shop-cart-api|quick.pager.shop.service.impl.OrderCartServiceImpl",
+    "shop-goods/shop-goods-api|quick.pager.shop.model.GoodsApprove",
+    "shop-goods/shop-goods-api|quick.pager.shop.model.GoodsSkuImage",
+    "shop-job/shop-job-api|quick.pager.shop.model.JobInfo",
+    "shop-order/shop-order-api|quick.pager.shop.service.impl.SellerOrderServiceImpl",
+    "shop-platform/shop-platform-api|quick.pager.shop.model.Form",
+    "shop-platform/shop-platform-api|quick.pager.shop.service.impl.DynamicFormServiceImpl"
+  ],
+  "9": [
+    "shop-elasticsearch/shop-elasticsearch-api|quick.pager.shop.service.impl.GoodsServiceImpl",
+    "shop-goods/shop-goods-api|quick.pager.shop.service.impl.GoodsSkuTagServiceImpl",
+    "shop-job/shop-job-api|quick.pager.shop.service.impl.JobServiceImpl",
+    "shop-manage|quick.pager.shop.model.SysUser",
+    "shop-manage|quick.pager.shop.service.CommonEnumService",
+    "shop-platform/shop-platform-api|quick.pager.shop.model.Area",
+    "shop-platform/shop-platform-api|quick.pager.shop.model.SMSTemplate",
+    "shop-settlement/shop-settlement-api|quick.pager.shop.service.impl.SettlementOrderServiceImpl",
+    "shop-user/shop-user-api|quick.pager.shop.service.impl.UserServiceImpl"
+  ]
+}

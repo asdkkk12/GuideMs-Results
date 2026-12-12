@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "cases": 8,
+  "formalRuns": 80,
+  "currentCaseCount": 8,
+  "currentFormalRunCount": 80,
+  "freshRerunCases": [
+    "cocome"
+  ],
+  "freshRerunCount": 10,
+  "otherCaseCount": 7,
+  "otherFormalRunCount": 70,
+  "otherCaseRawHashesUnchanged": true,
+  "otherCaseSummarySectionsUnchanged": true,
+  "rerunEDCalculated": false,
+  "batchId": "cocome-runtime-rerun-20261203-232010"
+}

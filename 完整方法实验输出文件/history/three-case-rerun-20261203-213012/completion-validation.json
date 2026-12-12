@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "time": "2026-12-03T21:01:31.066285+08:00",
+  "cases": 8,
+  "formalRuns": 80,
+  "seedPolicy": "fixed ten per Case; no metric filtering",
+  "checks": [
+    "input hashes",
+    "run hashes",
+    "ten unique seeds per Case",
+    "nominal generation completion",
+    "full guidance audit windows",
+    "4096 output bound",
+    "per-run ED and aggregate files"
+  ]
+}

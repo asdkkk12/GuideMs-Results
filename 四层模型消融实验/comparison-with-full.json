@@ -1,0 +1,576 @@
+{
+  "fullSource": "完整方法实验输出文件",
+  "fullSourceCommit": "26d3ed8e467ada08268d33005371c11cad5bf5fa",
+  "scope": "完整方法实验结果统一放在了完整方法实验目录下",
+  "aggregation": "Mean of 10 saved representatives per case and arm. ED is computed on arm means using within-case equal-weight min-max normalization. A constant metric contributes zero distance.",
+  "instability": "For each service, provided / (provided + required). Services without interfaces contribute 1. Average across services within each representative, then across runs.",
+  "metricDirections": {
+    "IFN": "minimize",
+    "CHD": "maximize",
+    "Instability": "maximize",
+    "UCM": "maximize",
+    "CMQ": "maximize"
+  },
+  "cases": {
+    "CoCoME": {
+      "fullRunFiles": [
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-101.json",
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-103.json",
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-107.json",
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-109.json",
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-113.json",
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-127.json",
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-131.json",
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-137.json",
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-139.json",
+        "完整方法实验输出文件/cocome/experiment/CoCoME/online-jev/guidance-jev/run-jev-149.json"
+      ],
+      "ablationDirectory": "四层模型消融实验/cocome1",
+      "runsPerArm": 10,
+      "armMeans": {
+        "full": {
+          "MS_Num": 4.3,
+          "IFN": 3.93333,
+          "CHD": 0.30127,
+          "Instability": 0.452,
+          "UCM": 0.3696,
+          "CMQ": 0.24134,
+          "ED": 0.52246
+        },
+        "without-usecases": {
+          "MS_Num": 5.1,
+          "IFN": 5.92333,
+          "CHD": 0.03689,
+          "Instability": 0.354757,
+          "UCM": -0.00672,
+          "CMQ": 0.39899,
+          "ED": 1.786027
+        },
+        "without-entities": {
+          "MS_Num": 2,
+          "IFN": 8.5,
+          "CHD": 0.1077,
+          "Instability": 0.5,
+          "UCM": 0.3031,
+          "CMQ": 0.0094,
+          "ED": 1.602278
+        },
+        "without-operations": {
+          "MS_Num": 4.5,
+          "IFN": 5.80833,
+          "CHD": 0.09583,
+          "Instability": 0.396057,
+          "UCM": 0.19587,
+          "CMQ": 0.32431,
+          "ED": 1.238723
+        },
+        "without-actors": {
+          "MS_Num": 4.1,
+          "IFN": 4.00333,
+          "CHD": 0.26613,
+          "Instability": 0.412372,
+          "UCM": 0.3111,
+          "CMQ": 0.24,
+          "ED": 0.756705
+        }
+      },
+      "edRanking": [
+        "full",
+        "without-actors",
+        "without-operations",
+        "without-entities",
+        "without-usecases"
+      ]
+    },
+    "Library": {
+      "fullRunFiles": [
+        "完整方法实验输出文件/library/seeds/seed-101.json",
+        "完整方法实验输出文件/library/seeds/seed-103.json",
+        "完整方法实验输出文件/library/seeds/seed-107.json",
+        "完整方法实验输出文件/library/seeds/seed-109.json",
+        "完整方法实验输出文件/library/seeds/seed-113.json",
+        "完整方法实验输出文件/library/seeds/seed-127.json",
+        "完整方法实验输出文件/library/seeds/seed-131.json",
+        "完整方法实验输出文件/library/seeds/seed-137.json",
+        "完整方法实验输出文件/library/seeds/seed-139.json",
+        "完整方法实验输出文件/library/seeds/seed-149.json"
+      ],
+      "ablationDirectory": "四层模型消融实验/Library1",
+      "runsPerArm": 10,
+      "armMeans": {
+        "full": {
+          "MS_Num": 2.5,
+          "IFN": 0.34286,
+          "CHD": 0.13346,
+          "Instability": 0.952619,
+          "UCM": 0.23918,
+          "CMQ": 0.02522,
+          "ED": 1.13908
+        },
+        "without-usecases": {
+          "MS_Num": 7.7,
+          "IFN": 4.71718,
+          "CHD": 0.1275,
+          "Instability": 0.310933,
+          "UCM": -0.00269,
+          "CMQ": 0.08338,
+          "ED": 1.858505
+        },
+        "without-entities": {
+          "MS_Num": 5.9,
+          "IFN": 5.32762,
+          "CHD": 0.12946,
+          "Instability": 0.316505,
+          "UCM": 0.22664,
+          "CMQ": -0.00388,
+          "ED": 1.912394
+        },
+        "without-operations": {
+          "MS_Num": 7.8,
+          "IFN": 5.17314,
+          "CHD": 0.11565,
+          "Instability": 0.227398,
+          "UCM": 0.1255,
+          "CMQ": 0.0393,
+          "ED": 1.84799
+        },
+        "without-actors": {
+          "MS_Num": 2.9,
+          "IFN": 4.92917,
+          "CHD": 0.34914,
+          "Instability": 0.46256,
+          "UCM": 0.1191,
+          "CMQ": 0.02512,
+          "ED": 1.412583
+        }
+      },
+      "edRanking": [
+        "full",
+        "without-actors",
+        "without-operations",
+        "without-usecases",
+        "without-entities"
+      ]
+    },
+    "Loan": {
+      "fullRunFiles": [
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-101.json",
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-103.json",
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-107.json",
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-109.json",
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-113.json",
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-127.json",
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-131.json",
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-137.json",
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-139.json",
+        "完整方法实验输出文件/loan/experiment/Loan/online-jev/guidance-jev/run-jev-149.json"
+      ],
+      "ablationDirectory": "四层模型消融实验/loan1",
+      "runsPerArm": 10,
+      "armMeans": {
+        "full": {
+          "MS_Num": 6.4,
+          "IFN": 3.56204,
+          "CHD": 0.44044,
+          "Instability": 0.466446,
+          "UCM": 0.41246,
+          "CMQ": 0.76947,
+          "ED": 0.257339
+        },
+        "without-usecases": {
+          "MS_Num": 7.9,
+          "IFN": 3.61012,
+          "CHD": 0.23855,
+          "Instability": 0.330791,
+          "UCM": -0.07356,
+          "CMQ": 0.9251,
+          "ED": 1.737341
+        },
+        "without-entities": {
+          "MS_Num": 5,
+          "IFN": 4.38,
+          "CHD": 0.4874,
+          "Instability": 0.33219,
+          "UCM": 0.3564,
+          "CMQ": -0.08004,
+          "ED": 1.729964
+        },
+        "without-operations": {
+          "MS_Num": 8,
+          "IFN": 3.48948,
+          "CHD": 0.30276,
+          "Instability": 0.348476,
+          "UCM": 0.356,
+          "CMQ": 0.54426,
+          "ED": 1.209892
+        },
+        "without-actors": {
+          "MS_Num": 6.1,
+          "IFN": 3.68786,
+          "CHD": 0.43677,
+          "Instability": 0.430938,
+          "UCM": 0.31866,
+          "CMQ": 0.48253,
+          "ED": 0.625022
+        }
+      },
+      "edRanking": [
+        "full",
+        "without-actors",
+        "without-operations",
+        "without-entities",
+        "without-usecases"
+      ]
+    },
+    "Trainticket": {
+      "fullRunFiles": [
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-101.json",
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-103.json",
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-107.json",
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-109.json",
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-113.json",
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-127.json",
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-131.json",
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-137.json",
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-139.json",
+        "完整方法实验输出文件/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-149.json"
+      ],
+      "ablationDirectory": "四层模型消融实验/trainticket",
+      "runsPerArm": 10,
+      "armMeans": {
+        "full": {
+          "MS_Num": 18.7,
+          "IFN": 5.35973,
+          "CHD": 0.07699,
+          "Instability": 0.421208,
+          "UCM": 0.09281,
+          "CMQ": 0.05169,
+          "ED": 0.951437
+        },
+        "without-usecases": {
+          "MS_Num": 21.4,
+          "IFN": 4.92215,
+          "CHD": 0.01337,
+          "Instability": 0.359456,
+          "UCM": 0.00597,
+          "CMQ": 0.06991,
+          "ED": 1.740947
+        },
+        "without-entities": {
+          "MS_Num": 13.3,
+          "IFN": 4.05928,
+          "CHD": 0.04185,
+          "Instability": 0.547528,
+          "UCM": 0.10315,
+          "CMQ": 0.01211,
+          "ED": 1.142402
+        },
+        "without-operations": {
+          "MS_Num": 21.5,
+          "IFN": 5.03863,
+          "CHD": 0.02413,
+          "Instability": 0.343523,
+          "UCM": 0.05805,
+          "CMQ": 0.05193,
+          "ED": 1.495212
+        },
+        "without-actors": {
+          "MS_Num": 16.8,
+          "IFN": 6.08744,
+          "CHD": 0.07383,
+          "Instability": 0.392263,
+          "UCM": 0.04743,
+          "CMQ": 0.03172,
+          "ED": 1.532
+        }
+      },
+      "edRanking": [
+        "full",
+        "without-entities",
+        "without-operations",
+        "without-actors",
+        "without-usecases"
+      ]
+    },
+    "PiggyMetrics": {
+      "fullRunFiles": [
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-101.json",
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-103.json",
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-107.json",
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-109.json",
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-113.json",
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-127.json",
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-131.json",
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-137.json",
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-139.json",
+        "完整方法实验输出文件/piggy/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-149.json"
+      ],
+      "ablationDirectory": "四层模型消融实验/piggyMetrics",
+      "runsPerArm": 10,
+      "armMeans": {
+        "full": {
+          "MS_Num": 3.6,
+          "IFN": 3.54167,
+          "CHD": 0.38109,
+          "Instability": 0.579476,
+          "UCM": 0.39148,
+          "CMQ": 0.17784,
+          "ED": 0.13986
+        },
+        "without-usecases": {
+          "MS_Num": 5.7,
+          "IFN": 6.17666,
+          "CHD": 0.27901,
+          "Instability": 0.438442,
+          "UCM": -0.05776,
+          "CMQ": 0.14597,
+          "ED": 1.839658
+        },
+        "without-entities": {
+          "MS_Num": 3,
+          "IFN": 7.40001,
+          "CHD": 0.2947,
+          "Instability": 0.428882,
+          "UCM": 0.452,
+          "CMQ": 0.01049,
+          "ED": 1.915605
+        },
+        "without-operations": {
+          "MS_Num": 4.2,
+          "IFN": 7.49334,
+          "CHD": 0.30819,
+          "Instability": 0.435983,
+          "UCM": 0.39417,
+          "CMQ": 0.1912,
+          "ED": 1.5591
+        },
+        "without-actors": {
+          "MS_Num": 3.7,
+          "IFN": 4.15834,
+          "CHD": 0.37654,
+          "Instability": 0.546913,
+          "UCM": 0.37587,
+          "CMQ": 0.16084,
+          "ED": 0.351602
+        }
+      },
+      "edRanking": [
+        "full",
+        "without-actors",
+        "without-operations",
+        "without-usecases",
+        "without-entities"
+      ]
+    },
+    "Spring": {
+      "fullRunFiles": [
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-101.json",
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-103.json",
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-107.json",
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-109.json",
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-113.json",
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-127.json",
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-131.json",
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-137.json",
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-139.json",
+        "完整方法实验输出文件/spring/round/partitions/seeds/seed-149.json"
+      ],
+      "ablationDirectory": "四层模型消融实验/Spring",
+      "runsPerArm": 10,
+      "armMeans": {
+        "full": {
+          "MS_Num": 31.4,
+          "IFN": 2.14791,
+          "CHD": 0.28891,
+          "Instability": 0.803216,
+          "UCM": 0.24705,
+          "CMQ": 0.14369,
+          "ED": 0.834736
+        },
+        "without-usecases": {
+          "MS_Num": 1,
+          "IFN": 0.0,
+          "CHD": 0.0222,
+          "Instability": 1.0,
+          "UCM": 0.0293,
+          "CMQ": 0.4003,
+          "ED": 1.414214
+        },
+        "without-entities": {
+          "MS_Num": 25.2,
+          "IFN": 5.03477,
+          "CHD": 0.26987,
+          "Instability": 0.399869,
+          "UCM": 0.08317,
+          "CMQ": -0.01149,
+          "ED": 1.893952
+        },
+        "without-operations": {
+          "MS_Num": 25.1,
+          "IFN": 5.02343,
+          "CHD": 0.30343,
+          "Instability": 0.393092,
+          "UCM": 0.0657,
+          "CMQ": 0.05475,
+          "ED": 1.844772
+        },
+        "without-actors": {
+          "MS_Num": 28.4,
+          "IFN": 4.43269,
+          "CHD": 0.33452,
+          "Instability": 0.411428,
+          "UCM": 0.05337,
+          "CMQ": 0.05075,
+          "ED": 1.796473
+        }
+      },
+      "edRanking": [
+        "full",
+        "without-usecases",
+        "without-actors",
+        "without-operations",
+        "without-entities"
+      ]
+    },
+    "java-online-taxi": {
+      "fullRunFiles": [
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-101.json",
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-103.json",
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-107.json",
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-109.json",
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-113.json",
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-127.json",
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-131.json",
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-137.json",
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-139.json",
+        "完整方法实验输出文件/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-149.json"
+      ],
+      "ablationDirectory": "四层模型消融实验/java-online-taxi",
+      "runsPerArm": 10,
+      "armMeans": {
+        "full": {
+          "MS_Num": 13.3,
+          "IFN": 1.39929,
+          "CHD": 0.24837,
+          "Instability": 0.470454,
+          "UCM": 0.18578,
+          "CMQ": 0.19738,
+          "ED": 0.216383
+        },
+        "without-usecases": {
+          "MS_Num": 13.6,
+          "IFN": 1.8563,
+          "CHD": 0.09843,
+          "Instability": 0.43045,
+          "UCM": 0.00803,
+          "CMQ": 0.2472,
+          "ED": 1.62895
+        },
+        "without-entities": {
+          "MS_Num": 12.9,
+          "IFN": 1.99797,
+          "CHD": 0.13191,
+          "Instability": 0.320061,
+          "UCM": 0.1291,
+          "CMQ": 0.01696,
+          "ED": 1.924827
+        },
+        "without-operations": {
+          "MS_Num": 14,
+          "IFN": 1.90692,
+          "CHD": 0.1267,
+          "Instability": 0.343972,
+          "UCM": 0.11445,
+          "CMQ": 0.11262,
+          "ED": 1.608546
+        },
+        "without-actors": {
+          "MS_Num": 11.7,
+          "IFN": 1.73022,
+          "CHD": 0.18218,
+          "Instability": 0.46431,
+          "UCM": 0.0859,
+          "CMQ": 0.17628,
+          "ED": 0.955362
+        }
+      },
+      "edRanking": [
+        "full",
+        "without-actors",
+        "without-operations",
+        "without-usecases",
+        "without-entities"
+      ]
+    },
+    "light-reading": {
+      "fullRunFiles": [
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-101.json",
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-103.json",
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-107.json",
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-109.json",
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-113.json",
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-127.json",
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-131.json",
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-137.json",
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-139.json",
+        "完整方法实验输出文件/light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-149.json"
+      ],
+      "ablationDirectory": "四层模型消融实验/light-reading",
+      "runsPerArm": 10,
+      "armMeans": {
+        "full": {
+          "MS_Num": 8,
+          "IFN": 2.68242,
+          "CHD": 0.28137,
+          "Instability": 0.483956,
+          "UCM": 0.25147,
+          "CMQ": 0.24254,
+          "ED": 1.004723
+        },
+        "without-usecases": {
+          "MS_Num": 1,
+          "IFN": 0.0,
+          "CHD": 0.1294,
+          "Instability": 1.0,
+          "UCM": 0.19,
+          "CMQ": 0.2709,
+          "ED": 1.142641
+        },
+        "without-entities": {
+          "MS_Num": 3,
+          "IFN": 5.46668,
+          "CHD": 0.2024,
+          "Instability": 0.460437,
+          "UCM": 0.2052,
+          "CMQ": -0.00325,
+          "ED": 1.808828
+        },
+        "without-operations": {
+          "MS_Num": 6.4,
+          "IFN": 4.02404,
+          "CHD": 0.25351,
+          "Instability": 0.407275,
+          "UCM": 0.14028,
+          "CMQ": 0.21569,
+          "ED": 1.617409
+        },
+        "without-actors": {
+          "MS_Num": 7.8,
+          "IFN": 3.06909,
+          "CHD": 0.2764,
+          "Instability": 0.426592,
+          "UCM": 0.18462,
+          "CMQ": 0.14721,
+          "ED": 1.348025
+        }
+      },
+      "edRanking": [
+        "full",
+        "without-usecases",
+        "without-actors",
+        "without-operations",
+        "without-entities"
+      ]
+    }
+  }
+}

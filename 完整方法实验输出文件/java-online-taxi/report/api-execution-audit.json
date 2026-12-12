@@ -1,0 +1,29 @@
+{
+  "case": "java-online-taxi",
+  "batchId": "two-case-rerun-20261203-221815",
+  "calls": {
+    "generator": {
+      "success": 462,
+      "records": 532,
+      "failed": 70
+    },
+    "selection": {
+      "success": 49,
+      "records": 49,
+      "failed": 0
+    }
+  },
+  "onlineControl": {
+    "requestCount": 190,
+    "fallbackCount": 0
+  },
+  "windows": 190,
+  "selected": 19,
+  "retained": 19,
+  "failures": {
+    "generator: None ExecutionException: java.net.SocketTimeoutException: Read timed out": 2,
+    "generator: 200 IOException: invalid completion content": 46,
+    "generator: None TimeoutException: null": 5,
+    "generator: 429 IOException: HTTP 429": 17
+  }
+}

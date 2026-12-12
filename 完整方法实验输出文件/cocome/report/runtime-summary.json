@@ -1,0 +1,23 @@
+{
+  "status": "verified",
+  "totals": {
+    "windows": 190,
+    "attemptedWindows": 190,
+    "eligibleWindows": 21,
+    "injectedWindows": 6,
+    "retainedWindows": 5,
+    "injectedCandidates": 8,
+    "retainedCandidates": 6,
+    "generatorRequests": 538,
+    "generatorSuccess": 455,
+    "selectionRequests": 23,
+    "selectionSuccess": 23,
+    "generationFailedWindows": 83,
+    "noEligibleWindows": 89,
+    "hvIncreases": 1258,
+    "hvDecreases": 742,
+    "generations": 2000,
+    "seeds": 10
+  },
+  "caveat": "Ordered coverage accounting is not an independent causal treatment effect. Raw audits retained; parent reconstruction by exact multiset subtraction."
+}

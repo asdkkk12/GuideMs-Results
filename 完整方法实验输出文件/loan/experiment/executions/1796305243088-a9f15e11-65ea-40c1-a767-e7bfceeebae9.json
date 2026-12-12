@@ -1,0 +1,21 @@
+{
+	"command":"run",
+	"profile":"formal",
+	"binding":"2a7d03af9c13e9eaf2577a9ee75ea82ac80cd7c0b8e489ad5fb541c6f4bfa592",
+	"systems":[
+		{
+			"system":"Loan",
+			"status":"success",
+			"elapsedMillis":579582.758625
+		}
+	],
+	"events":[
+		{
+			"stage":"run",
+			"system":"Loan",
+			"status":"success",
+			"elapsedMillis":579578.61775
+		}
+	],
+	"endToEndMillis":579582.779
+}

@@ -1,0 +1,102 @@
+PartitionConfig initialized with alpha=5.0, beta=1.0, gamma=3.0, beta_struct=1.0, beta_sem=2.0, beta_fused=1.0, size_lower=[5, 5, 5, 5], size_upper=[50, 50, 50, 50], pair_threshold=0.95, time_limit_sec=180.0, max_iterations=1.0, num_cpu=4.0, enable_agent_optimization=False
+Warning: SKIP_MODEL_TRAINING= is invalid, using default False
+training forward 20/40
+training forward 40/40
+✓ Best model saved: /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/light-reading/unified-comparison/work/data/inputs/light-reading/model/structural_encoder.pt  | best_loss=3.989972
+
+[FullEncoder] Structural pre-trained model detected: /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/light-reading/unified-comparison/work/data/inputs/light-reading/model/structural_encoder.pt
+✓ Loaded pretrained structural encoder: /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/light-reading/unified-comparison/work/data/inputs/light-reading/model/structural_encoder.pt
+✓ Structural encoder initialized with structural_best.pt
+
+[FullEncoder] Parameter statistics:
+  - Total parameters: 573,080,187
+  - Trainable parameters: 2,890,753 (fusion module only)
+  - Frozen parameters: 570,189,434 (structural + semantic encoders)
+training forward 1/5
+training forward 2/5
+training forward 3/5
+training forward 4/5
+training forward 5/5
+✓ Best full encoder model saved: /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/light-reading/unified-comparison/work/data/inputs/light-reading/model/full_encoder.pt  | best_loss=4.292635
+
+================================================================================
+[Debug 1] Fused vector similarity statistics grouped by graph structure distance:
+================================================================================
+  Directly connected (1-hop):
+    Node pairs: 208
+    Mean similarity: 0.784098
+    Variance: 0.009749
+    Std dev: 0.098737
+
+  Two-hop connected:
+    Node pairs: 1064
+    Mean similarity: 0.750505
+    Variance: 0.008039
+    Std dev: 0.089660
+
+  Others (3+ hops or disconnected):
+    Node pairs: 6984
+    Mean similarity: 0.712820
+    Variance: 0.005260
+    Std dev: 0.072526
+
+================================================================================
+[Debug 2] Fused vector similarity statistics grouped by semantic similarity:
+================================================================================
+  Semantic similarity >= 0.7:
+    Node pairs: 4988
+    Fused vector mean similarity: 0.765332
+    Variance: 0.003099
+    Std dev: 0.055670
+
+  Semantic similarity [0.5, 0.7):
+    Node pairs: 3262
+    Fused vector mean similarity: 0.649741
+    Variance: 0.002277
+    Std dev: 0.047719
+
+  Semantic similarity [0.3, 0.5):
+    Node pairs: 6
+    Fused vector mean similarity: 0.504776
+    Variance: 0.000828
+    Std dev: 0.028781
+
+  Semantic similarity < 0.3:
+    Node pairs: 0
+    Fused vector mean similarity: 0.000000
+    Variance: 0.000000
+    Std dev: 0.000000
+
+================================================================================
+Starting iterative optimization: max_iterations=1, enable_agent_optimization=False
+
+============================================================
+Iteration 1/1
+============================================================
+[Iteration 1] Executing constraint solving...
+Sparsification threshold: 0.95
+Sparsification: total pairs 8256 -> kept 413, compression ratio 5.00% (quantile threshold=0.95)
+
+[Debug] Objective function components (approximate calculation based on assignments)
+------------------------------------------------------------
+  Number of nodes N     : 129
+  alpha (structural cohesion weight): 5.0
+  beta  (semantic cohesion weight)  : 1.0
+  gamma (cross-service penalty weight): 3.0
+------------------------------------------------------------
+  Structural cohesion raw     : 89.875000
+  Structural cohesion weighted: 449.374999
+  Semantic cohesion raw       : 2275.234460
+  Semantic cohesion weighted  : 2275.234460
+  Cross-service penalty raw   : 26.600000
+  Cross-service penalty weighted: -79.800001
+------------------------------------------------------------
+  Approximate total objective (weighted sum): 2644.809458
+
+[Iteration 1] Constraint solving completed
+  - Objective value: 659.9730
+  - Solver status: FEASIBLE
+[Iteration 1] Result saved to /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/light-reading/unified-comparison/work/results/splits/light-reading/microweaver/result_iter_1.json
+
+Optimization completed (iteration 1/1)
+{"seed": 43, "service_count": 4, "structural_epochs": 40, "fusion_epochs": 5, "agent": false, "dynamic": false, "device": "cpu", "precision": "FP32", "input_classes": 129, "description": "existing JavaDoc; no LLM-generated descriptions", "status": "success", "qualified_names": true, "app": "light-reading", "min_size": 5, "max_size": 50, "time_limit_sec": 180, "class_info": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/light-reading/class-info.json", "reused_weights": false, "checkpoint": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/light-reading/unified-comparison/work/data/inputs/light-reading/model/full_encoder.pt", "solver_random_seed": 43, "solver_workers": 4, "solver_deterministic": false, "python_hash_seed": "43", "solver_status": "FEASIBLE", "objective": 659.973, "service_sizes": {"0": 17, "1": 50, "2": 46, "3": 16}}

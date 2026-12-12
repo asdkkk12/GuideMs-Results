@@ -1,0 +1,21 @@
+{
+	"command":"run",
+	"profile":"formal",
+	"binding":"f208f0831bbb8248b12d372bf6a2cf6634d0dae72b152dfa5d26179f75bd54c0",
+	"systems":[
+		{
+			"system":"LightReading",
+			"status":"success",
+			"elapsedMillis":522471.069292
+		}
+	],
+	"events":[
+		{
+			"stage":"run",
+			"system":"LightReading",
+			"status":"success",
+			"elapsedMillis":522468.620542
+		}
+	],
+	"endToEndMillis":522471.082541
+}

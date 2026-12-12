@@ -1,0 +1,639 @@
+{
+  "version": "partition-aware-ucm-v1",
+  "updated_at": "2026-12-03T11:09:53.035707+08:00",
+  "definition": "mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE within services) - mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE across services); distinct unordered pairs; empty pair-set mean=0",
+  "model": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/trainticket/input/trainticket.remodel",
+  "model_sha256": "50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3",
+  "changes": {
+    "protocol/compute_airms_metrics.py": {
+      "previous_sha256": "5229d037fb563b0f20205c79c14d1c34c9d1862a2db91ff05b319e3994f1ac18",
+      "sha256": "3e7bdf2c8bba9f6ea45b01d64b10f785ddfa1f85b952b2372d37dbd1c5b06dc7"
+    },
+    "protocol/ucm_metrics.py": {
+      "previous_sha256": null,
+      "sha256": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f"
+    },
+    "microminer/metrics.json": {
+      "previous_sha256": "49109c3d56abe8d068f457e35971b0a2507a477ab7525b707a350c3005b81fe3",
+      "sha256": "49109c3d56abe8d068f457e35971b0a2507a477ab7525b707a350c3005b81fe3",
+      "superseded_corrected_sha256": "94f05326273d3f4e91e751018cfb6ff28f10e9bd21493d1960f2e886ce3cecf6",
+      "original_restored": true
+    },
+    "microminer/metrics_direction_adjusted.json": {
+      "previous_sha256": "1cc68abe6570f9de3151d2d41bcc187efb793c1929548d9a61b608c76c9e5365",
+      "sha256": "1cc68abe6570f9de3151d2d41bcc187efb793c1929548d9a61b608c76c9e5365",
+      "superseded_corrected_sha256": "80328fa61c12bf56d3bcf4f534a9822cf74c0dd695a8fa903ed937b6a1aa83dc",
+      "original_restored": true
+    },
+    "monoembed/metrics.json": {
+      "previous_sha256": "b7f9305e1c15c543ee662f64fee2cb2c19200eb44c68fdfd92787f402e326f6d",
+      "sha256": "b7f9305e1c15c543ee662f64fee2cb2c19200eb44c68fdfd92787f402e326f6d",
+      "superseded_corrected_sha256": "44bc99ba8b32f43b27bf803afce967ff126bb290db0f41ee3849f931b0488ca0",
+      "original_restored": true
+    },
+    "monoembed/metrics_direction_adjusted.json": {
+      "previous_sha256": "61e01d3403a21adce6e49c4de3c17ab2c40e0516af95c7e6e8fd1f2ff1cdf7a0",
+      "sha256": "61e01d3403a21adce6e49c4de3c17ab2c40e0516af95c7e6e8fd1f2ff1cdf7a0",
+      "superseded_corrected_sha256": "86d75236fe245618efc680c0f3b4c3af49ac6614756988f91714a86e876ea92b",
+      "original_restored": true
+    },
+    "servicecutter/metrics.json": {
+      "previous_sha256": "7d64139f2abfcf5da96c812caa644899858db3629506fa453a39bdfd8e2f72ea",
+      "sha256": "7d64139f2abfcf5da96c812caa644899858db3629506fa453a39bdfd8e2f72ea",
+      "superseded_corrected_sha256": "70af8adb8ee813c37299130f087471284a881ade80f90096f9848af5e90f8964",
+      "original_restored": true
+    },
+    "servicecutter/metrics_direction_adjusted.json": {
+      "previous_sha256": "6742b78ea97a375a3b3d3feacd41d75be8013f0a590d6e93dd40816ba07e0128",
+      "sha256": "6742b78ea97a375a3b3d3feacd41d75be8013f0a590d6e93dd40816ba07e0128",
+      "superseded_corrected_sha256": "b4e33da89e437eb304b2946be2f49106532a917d5846b8545a92071519278b57",
+      "original_restored": true
+    },
+    "manifest.json": {
+      "previous_sha256": "4c2d7faa44eed3ca79de152d3fb2303693fc97e3d295c5a014d120555d8cbf64",
+      "sha256": "2885973c5978e49f8d6da052334bb4caa519a799616f70593f8fceeef6205fb5"
+    },
+    "validation.json": {
+      "previous_sha256": "f6d2280a82c3e670e16f7e4292f02de2123ab86df80f53c126da30038ae8f278",
+      "sha256": "2baa3458612d525ccd2d13603fae4a46266209fe099ce846468a8139347c1dd4"
+    }
+  },
+  "results": [
+    {
+      "case": "trainticket",
+      "method": "microminer",
+      "previous_UCM": 0.07304151793467566,
+      "UCM": 0.07304151793467566,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 15,
+      "total_use_cases": 50,
+      "issues": {
+        "manageContacts": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageStation": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageTrain": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageConfig": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "managePrice": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageOrder": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "executeOrder": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageRoute": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageTravel": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageUser": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageAssurance": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "queryForTravel": [
+          {
+            "missing_operation_access": [
+              "QueryForTravelService::queryStation",
+              "QueryForTravelService::queryTrain",
+              "QueryForTravelService::queryRoute",
+              "QueryForTravelService::showPrice"
+            ]
+          }
+        ],
+        "cancelTicket": [
+          {
+            "missing_operation_access": [
+              "CancelTicketService::queryOrder",
+              "CancelTicketService::modifyOrder",
+              "CancelTicketService::caculate",
+              "CancelTicketService::drawback",
+              "CancelTicketService::queryUser",
+              "CancelTicketService::sendNotification"
+            ]
+          }
+        ],
+        "manageConsignPrice": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageConsign": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageFoodDelivery": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "updateTripId": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "updateSeatNo": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "updateDeliveryTime": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageFood": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "pay": [
+          {
+            "missing_operation_access": [
+              "PayService::queryOder",
+              "PayService::queryAccout",
+              "PayService::sendEmial"
+            ]
+          }
+        ],
+        "addMoney": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageAccout": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "createAccout": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "managePayment": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "preserve": [
+          {
+            "missing_operation_access": [
+              "PreserveService::checkSecurity",
+              "PreserveService::queryContacts",
+              "PreserveService::queryTravels",
+              "PreserveService::queryTravelInfo",
+              "PreserveService::createNewOrder",
+              "PreserveService::buyAssurance",
+              "PreserveService::addFoodOrder",
+              "PreserveService::addConsign"
+            ]
+          }
+        ],
+        "rebook": [
+          {
+            "missing_operation_access": [
+              "RebookService::getOrder",
+              "RebookService::getTrip",
+              "RebookService::modifyNewOder",
+              "RebookService::setNewRoute",
+              "RebookService::setNewTrain",
+              "RebookService::setNewSeat"
+            ]
+          }
+        ],
+        "getMinStopStations": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageSeat": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageSecurityConfig": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getFoodStores": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getTrainFood": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getByCheapestTravel": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getByQuickestTravel": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageWaitListOrders": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    },
+    {
+      "case": "trainticket",
+      "method": "monoembed",
+      "previous_UCM": 0.07304151793467566,
+      "UCM": 0.07304151793467566,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 15,
+      "total_use_cases": 50,
+      "issues": {
+        "manageContacts": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageStation": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageTrain": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageConfig": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "managePrice": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageOrder": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "executeOrder": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageRoute": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageTravel": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageUser": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageAssurance": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "queryForTravel": [
+          {
+            "missing_operation_access": [
+              "QueryForTravelService::queryStation",
+              "QueryForTravelService::queryTrain",
+              "QueryForTravelService::queryRoute",
+              "QueryForTravelService::showPrice"
+            ]
+          }
+        ],
+        "cancelTicket": [
+          {
+            "missing_operation_access": [
+              "CancelTicketService::queryOrder",
+              "CancelTicketService::modifyOrder",
+              "CancelTicketService::caculate",
+              "CancelTicketService::drawback",
+              "CancelTicketService::queryUser",
+              "CancelTicketService::sendNotification"
+            ]
+          }
+        ],
+        "manageConsignPrice": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageConsign": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageFoodDelivery": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "updateTripId": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "updateSeatNo": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "updateDeliveryTime": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageFood": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "pay": [
+          {
+            "missing_operation_access": [
+              "PayService::queryOder",
+              "PayService::queryAccout",
+              "PayService::sendEmial"
+            ]
+          }
+        ],
+        "addMoney": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageAccout": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "createAccout": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "managePayment": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "preserve": [
+          {
+            "missing_operation_access": [
+              "PreserveService::checkSecurity",
+              "PreserveService::queryContacts",
+              "PreserveService::queryTravels",
+              "PreserveService::queryTravelInfo",
+              "PreserveService::createNewOrder",
+              "PreserveService::buyAssurance",
+              "PreserveService::addFoodOrder",
+              "PreserveService::addConsign"
+            ]
+          }
+        ],
+        "rebook": [
+          {
+            "missing_operation_access": [
+              "RebookService::getOrder",
+              "RebookService::getTrip",
+              "RebookService::modifyNewOder",
+              "RebookService::setNewRoute",
+              "RebookService::setNewTrain",
+              "RebookService::setNewSeat"
+            ]
+          }
+        ],
+        "getMinStopStations": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageSeat": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageSecurityConfig": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getFoodStores": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getTrainFood": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getByCheapestTravel": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getByQuickestTravel": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageWaitListOrders": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    },
+    {
+      "case": "trainticket",
+      "method": "servicecutter",
+      "previous_UCM": 0.07304151793467566,
+      "UCM": 0.07304151793467566,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 15,
+      "total_use_cases": 50,
+      "issues": {
+        "manageContacts": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageStation": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageTrain": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageConfig": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "managePrice": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageOrder": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "executeOrder": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageRoute": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageTravel": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageUser": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageAssurance": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "queryForTravel": [
+          {
+            "missing_operation_access": [
+              "QueryForTravelService::queryStation",
+              "QueryForTravelService::queryTrain",
+              "QueryForTravelService::queryRoute",
+              "QueryForTravelService::showPrice"
+            ]
+          }
+        ],
+        "cancelTicket": [
+          {
+            "missing_operation_access": [
+              "CancelTicketService::queryOrder",
+              "CancelTicketService::modifyOrder",
+              "CancelTicketService::caculate",
+              "CancelTicketService::drawback",
+              "CancelTicketService::queryUser",
+              "CancelTicketService::sendNotification"
+            ]
+          }
+        ],
+        "manageConsignPrice": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageConsign": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageFoodDelivery": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "updateTripId": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "updateSeatNo": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "updateDeliveryTime": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageFood": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "pay": [
+          {
+            "missing_operation_access": [
+              "PayService::queryOder",
+              "PayService::queryAccout",
+              "PayService::sendEmial"
+            ]
+          }
+        ],
+        "addMoney": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageAccout": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "createAccout": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "managePayment": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "preserve": [
+          {
+            "missing_operation_access": [
+              "PreserveService::checkSecurity",
+              "PreserveService::queryContacts",
+              "PreserveService::queryTravels",
+              "PreserveService::queryTravelInfo",
+              "PreserveService::createNewOrder",
+              "PreserveService::buyAssurance",
+              "PreserveService::addFoodOrder",
+              "PreserveService::addConsign"
+            ]
+          }
+        ],
+        "rebook": [
+          {
+            "missing_operation_access": [
+              "RebookService::getOrder",
+              "RebookService::getTrip",
+              "RebookService::modifyNewOder",
+              "RebookService::setNewRoute",
+              "RebookService::setNewTrain",
+              "RebookService::setNewSeat"
+            ]
+          }
+        ],
+        "getMinStopStations": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageSeat": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageSecurityConfig": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getFoodStores": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getTrainFood": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getByCheapestTravel": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "getByQuickestTravel": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ],
+        "manageWaitListOrders": [
+          "missing_source_binding",
+          "missing_uc_owner"
+        ]
+      },
+      "diagnostic_corrected_UCM": null,
+      "diagnostic_status": "not_computable"
+    }
+  ],
+  "scope": "Corrected evaluator retained; all current baseline metrics restored byte-for-byte to the original experiment. No changes to UnifyMS, decompositions or Markdown.",
+  "no_api_calls": true,
+  "no_decomposition_changes": true,
+  "active_result_policy": "original_experiment_values_preserved",
+  "original_results_restored_at": "2026-12-03T11:17:31.147649+08:00",
+  "recomputed_results_role": "historical_diagnostic_only_not_active_results"
+}

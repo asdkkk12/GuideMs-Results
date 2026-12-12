@@ -1,0 +1,30 @@
+{
+	"version":"nominal-10gen-llm-consistency-batch-v1",
+	"mode":"jev",
+	"contextHash":"3703be0bc22d066980e4e31d90a51ffe7247bcacbd00123dd8b93df6d899c9e5",
+	"windowCount":19,
+	"candidateEvaluations":74,
+	"guidanceMillis":550113.95425,
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/light-reading/experiment/LightReading/online-jev/guidance-jev/trials/e3c3dbfddbcbc628f4d96f7a0004439867db6ee0ee54509c56e49e7e45e4eb38/guidance",
+	"llm":{
+		"requestCount":62,
+		"failureCount":7,
+		"localBudgetRejectedCount":0,
+		"knownTokens":363276,
+		"usageComplete":false,
+		"responseMillis":547947.713043,
+		"totalTokens":null
+	},
+	"jev":{
+		"requestCount":4,
+		"failureCount":0,
+		"localBudgetRejectedCount":0,
+		"knownTokens":0,
+		"usageComplete":false,
+		"responseMillis":1913.579917,
+		"totalTokens":null
+	},
+	"selectedCount":3,
+	"retainedCount":3,
+	"retentionRate":1.0
+}

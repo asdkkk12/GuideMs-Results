@@ -1,0 +1,31 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"702bac8587f29e7af1f50f555b14f7fee9973b1fe957f634773055788415af3c",
+	"systems":[
+		{
+			"system":"Trainticket",
+			"status":"success",
+			"elapsedMillis":114.570834
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"Trainticket",
+			"status":"success",
+			"elapsedMillis":112.460083
+		},
+		{
+			"stage":"reuse-selection",
+			"selector":"numeric",
+			"file":"/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/trainticket-four-arm-20261127/experiment/Trainticket/selection-numeric.json"
+		},
+		{
+			"stage":"reuse-selection",
+			"selector":"jev",
+			"file":"/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/trainticket-four-arm-20261127/experiment/Trainticket/selection-jev.json"
+		}
+	],
+	"endToEndMillis":114.584084
+}

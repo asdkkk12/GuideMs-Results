@@ -1,0 +1,40 @@
+{
+  "0": [
+    "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl",
+    "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookChapter",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexPageConfig"
+  ],
+  "1": [
+    "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserBookshelf",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserLikeSee"
+  ],
+  "2": [
+    "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book"
+  ],
+  "3": [
+    "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookServiceImpl",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.DataDictionary",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.BookCenterServiceImpl"
+  ],
+  "4": [
+    "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.DataDictionaryServiceImpl",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.User",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.SearchServiceImpl"
+  ],
+  "5": [
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookAuthor",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBanner",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBannerItem",
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklistItem",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBannerServiceImpl"
+  ],
+  "6": [
+    "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklist",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl",
+    "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexPageConfigServiceImpl"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+	"command":"calibrate",
+	"profile":"formal",
+	"binding":"7e101ec7fa20dd261fcdb4ad38156884e8b06c991b14f50439adec64dcab1281",
+	"systems":[
+		{
+			"system":"Loan",
+			"status":"success",
+			"elapsedMillis":7774.372542
+		}
+	],
+	"events":[
+		{
+			"stage":"calibrate",
+			"system":"Loan",
+			"status":"success",
+			"elapsedMillis":7772.74625
+		}
+	],
+	"endToEndMillis":7774.38475
+}

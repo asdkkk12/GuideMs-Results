@@ -1,0 +1,648 @@
+{
+  "id": "127",
+  "seed": 127,
+  "variant": "127",
+  "solution": {
+    "chromosome": [
+      0,
+      1,
+      2,
+      0,
+      3,
+      4,
+      1,
+      2,
+      2,
+      2,
+      5,
+      1,
+      1,
+      6,
+      7,
+      8,
+      9,
+      6,
+      9,
+      3,
+      9,
+      10,
+      9,
+      11,
+      7,
+      3,
+      12,
+      13,
+      14,
+      15,
+      5,
+      16,
+      16,
+      16,
+      16,
+      16,
+      0,
+      3,
+      17,
+      18,
+      3,
+      16,
+      19,
+      0,
+      20,
+      5,
+      5,
+      21,
+      21,
+      0,
+      20,
+      11,
+      22,
+      23,
+      1,
+      22,
+      12,
+      24,
+      25,
+      25,
+      22,
+      22,
+      21,
+      26,
+      27,
+      28,
+      0,
+      2,
+      15,
+      2,
+      18,
+      14,
+      25,
+      4,
+      2,
+      7,
+      21,
+      1,
+      25,
+      15,
+      12,
+      2,
+      22,
+      6,
+      12,
+      8,
+      6,
+      5,
+      3,
+      23,
+      16,
+      5,
+      9,
+      3,
+      8,
+      10,
+      7,
+      13,
+      28,
+      2,
+      12,
+      28,
+      1,
+      28,
+      17,
+      12,
+      11,
+      11,
+      18,
+      20,
+      20,
+      27,
+      1,
+      21,
+      19,
+      0,
+      20,
+      11,
+      24,
+      25,
+      22,
+      12,
+      27,
+      26
+    ],
+    "metrics": [
+      2.3448,
+      0.262,
+      0.1443,
+      0.7911,
+      0.2421
+    ],
+    "objectives": [
+      -2.3448,
+      0.262,
+      0.1443,
+      0.7911,
+      0.2421
+    ],
+    "serviceCount": 29,
+    "services": [
+      {
+        "id": 0,
+        "useCases": [
+          "ShopActivityShopActivityApiActivityServiceImpl",
+          "ShopActivityShopActivityApiAssembleServiceRuleImpl",
+          "ShopManageSystemConfigServiceImpl",
+          "ShopPlatformShopPlatformApiSystemConfigDetailServiceImpl",
+          "ShopPlatformShopPlatformApiSystemConfigServiceImpl"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiActivity",
+          "ShopPlatformShopPlatformApiSystemConfigDetail"
+        ],
+        "requiredEntityInterfaces": [
+          "ShopActivityShopActivityApiAssembleActivityRule",
+          "ShopPlatformShopPlatformApiSystemConfig"
+        ],
+        "providedEntityInterfaces": [
+          "ShopActivityShopActivityApiActivity",
+          "ShopPlatformShopPlatformApiSystemConfigDetail"
+        ]
+      },
+      {
+        "id": 1,
+        "useCases": [
+          "ShopActivityShopActivityApiAppDiscountCouponServiceImpl",
+          "ShopActivityShopActivityApiDiscountCouponServiceImpl",
+          "ShopCartShopCartApiCartServiceImpl",
+          "ShopCartShopCartApiOrderCartServiceImpl",
+          "ShopSettlementShopSettlementApiSettlementOrderServiceImpl"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiIntegralLog",
+          "ShopOrderShopOrderApiOrderEvaluate",
+          "ShopPlatformShopPlatformApiForm"
+        ],
+        "requiredEntityInterfaces": [
+          "ShopActivityShopActivityApiDiscountCoupon",
+          "ShopActivityShopActivityApiDiscountCouponTemplate",
+          "ShopCartShopCartApiGoodsCart",
+          "ShopCartShopCartApiOrderCart",
+          "ShopOrderShopOrderApiOrderTrade",
+          "ShopUserShopUserApiAddress"
+        ],
+        "providedEntityInterfaces": [
+          "ShopPlatformShopPlatformApiForm"
+        ]
+      },
+      {
+        "id": 2,
+        "useCases": [
+          "ShopActivityShopActivityApiAssembleServiceImpl",
+          "ShopActivityShopActivityApiExchangeActivityHistoryServiceImpl",
+          "ShopActivityShopActivityApiExchangeActivityRuleServiceImpl",
+          "ShopActivityShopActivityApiExchangeServiceImpl"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiAssembleActivityGoods",
+          "ShopActivityShopActivityApiAssembleActivityRecord",
+          "ShopActivityShopActivityApiExchangeActivityGoods",
+          "ShopCartShopCartApiGoodsCart",
+          "ShopManageRoleMenu"
+        ],
+        "requiredEntityInterfaces": [
+          "ShopActivityShopActivityApiActivity",
+          "ShopActivityShopActivityApiAssembleActivityMember",
+          "ShopActivityShopActivityApiExchangeActivityMember",
+          "ShopActivityShopActivityApiExchangeActivityRule"
+        ],
+        "providedEntityInterfaces": [
+          "ShopCartShopCartApiGoodsCart",
+          "ShopManageRoleMenu"
+        ]
+      },
+      {
+        "id": 3,
+        "useCases": [
+          "ShopActivityShopActivityApiBannerServiceImpl",
+          "ShopGoodsShopGoodsApiGoodsClassServiceImpl",
+          "ShopGoodsShopGoodsApiGoodsSpuServiceImpl",
+          "ShopOrderShopOrderApiAppUserOrderServiceImpl",
+          "ShopOrderShopOrderApiUserOrderServiceImpl"
+        ],
+        "entities": [
+          "ShopGoodsShopGoodsApiGoodsClass",
+          "ShopGoodsShopGoodsApiGoodsSpu"
+        ],
+        "requiredEntityInterfaces": [
+          "ShopActivityShopActivityApiBanner",
+          "ShopOrderShopOrderApiUserOrder",
+          "ShopPlatformShopPlatformApiSystemConfigDetail"
+        ],
+        "providedEntityInterfaces": [
+          "ShopGoodsShopGoodsApiGoodsClass",
+          "ShopGoodsShopGoodsApiGoodsSpu"
+        ]
+      },
+      {
+        "id": 4,
+        "useCases": [
+          "ShopActivityShopActivityApiCouponTemplateServiceImpl"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiDiscountCouponTemplate"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopActivityShopActivityApiDiscountCouponTemplate"
+        ]
+      },
+      {
+        "id": 5,
+        "useCases": [
+          "ShopAuthShopAuthServerApiUserServiceImpl",
+          "ShopManageDynamicFormServiceImpl",
+          "ShopPlatformShopPlatformApiFieldServiceImpl",
+          "ShopPlatformShopPlatformApiFormServiceImpl"
+        ],
+        "entities": [
+          "ShopGoodsShopGoodsApiGoodsApprove",
+          "ShopGoodsShopGoodsApiGoodsSkuStock"
+        ],
+        "requiredEntityInterfaces": [
+          "ShopPlatformShopPlatformApiField",
+          "ShopPlatformShopPlatformApiFieldProps",
+          "ShopPlatformShopPlatformApiForm"
+        ],
+        "providedEntityInterfaces": [
+          "ShopGoodsShopGoodsApiGoodsApprove",
+          "ShopGoodsShopGoodsApiGoodsSkuStock"
+        ]
+      },
+      {
+        "id": 6,
+        "useCases": [
+          "ShopElasticsearchShopElasticsearchApiGoodsServiceImpl",
+          "ShopGoodsShopGoodsApiAppGoodsSkuServiceImpl"
+        ],
+        "entities": [
+          "ShopElasticsearchShopElasticsearchApiESGoods",
+          "ShopGoodsShopGoodsApiGoods"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopGoodsShopGoodsApiGoods"
+        ]
+      },
+      {
+        "id": 7,
+        "useCases": [
+          "ShopElasticsearchShopElasticsearchApiSellerOrderServiceImpl",
+          "ShopGoodsShopGoodsApiGoodsSkuTagServiceImpl"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiExchangeActivityMember",
+          "ShopJobShopJobApiJobLog"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopActivityShopActivityApiExchangeActivityMember"
+        ]
+      },
+      {
+        "id": 8,
+        "useCases": [
+          "ShopElasticsearchShopElasticsearchApiUserOrderServiceImpl"
+        ],
+        "entities": [
+          "ShopElasticsearchShopElasticsearchApiESUserOrder",
+          "ShopJobShopJobApiJobGroup"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopJobShopJobApiJobGroup"
+        ]
+      },
+      {
+        "id": 9,
+        "useCases": [
+          "ShopGoodsShopGoodsApiAppClassificationServiceImpl",
+          "ShopGoodsShopGoodsApiGoodsApproveServiceImpl",
+          "ShopGoodsShopGoodsApiGoodsServiceImpl",
+          "ShopGoodsShopGoodsApiGoodsSkuServiceImpl"
+        ],
+        "entities": [
+          "ShopGoodsShopGoodsApiGoodsSkuTag"
+        ],
+        "requiredEntityInterfaces": [
+          "ShopGoodsShopGoodsApiGoods",
+          "ShopGoodsShopGoodsApiGoodsApprove",
+          "ShopGoodsShopGoodsApiGoodsClass",
+          "ShopGoodsShopGoodsApiGoodsSku",
+          "ShopGoodsShopGoodsApiGoodsSkuImage",
+          "ShopGoodsShopGoodsApiGoodsSkuStock",
+          "ShopGoodsShopGoodsApiGoodsSpu"
+        ],
+        "providedEntityInterfaces": []
+      },
+      {
+        "id": 10,
+        "useCases": [
+          "ShopGoodsShopGoodsApiGoodsSkuImageServiceImpl"
+        ],
+        "entities": [
+          "ShopJobShopJobApiJobInfo"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopJobShopJobApiJobInfo"
+        ]
+      },
+      {
+        "id": 11,
+        "useCases": [
+          "ShopGoodsShopGoodsApiGoodsSkuStockServiceImpl",
+          "ShopRiskShopRiskApiWhiteListServiceImpl"
+        ],
+        "entities": [
+          "ShopOrderShopOrderApiSellerOrder",
+          "ShopOrderShopOrderApiUserOrder",
+          "ShopRiskShopRiskApiWhitelist"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopOrderShopOrderApiUserOrder"
+        ]
+      },
+      {
+        "id": 12,
+        "useCases": [
+          "ShopJobShopJobApiJobServiceImpl",
+          "ShopUserShopUserApiReceiverService"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiSecKillRule",
+          "ShopElasticsearchShopElasticsearchApiESSellerOrder",
+          "ShopManageSysRole",
+          "ShopOrderShopOrderApiSaleAfterOrder",
+          "ShopUserShopUserApiUser"
+        ],
+        "requiredEntityInterfaces": [
+          "ShopJobShopJobApiJobGroup",
+          "ShopJobShopJobApiJobInfo"
+        ],
+        "providedEntityInterfaces": [
+          "ShopManageSysRole",
+          "ShopUserShopUserApiUser"
+        ]
+      },
+      {
+        "id": 13,
+        "useCases": [
+          "ShopManageCommonEnumService"
+        ],
+        "entities": [
+          "ShopManageMenu"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopManageMenu"
+        ]
+      },
+      {
+        "id": 14,
+        "useCases": [
+          "ShopManageGeneratorService"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiBanner"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopActivityShopActivityApiBanner"
+        ]
+      },
+      {
+        "id": 15,
+        "useCases": [
+          "ShopManageDashboardServiceImpl"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiAssembleActivityMember",
+          "ShopActivityShopActivityApiInviteRewardRecord"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopActivityShopActivityApiAssembleActivityMember"
+        ]
+      },
+      {
+        "id": 16,
+        "useCases": [
+          "ShopManageMenuServiceImpl",
+          "ShopManagePermissionServiceImpl",
+          "ShopManageRoleServiceImpl",
+          "ShopManageSysUserClientService",
+          "ShopManageSysUserServiceImpl",
+          "ShopOssAliyunServiceImpl"
+        ],
+        "entities": [
+          "ShopGoodsShopGoodsApiGoodsSkuImage"
+        ],
+        "requiredEntityInterfaces": [
+          "ShopManageMenu",
+          "ShopManageRole",
+          "ShopManageRoleMenu",
+          "ShopManageSysRole",
+          "ShopManageSysUser"
+        ],
+        "providedEntityInterfaces": [
+          "ShopGoodsShopGoodsApiGoodsSkuImage"
+        ]
+      },
+      {
+        "id": 17,
+        "useCases": [
+          "ShopOrderShopOrderApiOrderTradeServiceImpl"
+        ],
+        "entities": [
+          "ShopOrderShopOrderApiOrderTrade"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopOrderShopOrderApiOrderTrade"
+        ]
+      },
+      {
+        "id": 18,
+        "useCases": [
+          "ShopOrderShopOrderApiSellerOrderServiceImpl"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiAssembleActivityRule",
+          "ShopPlatformShopPlatformApiArea"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopActivityShopActivityApiAssembleActivityRule"
+        ]
+      },
+      {
+        "id": 19,
+        "useCases": [
+          "ShopOssQiniuServiceImpl"
+        ],
+        "entities": [
+          "ShopPlatformShopPlatformApiSystemConfig"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopPlatformShopPlatformApiSystemConfig"
+        ]
+      },
+      {
+        "id": 20,
+        "useCases": [
+          "ShopPlatformShopPlatformApiDynamicFormServiceImpl",
+          "ShopRiskShopRiskApiBlackListServiceImpl"
+        ],
+        "entities": [
+          "ShopPlatformShopPlatformApiDynamicForm",
+          "ShopPlatformShopPlatformApiField",
+          "ShopRiskShopRiskApiBlackList"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopPlatformShopPlatformApiField"
+        ]
+      },
+      {
+        "id": 21,
+        "useCases": [
+          "ShopPlatformShopPlatformApiSMSServiceImpl",
+          "ShopPlatformShopPlatformApiSMSTemplateServiceImpl",
+          "ShopUserShopUserApiSMSCodeServiceImpl"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiExchangeActivityRule",
+          "ShopPlatformShopPlatformApiSMSTemplate"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopActivityShopActivityApiExchangeActivityRule"
+        ]
+      },
+      {
+        "id": 22,
+        "useCases": [
+          "ShopSellerShopSellerApiSellerLoginServiceImpl",
+          "ShopUserShopUserApiInitService",
+          "ShopUserShopUserApiGoodsCartServiceImpl",
+          "ShopUserShopUserApiNativeMessageServiceImpl"
+        ],
+        "entities": [
+          "ShopCartShopCartApiOrderCart",
+          "ShopUserShopUserApiNativeMessage"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopCartShopCartApiOrderCart"
+        ]
+      },
+      {
+        "id": 23,
+        "useCases": [
+          "ShopSellerShopSellerApiSellerSubscribeServiceImpl"
+        ],
+        "entities": [
+          "ShopGoodsShopGoodsApiGoodsSku"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopGoodsShopGoodsApiGoodsSku"
+        ]
+      },
+      {
+        "id": 24,
+        "useCases": [
+          "ShopUserShopUserApiAddressServiceImpl"
+        ],
+        "entities": [
+          "ShopUserShopUserApiAddress"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopUserShopUserApiAddress"
+        ]
+      },
+      {
+        "id": 25,
+        "useCases": [
+          "ShopUserShopUserApiAreaServiceImpl",
+          "ShopUserShopUserApiFeedbackServiceImpl"
+        ],
+        "entities": [
+          "ShopActivityShopActivityApiDiscountCoupon",
+          "ShopActivityShopActivityApiInviteCode",
+          "ShopUserShopUserApiFeedback"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopActivityShopActivityApiDiscountCoupon"
+        ]
+      },
+      {
+        "id": 26,
+        "useCases": [
+          "ShopUserShopUserApiSignServiceImpl"
+        ],
+        "entities": [
+          "ShopUserShopUserApiUserInfo"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopUserShopUserApiUserInfo"
+        ]
+      },
+      {
+        "id": 27,
+        "useCases": [
+          "ShopUserShopUserApiUserAccountServiceImpl"
+        ],
+        "entities": [
+          "ShopPlatformShopPlatformApiFieldProps",
+          "ShopUserShopUserApiUserAccount"
+        ],
+        "requiredEntityInterfaces": [],
+        "providedEntityInterfaces": [
+          "ShopPlatformShopPlatformApiFieldProps"
+        ]
+      },
+      {
+        "id": 28,
+        "useCases": [
+          "ShopUserShopUserApiUserServiceImpl"
+        ],
+        "entities": [
+          "ShopManageRole",
+          "ShopManageSysUser",
+          "ShopOrderShopOrderApiOrderItem"
+        ],
+        "requiredEntityInterfaces": [
+          "ShopUserShopUserApiUser",
+          "ShopUserShopUserApiUserInfo"
+        ],
+        "providedEntityInterfaces": [
+          "ShopManageRole",
+          "ShopManageSysUser"
+        ]
+      }
+    ],
+    "valid": true
+  },
+  "rawPaperMetrics": [
+    2.3448275862068964,
+    0.2619701809387076,
+    0.14425349671320153,
+    0.7911330049261084,
+    0.2421232794444623
+  ]
+}

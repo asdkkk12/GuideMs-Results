@@ -1,0 +1,30 @@
+{
+	"version":"nominal-10gen-llm-consistency-batch-v1",
+	"mode":"jev",
+	"contextHash":"9c929bc6cbf781527de9911c121cb0ddfde1b760eb6d3f3e944b15fa82ea65f4",
+	"windowCount":19,
+	"candidateEvaluations":35,
+	"guidanceMillis":693580.5709579999,
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/java-online-taxi/experiment/JavaOnlineTaxi/online-jev/guidance-jev/trials/9764c2190ca1561cee809a74fe690fb32fe21e9f0cdf3fe026981bab243859ec/guidance",
+	"llm":{
+		"requestCount":51,
+		"failureCount":7,
+		"localBudgetRejectedCount":0,
+		"knownTokens":394175,
+		"usageComplete":false,
+		"responseMillis":689245.600211,
+		"totalTokens":null
+	},
+	"jev":{
+		"requestCount":7,
+		"failureCount":0,
+		"localBudgetRejectedCount":0,
+		"knownTokens":0,
+		"usageComplete":false,
+		"responseMillis":3820.310916,
+		"totalTokens":null
+	},
+	"selectedCount":2,
+	"retainedCount":2,
+	"retentionRate":1.0
+}

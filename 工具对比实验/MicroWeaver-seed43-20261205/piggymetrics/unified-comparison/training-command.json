@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "/Volumes/PPLE/UnifyMs/MicroWeaver/.venv/bin/python",
+    "-u",
+    "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/java-online-taxi/run_microweaver.py",
+    "--class-info",
+    "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/piggymetrics/class-info.json",
+    "--app-name",
+    "piggymetrics",
+    "--services",
+    "4",
+    "--min-size",
+    "5",
+    "--max-size",
+    "35",
+    "--time-limit",
+    "180",
+    "--output-dir",
+    "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/piggymetrics/unified-comparison",
+    "--seed",
+    "43",
+    "--solver-seed",
+    "43"
+  ],
+  "environmentOverrides": {
+    "PYTHONPATH": "/tmp/microweaver-clean-runtime",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "43"
+  }
+}

@@ -1,0 +1,30 @@
+{
+	"version":"nominal-10gen-llm-consistency-batch-v1",
+	"mode":"jev",
+	"contextHash":"874e4f379c06d4671b12a08f827c56b625aca50776e9fa6c85bc04df5985d673",
+	"windowCount":9,
+	"candidateEvaluations":22,
+	"guidanceMillis":462198.662457,
+	"auditDirectory":"/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/trainticket-four-arm-20261127/arms/without-offline/seed-101/guidance",
+	"llm":{
+		"requestCount":32,
+		"failureCount":2,
+		"localBudgetRejectedCount":0,
+		"knownTokens":743797,
+		"usageComplete":false,
+		"responseMillis":460069.632964,
+		"totalTokens":null
+	},
+	"jev":{
+		"requestCount":3,
+		"failureCount":0,
+		"localBudgetRejectedCount":0,
+		"knownTokens":0,
+		"usageComplete":false,
+		"responseMillis":1605.730333,
+		"totalTokens":null
+	},
+	"selectedCount":0,
+	"retainedCount":0,
+	"retentionRate":null
+}

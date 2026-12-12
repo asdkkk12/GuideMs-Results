@@ -1,0 +1,22 @@
+{
+	"status":"success",
+	"selector":"numeric",
+	"selectionPolicyVersion":"max-mean-hv-v1",
+	"choice":"C5",
+	"meanHv":0.21839586583348394,
+	"totalTokens":0,
+	"totalResponseMillis":0,
+	"evidenceHash":"3992ddf90bc893de4c76b23ee8376998a1b2c89098f2b930fdd678911b1ad46a",
+	"binding":"702bac8587f29e7af1f50f555b14f7fee9973b1fe957f634773055788415af3c",
+	"inputHash":"50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3",
+	"config":{
+		"crossP":0.25,
+		"crossoverProbability":0.9,
+		"evaluationBudget":0,
+		"generations":200,
+		"id":"C5",
+		"populationSize":100,
+		"seed":11
+	},
+	"evaluationBudget":0
+}

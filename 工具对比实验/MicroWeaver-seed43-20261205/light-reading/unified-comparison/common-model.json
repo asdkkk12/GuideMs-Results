@@ -1,0 +1,1085 @@
+{
+  "entities": {
+    "User": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.User",
+      "attributes": [
+        "createTime",
+        "headImgUrl",
+        "id",
+        "loginName",
+        "nickName",
+        "phoneNumber",
+        "updateTime",
+        "userPwd",
+        "uuid"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/account/User.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "uuid",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "userPwd",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "loginName",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "nickName",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "phoneNumber",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "headImgUrl",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updateTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        }
+      ]
+    },
+    "UserBookshelf": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserBookshelf",
+      "attributes": [
+        "bookId",
+        "createTime",
+        "id",
+        "lastChapterId",
+        "lastReadTime",
+        "userId"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/account/UserBookshelf.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "userId",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "bookId",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "lastChapterId",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "lastReadTime",
+          "java_type": "Long",
+          "model_type": "Integer"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        }
+      ]
+    },
+    "UserLikeSee": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserLikeSee",
+      "attributes": [
+        "bookId",
+        "createTime",
+        "id",
+        "userId"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/account/UserLikeSee.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "userId",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "bookId",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        }
+      ]
+    },
+    "Book": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+      "attributes": [
+        "authorId",
+        "authorName",
+        "bookId",
+        "bookName",
+        "bookScore",
+        "createTime",
+        "creater",
+        "dicCategory",
+        "dicChannel",
+        "dicSerialStatus",
+        "id",
+        "imgUrl",
+        "introduction",
+        "isbn",
+        "keyWord",
+        "onlineStatus",
+        "updateTime",
+        "updater",
+        "wordCount"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/book/Book.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "authorId",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "dicCategory",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "dicChannel",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "dicSerialStatus",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "onlineStatus",
+          "java_type": "Boolean",
+          "model_type": "String"
+        },
+        {
+          "name": "bookId",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "bookName",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "bookScore",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "keyWord",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "imgUrl",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "authorName",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "introduction",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "isbn",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "wordCount",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "creater",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updateTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updater",
+          "java_type": "String",
+          "model_type": "String"
+        }
+      ]
+    },
+    "BookAuthor": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookAuthor",
+      "attributes": [
+        "createTime",
+        "creater",
+        "headImgUrl",
+        "id",
+        "introduction",
+        "name",
+        "updateTime",
+        "updater"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/book/BookAuthor.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "name",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "introduction",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "headImgUrl",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "creater",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updater",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "updateTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        }
+      ]
+    },
+    "BookChapter": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookChapter",
+      "attributes": [
+        "bookId",
+        "content",
+        "createTime",
+        "id",
+        "lockStatus",
+        "name",
+        "sortNumber",
+        "updateTime"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/book/BookChapter.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "bookId",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "name",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "content",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "lockStatus",
+          "java_type": "Boolean",
+          "model_type": "String"
+        },
+        {
+          "name": "sortNumber",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updateTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        }
+      ]
+    },
+    "DataDictionary": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.DataDictionary",
+      "attributes": [
+        "code",
+        "dicType",
+        "dicTypeName",
+        "id",
+        "name",
+        "sortNumber"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/book/DataDictionary.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "dicType",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "dicTypeName",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "code",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "name",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "sortNumber",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        }
+      ]
+    },
+    "IndexBanner": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBanner",
+      "attributes": [
+        "createTime",
+        "creater",
+        "id",
+        "name",
+        "updateTime",
+        "updater"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexBanner.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "name",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "creater",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updateTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updater",
+          "java_type": "String",
+          "model_type": "String"
+        }
+      ]
+    },
+    "IndexBannerItem": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBannerItem",
+      "attributes": [
+        "bannerId",
+        "createTime",
+        "creater",
+        "id",
+        "imgUrl",
+        "name",
+        "sortNumber",
+        "updateTime",
+        "updater",
+        "url"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexBannerItem.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "bannerId",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "name",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "imgUrl",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "url",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "sortNumber",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "creater",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updateTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updater",
+          "java_type": "String",
+          "model_type": "String"
+        }
+      ]
+    },
+    "IndexBooklist": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklist",
+      "attributes": [
+        "bookIds",
+        "createTime",
+        "creater",
+        "endDate",
+        "id",
+        "moreType",
+        "moreUrl",
+        "name",
+        "showLikeCount",
+        "showNumber",
+        "startDate",
+        "style",
+        "updateTime",
+        "updater"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexBooklist.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "name",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "showNumber",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "style",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "moreType",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "moreUrl",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "bookIds",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "startDate",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "endDate",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "creater",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updateTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updater",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "showLikeCount",
+          "java_type": "Boolean",
+          "model_type": "String"
+        }
+      ]
+    },
+    "IndexBooklistItem": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklistItem",
+      "attributes": [
+        "bookId",
+        "booklistId",
+        "createTime",
+        "creater",
+        "id",
+        "sortNumber",
+        "updateTime",
+        "updater"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexBooklistItem.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "booklistId",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "bookId",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "sortNumber",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "creater",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updateTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updater",
+          "java_type": "String",
+          "model_type": "String"
+        }
+      ]
+    },
+    "IndexPageConfig": {
+      "class": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexPageConfig",
+      "attributes": [
+        "createTime",
+        "creater",
+        "endDate",
+        "id",
+        "itemId",
+        "itemType",
+        "pageType",
+        "sortNumber",
+        "startDate",
+        "updateTime",
+        "updater"
+      ],
+      "source": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexPageConfig.java",
+      "fields": [
+        {
+          "name": "id",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "pageType",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "itemType",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "itemId",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "startDate",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "endDate",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "sortNumber",
+          "java_type": "Integer",
+          "model_type": "Integer"
+        },
+        {
+          "name": "creater",
+          "java_type": "String",
+          "model_type": "String"
+        },
+        {
+          "name": "createTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updateTime",
+          "java_type": "Date",
+          "model_type": "Date"
+        },
+        {
+          "name": "updater",
+          "java_type": "String",
+          "model_type": "String"
+        }
+      ]
+    }
+  },
+  "operations": {
+    "ReadingCloudAccountUserBookshelfServiceImplSyncUserBookshelf": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl",
+      "entities": [
+        "UserBookshelf"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl#syncUserBookshelf/2@45",
+      "useCase": "ReadingCloudAccountUserBookshelfServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserBookshelfServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserBookshelfServiceImplGetUserBookshelf": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl",
+      "entities": [
+        "Book",
+        "UserBookshelf"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl#getUserBookshelf/1@57",
+      "useCase": "ReadingCloudAccountUserBookshelfServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserBookshelfServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserBookshelfServiceImplUserBookshelfExistBook": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl",
+      "entities": [
+        "UserBookshelf"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl#userBookshelfExistBook/2@76",
+      "useCase": "ReadingCloudAccountUserBookshelfServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserBookshelfServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserLikeSeeServiceImplLikeSeeClick": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl",
+      "entities": [
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl#likeSeeClick/3@50",
+      "useCase": "ReadingCloudAccountUserLikeSeeServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserLikeSeeServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserLikeSeeServiceImplGetBookLikesCount": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl",
+      "entities": [
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl#getBookLikesCount/1@73",
+      "useCase": "ReadingCloudAccountUserLikeSeeServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserLikeSeeServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserLikeSeeServiceImplGetUserLikeBookList": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl",
+      "entities": [
+        "Book",
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl#getUserLikeBookList/3@83",
+      "useCase": "ReadingCloudAccountUserLikeSeeServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserLikeSeeServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserLikeSeeServiceImplUserLikeThisBook": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl",
+      "entities": [
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl#userLikeThisBook/2@105",
+      "useCase": "ReadingCloudAccountUserLikeSeeServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserLikeSeeServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserServiceImplRegister": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl",
+      "entities": [
+        "User"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserServiceImpl#register/1@37",
+      "useCase": "ReadingCloudAccountUserServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserServiceImplLogin": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl",
+      "entities": [
+        "User"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserServiceImpl#login/2@60",
+      "useCase": "ReadingCloudAccountUserServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserServiceImplLogout": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl",
+      "entities": [],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserServiceImpl#logout/1@87",
+      "useCase": "ReadingCloudAccountUserServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserServiceImplUpdate": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl",
+      "entities": [],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserServiceImpl#update/1@92",
+      "useCase": "ReadingCloudAccountUserServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudAccountUserServiceImplUpdatePassword": {
+      "class": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl",
+      "entities": [],
+      "javaMethod": "cn.zealon.readingcloud.account.service.impl.UserServiceImpl#updatePassword/1@97",
+      "useCase": "ReadingCloudAccountUserServiceImpl",
+      "source": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudBookBookChapterServiceImplGetBookChapterListByBookId": {
+      "class": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl",
+      "entities": [
+        "Book",
+        "BookChapter"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl#getBookChapterListByBookId/1@47",
+      "useCase": "ReadingCloudBookBookChapterServiceImpl",
+      "source": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/impl/BookChapterServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudBookBookChapterServiceImplGetChapterById": {
+      "class": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl",
+      "entities": [
+        "BookChapter"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl#getChapterById/2@71",
+      "useCase": "ReadingCloudBookBookChapterServiceImpl",
+      "source": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/impl/BookChapterServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudBookBookChapterServiceImplReadChapter": {
+      "class": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl",
+      "entities": [
+        "Book",
+        "BookChapter"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl#readChapter/2@86",
+      "useCase": "ReadingCloudBookBookChapterServiceImpl",
+      "source": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/impl/BookChapterServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudBookBookServiceImplGetBookById": {
+      "class": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookServiceImpl",
+      "entities": [
+        "Book"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.book.service.impl.BookServiceImpl#getBookById/1@33",
+      "useCase": "ReadingCloudBookBookServiceImpl",
+      "source": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/impl/BookServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudBookBookServiceImplGetBookDetails": {
+      "class": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookServiceImpl",
+      "entities": [
+        "Book"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.book.service.impl.BookServiceImpl#getBookDetails/1@46",
+      "useCase": "ReadingCloudBookBookServiceImpl",
+      "source": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/impl/BookServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudBookDataDictionaryServiceImplGetDictionarys": {
+      "class": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.DataDictionaryServiceImpl",
+      "entities": [
+        "DataDictionary"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.book.service.impl.DataDictionaryServiceImpl#getDictionarys/2@30",
+      "useCase": "ReadingCloudBookDataDictionaryServiceImpl",
+      "source": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/impl/DataDictionaryServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageBookCenterServiceImplGetBookById": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.BookCenterServiceImpl",
+      "entities": [
+        "Book"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.BookCenterServiceImpl#getBookById/1@27",
+      "useCase": "ReadingCloudHomepageBookCenterServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/BookCenterServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageIndexBannerServiceImplGetBannerVO": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBannerServiceImpl",
+      "entities": [
+        "IndexBanner",
+        "IndexBannerItem"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.IndexBannerServiceImpl#getBannerVO/1@38",
+      "useCase": "ReadingCloudHomepageIndexBannerServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBannerServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistPagingBooks": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl",
+      "entities": [
+        "Book",
+        "IndexBooklistItem"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl#getBooklistPagingBooks/3@63",
+      "useCase": "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBooklistItemServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistExchange": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl",
+      "entities": [
+        "Book",
+        "IndexBooklist",
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl#getBooklistExchange/2@94",
+      "useCase": "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBooklistItemServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistRandomBooks": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl",
+      "entities": [
+        "Book",
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl#getBooklistRandomBooks/5@120",
+      "useCase": "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBooklistItemServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistOrderBooks": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl",
+      "entities": [
+        "Book",
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl#getBooklistOrderBooks/4@147",
+      "useCase": "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBooklistItemServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistVO": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl",
+      "entities": [
+        "Book",
+        "IndexBooklist",
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl#getIndexBooklistVO/2@44",
+      "useCase": "ReadingCloudHomepageIndexBooklistServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBooklistServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistById": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl",
+      "entities": [
+        "IndexBooklist"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl#getIndexBooklistById/1@70",
+      "useCase": "ReadingCloudHomepageIndexBooklistServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBooklistServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageIndexBooklistServiceImplGetRandomIndexBooklistVO": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl",
+      "entities": [
+        "Book",
+        "IndexBooklist",
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl#getRandomIndexBooklistVO/2@83",
+      "useCase": "ReadingCloudHomepageIndexBooklistServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBooklistServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageIndexPageConfigServiceImplGetIndexPageByType": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexPageConfigServiceImpl",
+      "entities": [
+        "Book",
+        "IndexBanner",
+        "IndexBannerItem",
+        "IndexBooklist",
+        "IndexPageConfig",
+        "UserLikeSee"
+      ],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.IndexPageConfigServiceImpl#getIndexPageByType/3@47",
+      "useCase": "ReadingCloudHomepageIndexPageConfigServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexPageConfigServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageSearchServiceImplGetHotSearchWordList": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.SearchServiceImpl",
+      "entities": [],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.SearchServiceImpl#getHotSearchWordList/1@50",
+      "useCase": "ReadingCloudHomepageSearchServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/SearchServiceImpl.java",
+      "inherited": false
+    },
+    "ReadingCloudHomepageSearchServiceImplGetSearchResultBooks": {
+      "class": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.SearchServiceImpl",
+      "entities": [],
+      "javaMethod": "cn.zealon.readingcloud.homepage.service.impl.SearchServiceImpl#getSearchResultBooks/3@56",
+      "useCase": "ReadingCloudHomepageSearchServiceImpl",
+      "source": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/SearchServiceImpl.java",
+      "inherited": false
+    }
+  },
+  "useCases": {
+    "ReadingCloudAccountUserBookshelfServiceImpl": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl",
+    "ReadingCloudAccountUserLikeSeeServiceImpl": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl",
+    "ReadingCloudAccountUserServiceImpl": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl",
+    "ReadingCloudBookBookChapterServiceImpl": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl",
+    "ReadingCloudBookBookServiceImpl": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookServiceImpl",
+    "ReadingCloudBookDataDictionaryServiceImpl": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.DataDictionaryServiceImpl",
+    "ReadingCloudHomepageBookCenterServiceImpl": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.BookCenterServiceImpl",
+    "ReadingCloudHomepageIndexBannerServiceImpl": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBannerServiceImpl",
+    "ReadingCloudHomepageIndexBooklistItemServiceImpl": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl",
+    "ReadingCloudHomepageIndexBooklistServiceImpl": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl",
+    "ReadingCloudHomepageIndexPageConfigServiceImpl": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexPageConfigServiceImpl",
+    "ReadingCloudHomepageSearchServiceImpl": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.SearchServiceImpl"
+  },
+  "entityRelations": [],
+  "analysisPolicies": {
+    "entity_relationship_policy": "Only declared entity-typed fields. Scalar *Id fields are retained as scalar attributes; no guessed foreign keys.",
+    "usecase_policy": "One Spring @Service class is one use-case proxy; all its public non-static methods are operations. Existing module boundary is not a clustering constraint. Module roles are actor proxies.",
+    "method_graph_policy": "Declared receiver types, this.field selectors, interface-to-implementation expansion, method name/arity; Feign app name/HTTP method/path to Controller route; Mapper XML/result types and monotonic entity reachability. No reflection/runtime dispatch/library implementation modeling."
+  }
+}

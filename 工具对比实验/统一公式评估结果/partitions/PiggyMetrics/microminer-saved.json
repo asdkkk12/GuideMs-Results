@@ -1,0 +1,132 @@
+{
+  "method": "microminer",
+  "run_id": "saved",
+  "service_count": 6,
+  "owners": {
+    "entities": {
+      "AccountServiceAccount": [
+        0,
+        2
+      ],
+      "AccountServiceItem": [
+        0
+      ],
+      "AccountServiceSaving": [
+        0
+      ],
+      "AccountServiceUser": [
+        0
+      ],
+      "StatisticsServiceAccount": [
+        0,
+        5
+      ],
+      "StatisticsServiceExchangeRatesContainer": [
+        0,
+        4,
+        5
+      ],
+      "StatisticsServiceItem": [
+        0,
+        5
+      ],
+      "StatisticsServiceSaving": [
+        0,
+        5
+      ],
+      "StatisticsServiceDataPoint": [
+        0,
+        5
+      ],
+      "StatisticsServiceDataPointId": [
+        0,
+        5
+      ],
+      "StatisticsServiceItemMetric": [
+        0,
+        5
+      ],
+      "NotificationServiceRecipient": [
+        1,
+        2,
+        3
+      ],
+      "NotificationServiceNotificationSettings": [
+        2,
+        3
+      ]
+    },
+    "use_cases": {
+      "AccountServiceAccountServiceImpl": [
+        0
+      ],
+      "NotificationServiceEmailServiceImpl": [
+        1
+      ],
+      "NotificationServiceNotificationServiceImpl": [
+        2
+      ],
+      "NotificationServiceRecipientServiceImpl": [
+        3
+      ],
+      "StatisticsServiceExchangeRatesServiceImpl": [
+        4
+      ],
+      "StatisticsServiceStatisticsServiceImpl": [
+        5
+      ]
+    },
+    "operations": {
+      "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplCreate": [
+        0
+      ],
+      "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplFindByName": [
+        0
+      ],
+      "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplSaveChanges": [
+        0
+      ],
+      "NotificationServiceEmailServiceImpl::NotificationServiceEmailServiceImplSend": [
+        1
+      ],
+      "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendBackupNotifications": [
+        2
+      ],
+      "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendRemindNotifications": [
+        2
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindByAccountName": [
+        3
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindReadyToNotify": [
+        3
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplMarkNotified": [
+        3
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplSave": [
+        3
+      ],
+      "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplConvert": [
+        4
+      ],
+      "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplGetCurrentRates": [
+        4
+      ],
+      "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplFindByAccountName": [
+        5
+      ],
+      "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplSave": [
+        5
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/microminer/decomposition.json",
+    "sha256": "a01e5dd2b76528d9c43ceb9879f2f2cc45d2737d9ec0f6dea48537f5e0d86ae8",
+    "saved_partition_retained": true,
+    "no_entity_hardening_or_completion": true,
+    "operation_ownership": "explicit operation partition if present; otherwise saved source-service ownership",
+    "uc_ownership": "saved UC owner > explicit relatedService > unanimous observed operation ownership; no voting or fallback"
+  }
+}

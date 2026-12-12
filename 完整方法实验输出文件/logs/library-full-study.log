@@ -1,0 +1,39 @@
+START calibrate
+DONE calibrate
+START select
+DONE select
+START run-101-jev
+START run-103-jev
+START run-107-jev
+START run-109-jev
+DONE run-107-jev
+RESULT 107 jev 0.5312899301746397
+START run-113-jev
+DONE run-103-jev
+RESULT 103 jev 0.5159019166530335
+START run-127-jev
+DONE run-109-jev
+RESULT 109 jev 0.4822392135799838
+START run-131-jev
+DONE run-101-jev
+RESULT 101 jev 0.5228999212334828
+START run-137-jev
+DONE run-127-jev
+RESULT 127 jev 0.5395560479481186
+START run-139-jev
+DONE run-113-jev
+RESULT 113 jev 0.4949014983853813
+START run-149-jev
+DONE run-137-jev
+RESULT 137 jev 0.4996331574870626
+DONE run-131-jev
+RESULT 131 jev 0.5249972749854236
+DONE run-149-jev
+RESULT 149 jev 0.47508102453138573
+DONE run-139-jev
+RESULT 139 jev 0.5280653962102347
+START report
+DONE report
+START ten-run-summary
+DONE ten-run-summary
+REPORT /Users/yuanyaowu/Desktop/新实验/library/report/analysis.md

@@ -1,0 +1,21 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"08009d7574d669d131228f010a8adbd4ccecf5c2ffaba11f8b5040ce15f9b68a",
+	"systems":[
+		{
+			"system":"PiggyMetrics",
+			"status":"success",
+			"elapsedMillis":895.911458
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"PiggyMetrics",
+			"status":"success",
+			"elapsedMillis":894.085458
+		}
+	],
+	"endToEndMillis":895.924
+}

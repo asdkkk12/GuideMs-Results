@@ -1,0 +1,34 @@
+{
+  "endpoint": "https://api.chatfire.cn/v1/chat/completions",
+  "sourceWindow": "cocome/experiment/CoCoME/online-jev/guidance-jev/trials/e7399410a25f76097637bb0c31660a78cde43fbccd67919094a66e0f47a539b5/guidance/window-0060.json",
+  "time": "2026-12-03T18:08:36.285023+08:00",
+  "test": "single repeat of actual formerly failed generation request",
+  "httpStatus": 200,
+  "model": "gpt-4.1-mini-2025-04-14",
+  "usage": {
+    "prompt_tokens": 4842,
+    "completion_tokens": 389,
+    "total_tokens": 5231,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "latency_checkpoint": {
+      "service_ttft_ms": 245,
+      "user_visible_ttft_ms": 162,
+      "pre_inference_ms": 83,
+      "service_tbt_ms": 8,
+      "service_ttlt_ms": 3441,
+      "engine_ttft_ms": 127,
+      "engine_ttlt_ms": 3250,
+      "engine_tbt_ms": 8
+    }
+  },
+  "hasChoices": true
+}

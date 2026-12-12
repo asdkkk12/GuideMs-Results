@@ -1,0 +1,22 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"864502960d5d6ec4eca7ddd94a1a3c304ee61d9b7de5a219f17df9f237c20af3",
+	"systems":[
+		{
+			"system":"PiggyMetrics",
+			"status":"failed",
+			"error":"java.io.IOException: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/piggy/experiment/PiggyMetrics/selection-jev.json",
+			"elapsedMillis":438.929542
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"PiggyMetrics",
+			"status":"failed",
+			"elapsedMillis":437.784125
+		}
+	],
+	"endToEndMillis":438.943542
+}

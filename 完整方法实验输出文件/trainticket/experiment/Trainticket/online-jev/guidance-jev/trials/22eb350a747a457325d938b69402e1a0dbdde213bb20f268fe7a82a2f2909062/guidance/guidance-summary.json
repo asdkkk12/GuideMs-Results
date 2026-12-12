@@ -1,0 +1,30 @@
+{
+	"version":"nominal-10gen-llm-consistency-batch-v1",
+	"mode":"jev",
+	"contextHash":"3002d8e891773ad35fa3250544f1ce68ca1a9d892fb9bf434da4dd3c798367f7",
+	"windowCount":19,
+	"candidateEvaluations":23,
+	"guidanceMillis":702262.2627900001,
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/trials/22eb350a747a457325d938b69402e1a0dbdde213bb20f268fe7a82a2f2909062/guidance",
+	"llm":{
+		"requestCount":44,
+		"failureCount":16,
+		"localBudgetRejectedCount":0,
+		"knownTokens":851072,
+		"usageComplete":false,
+		"responseMillis":699626.192996,
+		"totalTokens":null
+	},
+	"jev":{
+		"requestCount":1,
+		"failureCount":0,
+		"localBudgetRejectedCount":0,
+		"knownTokens":0,
+		"usageComplete":false,
+		"responseMillis":498.154125,
+		"totalTokens":null
+	},
+	"selectedCount":0,
+	"retainedCount":0,
+	"retentionRate":null
+}

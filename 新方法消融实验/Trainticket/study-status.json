@@ -1,0 +1,538 @@
+{
+  "status": "success",
+  "started": "2026-11-27T18:54:57.955165+08:00",
+  "arms": [
+    "full",
+    "without-offline",
+    "without-probability",
+    "without-guidance"
+  ],
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "runs": [
+    {
+      "arm": "full",
+      "seed": 103,
+      "status": "success",
+      "hv": 0.16854496557859988,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-103/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 101,
+      "status": "success",
+      "hv": 0.15747107849781364,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-101/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 107,
+      "status": "success",
+      "hv": 0.15921085464308976,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-107/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 109,
+      "status": "success",
+      "hv": 0.1775305447016914,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-109/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 113,
+      "status": "success",
+      "hv": 0.18662162727029646,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-113/run.json",
+      "recoveredAfterSchedulerPause": true
+    },
+    {
+      "arm": "full",
+      "seed": 127,
+      "status": "success",
+      "hv": 0.19137093816016698,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-127/run.json",
+      "recoveredAfterSchedulerPause": true
+    },
+    {
+      "arm": "full",
+      "seed": 131,
+      "status": "success",
+      "hv": 0.17070520557927146,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-131/run.json",
+      "recoveredAfterSchedulerPause": true
+    },
+    {
+      "arm": "full",
+      "seed": 137,
+      "status": "success",
+      "hv": 0.17670426813478882,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-137/run.json",
+      "recoveredAfterSchedulerPause": true
+    },
+    {
+      "arm": "without-offline",
+      "seed": 103,
+      "status": "success",
+      "hv": 0.12737104893712264,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-103/run.json"
+    },
+    {
+      "arm": "without-offline",
+      "seed": 109,
+      "status": "success",
+      "hv": 0.12770587442152648,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-109/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 149,
+      "status": "success",
+      "hv": 0.18675859517830432,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-149/run.json"
+    },
+    {
+      "arm": "without-offline",
+      "seed": 127,
+      "status": "success",
+      "hv": 0.12858781653897733,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-127/run.json"
+    },
+    {
+      "arm": "without-offline",
+      "seed": 113,
+      "status": "success",
+      "hv": 0.14284518510750943,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-113/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 139,
+      "status": "success",
+      "hv": 0.17890104589065797,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/full/seed-139/run.json"
+    },
+    {
+      "arm": "without-offline",
+      "seed": 101,
+      "status": "success",
+      "hv": 0.12485677774245116,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-101/run.json"
+    },
+    {
+      "arm": "without-offline",
+      "seed": 107,
+      "status": "success",
+      "hv": 0.1314654944762552,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-107/run.json"
+    },
+    {
+      "arm": "without-offline",
+      "seed": 137,
+      "status": "success",
+      "hv": 0.11303753242147643,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-137/run.json"
+    },
+    {
+      "arm": "without-offline",
+      "seed": 131,
+      "status": "success",
+      "hv": 0.12221048756748053,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-131/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 107,
+      "status": "success",
+      "hv": 0.15921085464308976,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-107/run.json"
+    },
+    {
+      "arm": "without-offline",
+      "seed": 139,
+      "status": "success",
+      "hv": 0.13057907595755938,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-139/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 103,
+      "status": "success",
+      "hv": 0.17424473430082352,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-103/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 101,
+      "status": "success",
+      "hv": 0.15747107849781364,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-101/run.json"
+    },
+    {
+      "arm": "without-offline",
+      "seed": 149,
+      "status": "success",
+      "hv": 0.1232130578297735,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-offline/seed-149/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 109,
+      "status": "success",
+      "hv": 0.1909650751098476,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-109/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 101,
+      "status": "success",
+      "hv": 0.15747107849781364,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-101/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 103,
+      "status": "success",
+      "hv": 0.16854496557859988,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-103/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 107,
+      "status": "success",
+      "hv": 0.15921085464308976,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-107/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 109,
+      "status": "success",
+      "hv": 0.1775305447016914,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-109/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 113,
+      "status": "success",
+      "hv": 0.17603816014936916,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-113/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 113,
+      "status": "success",
+      "hv": 0.19287251465931116,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-113/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 127,
+      "status": "success",
+      "hv": 0.19364770502393533,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-127/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 127,
+      "status": "success",
+      "hv": 0.18897161310165714,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-127/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 131,
+      "status": "success",
+      "hv": 0.16404443278214448,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-131/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 139,
+      "status": "success",
+      "hv": 0.18557280086461217,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-139/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 137,
+      "status": "success",
+      "hv": 0.1734509658662281,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-137/run.json"
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 149,
+      "status": "success",
+      "hv": 0.18675859517830432,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-guidance/seed-149/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 139,
+      "status": "success",
+      "hv": 0.18557280086461217,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-139/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 137,
+      "status": "success",
+      "hv": 0.1734509658662281,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-137/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 131,
+      "status": "success",
+      "hv": 0.16404443278214448,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-131/run.json"
+    },
+    {
+      "arm": "without-probability",
+      "seed": 149,
+      "status": "success",
+      "hv": 0.18675859517830432,
+      "file": "/Users/yuanyaowu/Desktop/\u5b9e\u9a8c\u5ba4\u6750\u6599/UnifyMs/UnifyMS\u4ee3\u7801/output/trainticket-four-arm-20261127/arms/without-probability/seed-149/run.json"
+    }
+  ],
+  "stages": [
+    {
+      "name": "offline-selection",
+      "seconds": 1.1273308329999985,
+      "status": "success"
+    },
+    {
+      "name": "full-103",
+      "seconds": 377.065072125,
+      "status": "success"
+    },
+    {
+      "name": "full-101",
+      "seconds": 407.735744916,
+      "status": "success"
+    },
+    {
+      "name": "full-107",
+      "seconds": 439.777918333,
+      "status": "success"
+    },
+    {
+      "name": "full-109",
+      "seconds": 474.821950583,
+      "status": "success"
+    },
+    {
+      "name": "offline-selection",
+      "seconds": 0.4412357920000005,
+      "status": "success"
+    },
+    {
+      "name": "full-113",
+      "seconds": 505.54963275,
+      "status": "success",
+      "recoveredAfterSchedulerPause": true,
+      "timingSource": "RunResult.workerMillis"
+    },
+    {
+      "name": "full-127",
+      "seconds": 530.208295375,
+      "status": "success",
+      "recoveredAfterSchedulerPause": true,
+      "timingSource": "RunResult.workerMillis"
+    },
+    {
+      "name": "full-131",
+      "seconds": 516.306260041,
+      "status": "success",
+      "recoveredAfterSchedulerPause": true,
+      "timingSource": "RunResult.workerMillis"
+    },
+    {
+      "name": "full-137",
+      "seconds": 460.296378917,
+      "status": "success",
+      "recoveredAfterSchedulerPause": true,
+      "timingSource": "RunResult.workerMillis"
+    },
+    {
+      "name": "without-offline-103",
+      "seconds": 420.094947791,
+      "status": "success"
+    },
+    {
+      "name": "without-offline-109",
+      "seconds": 431.58155345899996,
+      "status": "success"
+    },
+    {
+      "name": "full-149",
+      "seconds": 461.35633825,
+      "status": "success"
+    },
+    {
+      "name": "without-offline-127",
+      "seconds": 463.54001895799996,
+      "status": "success"
+    },
+    {
+      "name": "without-offline-113",
+      "seconds": 470.290244916,
+      "status": "success"
+    },
+    {
+      "name": "full-139",
+      "seconds": 480.830237166,
+      "status": "success"
+    },
+    {
+      "name": "without-offline-101",
+      "seconds": 507.09030099999995,
+      "status": "success"
+    },
+    {
+      "name": "without-offline-107",
+      "seconds": 515.4273835,
+      "status": "success"
+    },
+    {
+      "name": "without-offline-137",
+      "seconds": 321.80895370799993,
+      "status": "success"
+    },
+    {
+      "name": "without-offline-131",
+      "seconds": 401.99849058399997,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-107",
+      "seconds": 386.920714459,
+      "status": "success"
+    },
+    {
+      "name": "without-offline-139",
+      "seconds": 441.00237425000006,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-103",
+      "seconds": 437.497673,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-101",
+      "seconds": 470.591265417,
+      "status": "success"
+    },
+    {
+      "name": "without-offline-149",
+      "seconds": 530.6661960420001,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-109",
+      "seconds": 504.4355815000001,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-101",
+      "seconds": 45.37684491599998,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-103",
+      "seconds": 35.215221749999955,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-107",
+      "seconds": 60.08193470800006,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-109",
+      "seconds": 63.27529716599997,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-113",
+      "seconds": 41.17727204100015,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-113",
+      "seconds": 411.2430808329999,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-127",
+      "seconds": 348.1519900829999,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-127",
+      "seconds": 68.52225654199992,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-131",
+      "seconds": 47.88147345800007,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-139",
+      "seconds": 57.899231625000084,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-137",
+      "seconds": 65.01317370800007,
+      "status": "success"
+    },
+    {
+      "name": "without-guidance-149",
+      "seconds": 64.78987299999994,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-139",
+      "seconds": 379.3142191249999,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-137",
+      "seconds": 457.1384808749999,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-131",
+      "seconds": 471.27985316599995,
+      "status": "success"
+    },
+    {
+      "name": "without-probability-149",
+      "seconds": 500.2072485839999,
+      "status": "success"
+    }
+  ],
+  "selectedConfig": "C3",
+  "resumptions": [
+    {
+      "time": "2026-11-27T19:13:19.950995+08:00",
+      "workers": 8
+    }
+  ],
+  "finished": "2026-11-27T19:37:22.423186+08:00",
+  "reportCompletedAt": "2026-11-27T19:39:15.049995+08:00",
+  "verification": "report/independent-metric-audit.json"
+}

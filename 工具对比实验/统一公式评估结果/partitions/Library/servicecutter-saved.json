@@ -1,0 +1,238 @@
+{
+  "method": "servicecutter",
+  "run_id": "saved",
+  "service_count": 5,
+  "owners": {
+    "entities": {
+      "Faculty": [
+        0
+      ],
+      "Loan": [
+        0
+      ],
+      "RecommendBook": [
+        0
+      ],
+      "Reserve": [
+        0
+      ],
+      "Student": [
+        0
+      ],
+      "User": [
+        0
+      ],
+      "BookCopy": [
+        1
+      ],
+      "Administrator": [
+        2
+      ],
+      "Book": [
+        3
+      ],
+      "Subject": [
+        3
+      ],
+      "Librarian": [
+        4
+      ]
+    },
+    "use_cases": {
+      "searchBook": [
+        0
+      ],
+      "listBookHistory": [
+        0
+      ],
+      "makeReservation": [
+        0
+      ],
+      "recommendBook": [
+        0
+      ],
+      "cancelReservation": [],
+      "listRecommendBook": [
+        0
+      ],
+      "borrowBook": [
+        0
+      ],
+      "renewBook": [
+        0
+      ],
+      "payOverDueFee": [
+        0
+      ],
+      "returnBook": [
+        0
+      ],
+      "checkOverDueandComputeOverDueFee": [
+        0
+      ],
+      "dueSoonNotification": [
+        0
+      ],
+      "countDownSuspensionDay": [
+        0
+      ],
+      "sendNotificationEmail": [
+        2
+      ]
+    },
+    "operations": {
+      "LibraryManagementSystem::addBookCopy": [
+        0
+      ],
+      "LibraryManagementSystem::borrowBook": [
+        0
+      ],
+      "LibraryManagementSystem::cannelReservation": [
+        0
+      ],
+      "LibraryManagementSystem::checkOverDueandComputeOverDueFee": [
+        0
+      ],
+      "LibraryManagementSystem::countDownSuspensionDay": [
+        0
+      ],
+      "LibraryManagementSystem::deleteBookCopy": [
+        0
+      ],
+      "LibraryManagementSystem::dueSoonNotification": [
+        0
+      ],
+      "LibraryManagementSystem::makeReservation": [
+        0
+      ],
+      "LibraryManagementSystem::payOverDueFee": [
+        0
+      ],
+      "LibraryManagementSystem::queryBookCopy": [
+        0
+      ],
+      "LibraryManagementSystem::recommendBook": [
+        0
+      ],
+      "LibraryManagementSystem::renewBook": [
+        0
+      ],
+      "LibraryManagementSystem::returnBook": [
+        0
+      ],
+      "ListBookHistory::listBorrowHistory": [
+        0
+      ],
+      "ListBookHistory::listHodingBook": [
+        0
+      ],
+      "ListBookHistory::listOverDueBook": [
+        0
+      ],
+      "ListBookHistory::listRecommendBook": [
+        0
+      ],
+      "ListBookHistory::listReservationBook": [
+        0
+      ],
+      "ManageBookCRUDService::createBook": [
+        0
+      ],
+      "ManageBookCRUDService::deleteBook": [
+        0
+      ],
+      "ManageBookCRUDService::modifyBook": [
+        0
+      ],
+      "ManageBookCRUDService::queryBook": [
+        0
+      ],
+      "ManageBookCopyCRUDService::addBookCopy": [
+        0
+      ],
+      "ManageBookCopyCRUDService::deleteBookCopy": [
+        0
+      ],
+      "ManageBookCopyCRUDService::modifyBookCopy": [
+        0
+      ],
+      "ManageBookCopyCRUDService::queryBookCopy": [
+        0
+      ],
+      "ManageLibrarianCRUDService::createLibrarian": [
+        0
+      ],
+      "ManageLibrarianCRUDService::deleteLibrarian": [
+        0
+      ],
+      "ManageLibrarianCRUDService::modifyLibrarian": [
+        0
+      ],
+      "ManageLibrarianCRUDService::queryLibrarian": [
+        0
+      ],
+      "ManageSubjectCRUDService::createSubject": [
+        0
+      ],
+      "ManageSubjectCRUDService::deleteSubject": [
+        0
+      ],
+      "ManageSubjectCRUDService::modifySubject": [
+        0
+      ],
+      "ManageSubjectCRUDService::querySubject": [
+        0
+      ],
+      "ManageUserCRUDService::createFaculty": [
+        0
+      ],
+      "ManageUserCRUDService::createStudent": [
+        0
+      ],
+      "ManageUserCRUDService::createUser": [
+        0
+      ],
+      "ManageUserCRUDService::deleteUser": [
+        0
+      ],
+      "ManageUserCRUDService::modifyFaculty": [
+        0
+      ],
+      "ManageUserCRUDService::modifyStudent": [
+        0
+      ],
+      "ManageUserCRUDService::modifyUser": [
+        0
+      ],
+      "ManageUserCRUDService::queryUser": [
+        0
+      ],
+      "SearchBook::searchBookByAuthor": [
+        0
+      ],
+      "SearchBook::searchBookByBarCode": [
+        0
+      ],
+      "SearchBook::searchBookByISBN": [
+        0
+      ],
+      "SearchBook::searchBookBySubject": [
+        0
+      ],
+      "SearchBook::searchBookByTitle": [
+        0
+      ],
+      "ThirdPartServices::sendNotificationEmail": [
+        2
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Library/servicecutter/decomposition.json",
+    "sha256": "c52fdcb64116b47a77b3254fb4d989727282133c21f99419e35875b238e3dfd2",
+    "saved_partition_retained": true,
+    "no_entity_hardening_or_completion": true,
+    "operation_ownership": "explicit operation partition if present; otherwise saved source-service ownership",
+    "uc_ownership": "saved UC owner > explicit relatedService > unanimous observed operation ownership; no voting or fallback"
+  }
+}

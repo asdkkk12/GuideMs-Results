@@ -1,0 +1,537 @@
+{
+  "case": "light-reading",
+  "sampleCount": 10,
+  "selectedConfig": "C5",
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "normalization": {
+    "max": [
+      7.6667,
+      -0.0379,
+      0.1432,
+      -0.0,
+      0.2056
+    ],
+    "min": [
+      -0.0,
+      -0.4433,
+      -0.3198,
+      -0.75,
+      -0.4498
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1,
+      1.1,
+      1.1
+    ],
+    "zeroSpan": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "edPolicy": "same frozen calibration loss normalization used by Quality.Normalization; ideal 0; no clipping; zero-span denominator 1; per-run ED then mean and sample SD; case-specific scales; no cross-case ED ranking",
+  "aggregates": {
+    "MS_Num": {
+      "mean": 8,
+      "sampleSD": 1.247219128924647
+    },
+    "IFN": {
+      "mean": 2.68242,
+      "sampleSD": 0.3720478248827696
+    },
+    "CHD": {
+      "mean": 0.28137,
+      "sampleSD": 0.035571931818968346
+    },
+    "Instability": {
+      "mean": 0.48395,
+      "sampleSD": 0.05865831853482789
+    },
+    "UCM": {
+      "mean": 0.25146999999999997,
+      "sampleSD": 0.040105445737178606
+    },
+    "CMQ": {
+      "mean": 0.24254,
+      "sampleSD": 0.06886921905563714
+    },
+    "ED": {
+      "mean": 0.7511394435684307,
+      "sampleSD": 0.03057551451151188
+    },
+    "HV": {
+      "mean": 0.7091928074636561,
+      "sampleSD": 0.03231824772658945
+    }
+  },
+  "rankings": {
+    "IFN": [
+      {
+        "seed": 103,
+        "value": 2.0
+      },
+      {
+        "seed": 113,
+        "value": 2.2857
+      },
+      {
+        "seed": 131,
+        "value": 2.5
+      },
+      {
+        "seed": 127,
+        "value": 2.6
+      },
+      {
+        "seed": 101,
+        "value": 2.625
+      },
+      {
+        "seed": 137,
+        "value": 2.75
+      },
+      {
+        "seed": 109,
+        "value": 2.7778
+      },
+      {
+        "seed": 139,
+        "value": 3.0
+      },
+      {
+        "seed": 149,
+        "value": 3.0
+      },
+      {
+        "seed": 107,
+        "value": 3.2857
+      }
+    ],
+    "CHD": [
+      {
+        "seed": 131,
+        "value": 0.349
+      },
+      {
+        "seed": 113,
+        "value": 0.3403
+      },
+      {
+        "seed": 149,
+        "value": 0.2893
+      },
+      {
+        "seed": 127,
+        "value": 0.2731
+      },
+      {
+        "seed": 109,
+        "value": 0.2723
+      },
+      {
+        "seed": 139,
+        "value": 0.2678
+      },
+      {
+        "seed": 137,
+        "value": 0.2645
+      },
+      {
+        "seed": 101,
+        "value": 0.2625
+      },
+      {
+        "seed": 107,
+        "value": 0.2485
+      },
+      {
+        "seed": 103,
+        "value": 0.2464
+      }
+    ],
+    "Instability": [
+      {
+        "seed": 103,
+        "value": 0.619
+      },
+      {
+        "seed": 131,
+        "value": 0.5278
+      },
+      {
+        "seed": 107,
+        "value": 0.5017
+      },
+      {
+        "seed": 139,
+        "value": 0.4926
+      },
+      {
+        "seed": 113,
+        "value": 0.4857
+      },
+      {
+        "seed": 149,
+        "value": 0.4722
+      },
+      {
+        "seed": 101,
+        "value": 0.4583
+      },
+      {
+        "seed": 137,
+        "value": 0.4313
+      },
+      {
+        "seed": 109,
+        "value": 0.4259
+      },
+      {
+        "seed": 127,
+        "value": 0.425
+      }
+    ],
+    "UCM": [
+      {
+        "seed": 127,
+        "value": 0.306
+      },
+      {
+        "seed": 109,
+        "value": 0.2923
+      },
+      {
+        "seed": 107,
+        "value": 0.2828
+      },
+      {
+        "seed": 137,
+        "value": 0.2827
+      },
+      {
+        "seed": 103,
+        "value": 0.2605
+      },
+      {
+        "seed": 139,
+        "value": 0.2482
+      },
+      {
+        "seed": 101,
+        "value": 0.2372
+      },
+      {
+        "seed": 149,
+        "value": 0.2098
+      },
+      {
+        "seed": 131,
+        "value": 0.2022
+      },
+      {
+        "seed": 113,
+        "value": 0.193
+      }
+    ],
+    "CMQ": [
+      {
+        "seed": 149,
+        "value": 0.3814
+      },
+      {
+        "seed": 127,
+        "value": 0.2893
+      },
+      {
+        "seed": 139,
+        "value": 0.2867
+      },
+      {
+        "seed": 107,
+        "value": 0.2858
+      },
+      {
+        "seed": 109,
+        "value": 0.2315
+      },
+      {
+        "seed": 137,
+        "value": 0.2307
+      },
+      {
+        "seed": 101,
+        "value": 0.209
+      },
+      {
+        "seed": 131,
+        "value": 0.186
+      },
+      {
+        "seed": 103,
+        "value": 0.1626
+      },
+      {
+        "seed": 113,
+        "value": 0.1624
+      }
+    ],
+    "ED": [
+      {
+        "seed": 131,
+        "value": 0.6888007369461183
+      },
+      {
+        "seed": 127,
+        "value": 0.7290574107238933
+      },
+      {
+        "seed": 103,
+        "value": 0.730177524296362
+      },
+      {
+        "seed": 113,
+        "value": 0.739402373619881
+      },
+      {
+        "seed": 139,
+        "value": 0.7470201153260084
+      },
+      {
+        "seed": 149,
+        "value": 0.7657751640285344
+      },
+      {
+        "seed": 109,
+        "value": 0.7681509978872666
+      },
+      {
+        "seed": 107,
+        "value": 0.7710298371929298
+      },
+      {
+        "seed": 137,
+        "value": 0.7783242490487345
+      },
+      {
+        "seed": 101,
+        "value": 0.7936560266145779
+      }
+    ]
+  },
+  "runs": [
+    {
+      "seed": 101,
+      "MS_Num": 8,
+      "HV": 0.6685318075427109,
+      "evaluations": 96195,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-101.json",
+      "sha256": "908441a21f4503fd23a45f1c6f2eaca9ad21123a9d4fef0a8551127d295fd2e4",
+      "IFN": 2.625,
+      "CHD": 0.2625,
+      "CMQ": 0.209,
+      "Instability": 0.4583,
+      "UCM": 0.2372,
+      "ED": 0.7936560266145779,
+      "normalizedLosses": [
+        0.3423898156964535,
+        0.44597927972372964,
+        0.23930885529157664,
+        0.38893333333333335,
+        0.324382056759231
+      ]
+    },
+    {
+      "seed": 103,
+      "MS_Num": 7,
+      "HV": 0.7577663892128509,
+      "evaluations": 96198,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-103.json",
+      "sha256": "4ee3041a53e618a04fe5152d209879b5d39b62b0273147ac451ad93b269bf6cf",
+      "IFN": 2.0,
+      "CHD": 0.2464,
+      "CMQ": 0.1626,
+      "Instability": 0.619,
+      "UCM": 0.2605,
+      "ED": 0.730177524296362,
+      "normalizedLosses": [
+        0.2608684310068217,
+        0.4856931425752343,
+        0.33952483801295896,
+        0.17466666666666666,
+        0.2888312480927677
+      ]
+    },
+    {
+      "seed": 107,
+      "MS_Num": 7,
+      "HV": 0.6725335210181628,
+      "evaluations": 96215,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-107.json",
+      "sha256": "55a98e83a35f5ba33384ae37e2c160aac424d247b014c420d46579c83ee32ab8",
+      "IFN": 3.2857,
+      "CHD": 0.2485,
+      "CMQ": 0.2858,
+      "Instability": 0.5017,
+      "UCM": 0.2828,
+      "ED": 0.7710298371929298,
+      "normalizedLosses": [
+        0.42856770187955706,
+        0.48051307350764677,
+        0.07343412526997835,
+        0.3310666666666666,
+        0.25480622520598106
+      ]
+    },
+    {
+      "seed": 109,
+      "MS_Num": 9,
+      "HV": 0.7363880532720232,
+      "evaluations": 96210,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-109.json",
+      "sha256": "8cf7ce42998644ad6af9dc14b42f91301d3f816ce34ae503d79931adf9506ac7",
+      "IFN": 2.7778,
+      "CHD": 0.2723,
+      "CMQ": 0.2315,
+      "Instability": 0.4259,
+      "UCM": 0.2923,
+      "ED": 0.7681509978872666,
+      "normalizedLosses": [
+        0.3623201638253747,
+        0.42180562407498773,
+        0.19071274298056148,
+        0.4321333333333333,
+        0.24031126029905397
+      ]
+    },
+    {
+      "seed": 113,
+      "MS_Num": 7,
+      "HV": 0.7433037937936074,
+      "evaluations": 96199,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-113.json",
+      "sha256": "ad78b354543b15ebfc37dad0d909974619a9a21b2d74632bfc56f61a2fe5e33b",
+      "IFN": 2.2857,
+      "CHD": 0.3403,
+      "CMQ": 0.1624,
+      "Instability": 0.4857,
+      "UCM": 0.193,
+      "ED": 0.739402373619881,
+      "normalizedLosses": [
+        0.2981334863761462,
+        0.2540700542673903,
+        0.33995680345572354,
+        0.3524,
+        0.3918217882209338
+      ]
+    },
+    {
+      "seed": 127,
+      "MS_Num": 10,
+      "HV": 0.6920495580142619,
+      "evaluations": 96210,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-127.json",
+      "sha256": "e0c4997645d13e2e434f875730c074676f4d0443fb7fe66bb278dcc0e9092b03",
+      "IFN": 2.6,
+      "CHD": 0.2731,
+      "CMQ": 0.2893,
+      "Instability": 0.425,
+      "UCM": 0.306,
+      "ED": 0.7290574107238933,
+      "normalizedLosses": [
+        0.33912896030886824,
+        0.4198322644301924,
+        0.06587473002159822,
+        0.43333333333333335,
+        0.2194079951174855
+      ]
+    },
+    {
+      "seed": 131,
+      "MS_Num": 6,
+      "HV": 0.7177711981508014,
+      "evaluations": 96234,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-131.json",
+      "sha256": "70cb2e7dba15a9f53e9ea62e739dd9560eb1b0e19c6c30ff8712080cf41bf594",
+      "IFN": 2.5,
+      "CHD": 0.349,
+      "CMQ": 0.186,
+      "Instability": 0.5278,
+      "UCM": 0.2022,
+      "ED": 0.6888007369461183,
+      "normalizedLosses": [
+        0.32608553875852714,
+        0.23260976813024184,
+        0.2889848812095032,
+        0.2962666666666666,
+        0.37778455904790964
+      ]
+    },
+    {
+      "seed": 137,
+      "MS_Num": 8,
+      "HV": 0.6749227516001626,
+      "evaluations": 96215,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-137.json",
+      "sha256": "632ca5a2d15d50a31dd4bbb5ef16f5dfe2b61f4b374d83865c7d72fef49bd9c9",
+      "IFN": 2.75,
+      "CHD": 0.2645,
+      "CMQ": 0.2307,
+      "Instability": 0.4313,
+      "UCM": 0.2827,
+      "ED": 0.7783242490487345,
+      "normalizedLosses": [
+        0.35869409263437985,
+        0.4410458806117415,
+        0.19244060475161986,
+        0.42493333333333333,
+        0.2549588037839487
+      ]
+    },
+    {
+      "seed": 139,
+      "MS_Num": 9,
+      "HV": 0.6978114197243768,
+      "evaluations": 96214,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-139.json",
+      "sha256": "f9819448458adf786cee1fa8203cc31f05d0a2e55e57446ec13b6546d816c970",
+      "IFN": 3.0,
+      "CHD": 0.2678,
+      "CMQ": 0.2867,
+      "Instability": 0.4926,
+      "UCM": 0.2482,
+      "ED": 0.7470201153260084,
+      "normalizedLosses": [
+        0.3913026465102326,
+        0.43290577207696107,
+        0.07149028077753772,
+        0.3432,
+        0.30759841318278913
+      ]
+    },
+    {
+      "seed": 149,
+      "MS_Num": 9,
+      "HV": 0.7308495823076032,
+      "evaluations": 96221,
+      "runFile": "light-reading/experiment/LightReading/online-jev/guidance-jev/run-jev-149.json",
+      "sha256": "6269ded6b6e0b04c13fc89d247942ce7c1989f0c15035f67140c65ded6279142",
+      "IFN": 3.0,
+      "CHD": 0.2893,
+      "CMQ": 0.3814,
+      "Instability": 0.4722,
+      "UCM": 0.2098,
+      "ED": 0.7657751640285344,
+      "normalizedLosses": [
+        0.3913026465102326,
+        0.37987173162308835,
+        -0.1330453563714904,
+        0.3704,
+        0.366188587122368
+      ]
+    }
+  ]
+}

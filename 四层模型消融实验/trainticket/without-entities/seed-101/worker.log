@@ -1,0 +1,1845 @@
+		Train : Train Association
+Train
+		Route : Route Association
+Route
+		Info : PriceInfo* Association
+PriceInfo
+		Train : Train Association
+Train
+		Route : Route Association
+Route
+		AssurancetoAssuranceTypeBean : AssuranceTypeBean* Association
+AssuranceTypeBean
+		AssurancetoPlainAssurance : PlainAssurance* Association
+PlainAssurance
+		BelongedToUser : User Association
+User
+		Own : Assurance* Association
+Assurance
+		BelongedUser : User Association
+User
+		BelongedUser : User Association
+User
+		BelongedUser : User Association
+User
+		Accout : Accout Association
+Accout
+		Accout : Accout Association
+Accout
+		Order : Order Association
+Order
+		AlterInfo : OrderAlterInfo* Association
+OrderAlterInfo
+		OrderInfo : OrderInfo Association
+OrderInfo
+		NewOrderInfo : Order Association
+Order
+		Order : Order Association
+Order
+		Balances : Balance* Association
+Balance
+		Consigns : Consign* Association
+Consign
+		Price : ConsignPrice Association
+ConsignPrice
+		Record : ConsignRecord* Association
+ConsignRecord
+		Consign : Consign Association
+Consign
+		ConsignRecord : ConsignRecord Association
+ConsignRecord
+		Info : DeliveryInfo* Association
+DeliveryInfo
+		Delivery : Delivery Association
+Delivery
+		Food : Food* Association
+Food
+		Food : Food* Association
+Food
+		Accout : Accout* Association
+Accout
+		PaymentInfo : OutsidePaymentInfo* Association
+OutsidePaymentInfo
+		Info : PaymentInfo* Association
+PaymentInfo
+		Payment : Payment Association
+Payment
+		Info : RouteInfo* Association
+RouteInfo
+		Food : Food* Association
+Food
+		Stations : Station* Association
+Station
+		Trip : Trip Association
+Trip
+		TripId : TripId Association
+TripId
+		Train : Train Association
+Train
+		Route : Route Association
+Route
+		Trip : Trip Association
+Trip
+		Train : Train Association
+Train
+		TripResponse : TripResponse Association
+TripResponse
+		Trip : Trip Association
+Trip
+		TripId : TripId Association
+TripId
+		Trip : Trip Association
+Trip
+		Train : Train Association
+Train
+		Station : Station* Association
+Station
+		Seat : Seat* Association
+Seat
+		TripResponse : TripResponse* Association
+TripResponse
+		Accout : Accout Association
+Accout
+		Train : Train Association
+Train
+		Seat : Seat Association
+Seat
+		Trip : Trip Association
+Trip
+		Accout : Accout Association
+Accout
+		Seat : Seat Association
+Seat
+order_create_success order_create_success
+order_create_success order_cancel_success
+order_create_success order_changed_success
+order_create_success preserve_success
+order_cancel_success order_create_success
+order_cancel_success order_cancel_success
+order_cancel_success order_changed_success
+order_cancel_success preserve_success
+order_changed_success order_create_success
+order_changed_success order_cancel_success
+order_changed_success order_changed_success
+order_changed_success preserve_success
+preserve_success order_create_success
+preserve_success order_cancel_success
+preserve_success order_changed_success
+preserve_success preserve_success
+getLeftTicketOfInterval getLeftTicketOfInterval
+getLeftTicketOfInterval cancelTicket
+getLeftTicketOfInterval getQuickestRoutes
+getLeftTicketOfInterval drawBack
+getLeftTicketOfInterval getCheapestRoutes
+getLeftTicketOfInterval getTransferResult
+getLeftTicketOfInterval pay
+getLeftTicketOfInterval addMoney
+getLeftTicketOfInterval executeTicket
+getLeftTicketOfInterval preserve
+getLeftTicketOfInterval queryForTravel
+getLeftTicketOfInterval getByCheapestTravel
+getLeftTicketOfInterval payDifference
+getLeftTicketOfInterval createAccout
+getLeftTicketOfInterval getByMinStation
+getLeftTicketOfInterval getByQuickestTravel
+getLeftTicketOfInterval rebook
+getLeftTicketOfInterval getPriceByWeightAndRegion
+getLeftTicketOfInterval getFoodStores
+getLeftTicketOfInterval getTrainFood
+getLeftTicketOfInterval getMinStopStations
+cancelTicket getLeftTicketOfInterval
+cancelTicket cancelTicket
+cancelTicket getQuickestRoutes
+cancelTicket drawBack
+cancelTicket getCheapestRoutes
+cancelTicket getTransferResult
+cancelTicket pay
+cancelTicket addMoney
+cancelTicket executeTicket
+cancelTicket preserve
+cancelTicket queryForTravel
+cancelTicket getByCheapestTravel
+cancelTicket payDifference
+cancelTicket createAccout
+cancelTicket getByMinStation
+cancelTicket getByQuickestTravel
+cancelTicket rebook
+cancelTicket getPriceByWeightAndRegion
+cancelTicket getFoodStores
+cancelTicket getTrainFood
+cancelTicket getMinStopStations
+getQuickestRoutes getLeftTicketOfInterval
+getQuickestRoutes cancelTicket
+getQuickestRoutes getQuickestRoutes
+getQuickestRoutes drawBack
+getQuickestRoutes getCheapestRoutes
+getQuickestRoutes getTransferResult
+getQuickestRoutes pay
+getQuickestRoutes addMoney
+getQuickestRoutes executeTicket
+getQuickestRoutes preserve
+getQuickestRoutes queryForTravel
+getQuickestRoutes getByCheapestTravel
+getQuickestRoutes payDifference
+getQuickestRoutes createAccout
+getQuickestRoutes getByMinStation
+getQuickestRoutes getByQuickestTravel
+getQuickestRoutes rebook
+getQuickestRoutes getPriceByWeightAndRegion
+getQuickestRoutes getFoodStores
+getQuickestRoutes getTrainFood
+getQuickestRoutes getMinStopStations
+drawBack getLeftTicketOfInterval
+drawBack cancelTicket
+drawBack getQuickestRoutes
+drawBack drawBack
+drawBack getCheapestRoutes
+drawBack getTransferResult
+drawBack pay
+drawBack addMoney
+drawBack executeTicket
+drawBack preserve
+drawBack queryForTravel
+drawBack getByCheapestTravel
+drawBack payDifference
+drawBack createAccout
+drawBack getByMinStation
+drawBack getByQuickestTravel
+drawBack rebook
+drawBack getPriceByWeightAndRegion
+drawBack getFoodStores
+drawBack getTrainFood
+drawBack getMinStopStations
+getCheapestRoutes getLeftTicketOfInterval
+getCheapestRoutes cancelTicket
+getCheapestRoutes getQuickestRoutes
+getCheapestRoutes drawBack
+getCheapestRoutes getCheapestRoutes
+getCheapestRoutes getTransferResult
+getCheapestRoutes pay
+getCheapestRoutes addMoney
+getCheapestRoutes executeTicket
+getCheapestRoutes preserve
+getCheapestRoutes queryForTravel
+getCheapestRoutes getByCheapestTravel
+getCheapestRoutes payDifference
+getCheapestRoutes createAccout
+getCheapestRoutes getByMinStation
+getCheapestRoutes getByQuickestTravel
+getCheapestRoutes rebook
+getCheapestRoutes getPriceByWeightAndRegion
+getCheapestRoutes getFoodStores
+getCheapestRoutes getTrainFood
+getCheapestRoutes getMinStopStations
+getTransferResult getLeftTicketOfInterval
+getTransferResult cancelTicket
+getTransferResult getQuickestRoutes
+getTransferResult drawBack
+getTransferResult getCheapestRoutes
+getTransferResult getTransferResult
+getTransferResult pay
+getTransferResult addMoney
+getTransferResult executeTicket
+getTransferResult preserve
+getTransferResult queryForTravel
+getTransferResult getByCheapestTravel
+getTransferResult payDifference
+getTransferResult createAccout
+getTransferResult getByMinStation
+getTransferResult getByQuickestTravel
+getTransferResult rebook
+getTransferResult getPriceByWeightAndRegion
+getTransferResult getFoodStores
+getTransferResult getTrainFood
+getTransferResult getMinStopStations
+pay getLeftTicketOfInterval
+pay cancelTicket
+pay getQuickestRoutes
+pay drawBack
+pay getCheapestRoutes
+pay getTransferResult
+pay pay
+pay addMoney
+pay executeTicket
+pay preserve
+pay queryForTravel
+pay getByCheapestTravel
+pay payDifference
+pay createAccout
+pay getByMinStation
+pay getByQuickestTravel
+pay rebook
+pay getPriceByWeightAndRegion
+pay getFoodStores
+pay getTrainFood
+pay getMinStopStations
+addMoney getLeftTicketOfInterval
+addMoney cancelTicket
+addMoney getQuickestRoutes
+addMoney drawBack
+addMoney getCheapestRoutes
+addMoney getTransferResult
+addMoney pay
+addMoney addMoney
+addMoney executeTicket
+addMoney preserve
+addMoney queryForTravel
+addMoney getByCheapestTravel
+addMoney payDifference
+addMoney createAccout
+addMoney getByMinStation
+addMoney getByQuickestTravel
+addMoney rebook
+addMoney getPriceByWeightAndRegion
+addMoney getFoodStores
+addMoney getTrainFood
+addMoney getMinStopStations
+executeTicket getLeftTicketOfInterval
+executeTicket cancelTicket
+executeTicket getQuickestRoutes
+executeTicket drawBack
+executeTicket getCheapestRoutes
+executeTicket getTransferResult
+executeTicket pay
+executeTicket addMoney
+executeTicket executeTicket
+executeTicket preserve
+executeTicket queryForTravel
+executeTicket getByCheapestTravel
+executeTicket payDifference
+executeTicket createAccout
+executeTicket getByMinStation
+executeTicket getByQuickestTravel
+executeTicket rebook
+executeTicket getPriceByWeightAndRegion
+executeTicket getFoodStores
+executeTicket getTrainFood
+executeTicket getMinStopStations
+preserve getLeftTicketOfInterval
+preserve cancelTicket
+preserve getQuickestRoutes
+preserve drawBack
+preserve getCheapestRoutes
+preserve getTransferResult
+preserve pay
+preserve addMoney
+preserve executeTicket
+preserve preserve
+preserve queryForTravel
+preserve getByCheapestTravel
+preserve payDifference
+preserve createAccout
+preserve getByMinStation
+preserve getByQuickestTravel
+preserve rebook
+preserve getPriceByWeightAndRegion
+preserve getFoodStores
+preserve getTrainFood
+preserve getMinStopStations
+queryForTravel getLeftTicketOfInterval
+queryForTravel cancelTicket
+queryForTravel getQuickestRoutes
+queryForTravel drawBack
+queryForTravel getCheapestRoutes
+queryForTravel getTransferResult
+queryForTravel pay
+queryForTravel addMoney
+queryForTravel executeTicket
+queryForTravel preserve
+queryForTravel queryForTravel
+queryForTravel getByCheapestTravel
+queryForTravel payDifference
+queryForTravel createAccout
+queryForTravel getByMinStation
+queryForTravel getByQuickestTravel
+queryForTravel rebook
+queryForTravel getPriceByWeightAndRegion
+queryForTravel getFoodStores
+queryForTravel getTrainFood
+queryForTravel getMinStopStations
+getByCheapestTravel getLeftTicketOfInterval
+getByCheapestTravel cancelTicket
+getByCheapestTravel getQuickestRoutes
+getByCheapestTravel drawBack
+getByCheapestTravel getCheapestRoutes
+getByCheapestTravel getTransferResult
+getByCheapestTravel pay
+getByCheapestTravel addMoney
+getByCheapestTravel executeTicket
+getByCheapestTravel preserve
+getByCheapestTravel queryForTravel
+getByCheapestTravel getByCheapestTravel
+getByCheapestTravel payDifference
+getByCheapestTravel createAccout
+getByCheapestTravel getByMinStation
+getByCheapestTravel getByQuickestTravel
+getByCheapestTravel rebook
+getByCheapestTravel getPriceByWeightAndRegion
+getByCheapestTravel getFoodStores
+getByCheapestTravel getTrainFood
+getByCheapestTravel getMinStopStations
+payDifference getLeftTicketOfInterval
+payDifference cancelTicket
+payDifference getQuickestRoutes
+payDifference drawBack
+payDifference getCheapestRoutes
+payDifference getTransferResult
+payDifference pay
+payDifference addMoney
+payDifference executeTicket
+payDifference preserve
+payDifference queryForTravel
+payDifference getByCheapestTravel
+payDifference payDifference
+payDifference createAccout
+payDifference getByMinStation
+payDifference getByQuickestTravel
+payDifference rebook
+payDifference getPriceByWeightAndRegion
+payDifference getFoodStores
+payDifference getTrainFood
+payDifference getMinStopStations
+createAccout getLeftTicketOfInterval
+createAccout cancelTicket
+createAccout getQuickestRoutes
+createAccout drawBack
+createAccout getCheapestRoutes
+createAccout getTransferResult
+createAccout pay
+createAccout addMoney
+createAccout executeTicket
+createAccout preserve
+createAccout queryForTravel
+createAccout getByCheapestTravel
+createAccout payDifference
+createAccout createAccout
+createAccout getByMinStation
+createAccout getByQuickestTravel
+createAccout rebook
+createAccout getPriceByWeightAndRegion
+createAccout getFoodStores
+createAccout getTrainFood
+createAccout getMinStopStations
+getByMinStation getLeftTicketOfInterval
+getByMinStation cancelTicket
+getByMinStation getQuickestRoutes
+getByMinStation drawBack
+getByMinStation getCheapestRoutes
+getByMinStation getTransferResult
+getByMinStation pay
+getByMinStation addMoney
+getByMinStation executeTicket
+getByMinStation preserve
+getByMinStation queryForTravel
+getByMinStation getByCheapestTravel
+getByMinStation payDifference
+getByMinStation createAccout
+getByMinStation getByMinStation
+getByMinStation getByQuickestTravel
+getByMinStation rebook
+getByMinStation getPriceByWeightAndRegion
+getByMinStation getFoodStores
+getByMinStation getTrainFood
+getByMinStation getMinStopStations
+getByQuickestTravel getLeftTicketOfInterval
+getByQuickestTravel cancelTicket
+getByQuickestTravel getQuickestRoutes
+getByQuickestTravel drawBack
+getByQuickestTravel getCheapestRoutes
+getByQuickestTravel getTransferResult
+getByQuickestTravel pay
+getByQuickestTravel addMoney
+getByQuickestTravel executeTicket
+getByQuickestTravel preserve
+getByQuickestTravel queryForTravel
+getByQuickestTravel getByCheapestTravel
+getByQuickestTravel payDifference
+getByQuickestTravel createAccout
+getByQuickestTravel getByMinStation
+getByQuickestTravel getByQuickestTravel
+getByQuickestTravel rebook
+getByQuickestTravel getPriceByWeightAndRegion
+getByQuickestTravel getFoodStores
+getByQuickestTravel getTrainFood
+getByQuickestTravel getMinStopStations
+rebook getLeftTicketOfInterval
+rebook cancelTicket
+rebook getQuickestRoutes
+rebook drawBack
+rebook getCheapestRoutes
+rebook getTransferResult
+rebook pay
+rebook addMoney
+rebook executeTicket
+rebook preserve
+rebook queryForTravel
+rebook getByCheapestTravel
+rebook payDifference
+rebook createAccout
+rebook getByMinStation
+rebook getByQuickestTravel
+rebook rebook
+rebook getPriceByWeightAndRegion
+rebook getFoodStores
+rebook getTrainFood
+rebook getMinStopStations
+getPriceByWeightAndRegion getLeftTicketOfInterval
+getPriceByWeightAndRegion cancelTicket
+getPriceByWeightAndRegion getQuickestRoutes
+getPriceByWeightAndRegion drawBack
+getPriceByWeightAndRegion getCheapestRoutes
+getPriceByWeightAndRegion getTransferResult
+getPriceByWeightAndRegion pay
+getPriceByWeightAndRegion addMoney
+getPriceByWeightAndRegion executeTicket
+getPriceByWeightAndRegion preserve
+getPriceByWeightAndRegion queryForTravel
+getPriceByWeightAndRegion getByCheapestTravel
+getPriceByWeightAndRegion payDifference
+getPriceByWeightAndRegion createAccout
+getPriceByWeightAndRegion getByMinStation
+getPriceByWeightAndRegion getByQuickestTravel
+getPriceByWeightAndRegion rebook
+getPriceByWeightAndRegion getPriceByWeightAndRegion
+getPriceByWeightAndRegion getFoodStores
+getPriceByWeightAndRegion getTrainFood
+getPriceByWeightAndRegion getMinStopStations
+getFoodStores getLeftTicketOfInterval
+getFoodStores cancelTicket
+getFoodStores getQuickestRoutes
+getFoodStores drawBack
+getFoodStores getCheapestRoutes
+getFoodStores getTransferResult
+getFoodStores pay
+getFoodStores addMoney
+getFoodStores executeTicket
+getFoodStores preserve
+getFoodStores queryForTravel
+getFoodStores getByCheapestTravel
+getFoodStores payDifference
+getFoodStores createAccout
+getFoodStores getByMinStation
+getFoodStores getByQuickestTravel
+getFoodStores rebook
+getFoodStores getPriceByWeightAndRegion
+getFoodStores getFoodStores
+getFoodStores getTrainFood
+getFoodStores getMinStopStations
+getTrainFood getLeftTicketOfInterval
+getTrainFood cancelTicket
+getTrainFood getQuickestRoutes
+getTrainFood drawBack
+getTrainFood getCheapestRoutes
+getTrainFood getTransferResult
+getTrainFood pay
+getTrainFood addMoney
+getTrainFood executeTicket
+getTrainFood preserve
+getTrainFood queryForTravel
+getTrainFood getByCheapestTravel
+getTrainFood payDifference
+getTrainFood createAccout
+getTrainFood getByMinStation
+getTrainFood getByQuickestTravel
+getTrainFood rebook
+getTrainFood getPriceByWeightAndRegion
+getTrainFood getFoodStores
+getTrainFood getTrainFood
+getTrainFood getMinStopStations
+getMinStopStations getLeftTicketOfInterval
+getMinStopStations cancelTicket
+getMinStopStations getQuickestRoutes
+getMinStopStations drawBack
+getMinStopStations getCheapestRoutes
+getMinStopStations getTransferResult
+getMinStopStations pay
+getMinStopStations addMoney
+getMinStopStations executeTicket
+getMinStopStations preserve
+getMinStopStations queryForTravel
+getMinStopStations getByCheapestTravel
+getMinStopStations payDifference
+getMinStopStations createAccout
+getMinStopStations getByMinStation
+getMinStopStations getByQuickestTravel
+getMinStopStations rebook
+getMinStopStations getPriceByWeightAndRegion
+getMinStopStations getFoodStores
+getMinStopStations getTrainFood
+getMinStopStations getMinStopStations
+updateTripId updateTripId
+updateTripId updateSeatNo
+updateTripId updateDeliveryTime
+updateTripId manageWaitListOrders
+updateTripId manageFoodDelivery
+updateSeatNo updateTripId
+updateSeatNo updateSeatNo
+updateSeatNo updateDeliveryTime
+updateSeatNo manageWaitListOrders
+updateSeatNo manageFoodDelivery
+updateDeliveryTime updateTripId
+updateDeliveryTime updateSeatNo
+updateDeliveryTime updateDeliveryTime
+updateDeliveryTime manageWaitListOrders
+updateDeliveryTime manageFoodDelivery
+manageWaitListOrders updateTripId
+manageWaitListOrders updateSeatNo
+manageWaitListOrders updateDeliveryTime
+manageWaitListOrders manageWaitListOrders
+manageWaitListOrders manageFoodDelivery
+manageFoodDelivery updateTripId
+manageFoodDelivery updateSeatNo
+manageFoodDelivery updateDeliveryTime
+manageFoodDelivery manageWaitListOrders
+manageFoodDelivery manageFoodDelivery
+manageConsignPrice manageConsignPrice
+manageConsignPrice manageConsign
+manageConsign manageConsignPrice
+manageConsign manageConsign
+manageSeat manageSeat
+manageSeat managePrice
+manageSeat manageRoute
+manageSeat executeOrder
+manageSeat manageFood
+manageSeat managePayment
+manageSeat distributeSeat
+manageSeat securityInfoCheck
+manageSeat manageAccout
+manageSeat manageAssurance
+manageSeat manageStation
+manageSeat manageUser
+manageSeat manageSecurityConfig
+manageSeat manageContacts
+manageSeat manageConfig
+manageSeat manageTrain
+manageSeat manageOrder
+manageSeat manageTravel
+managePrice manageSeat
+managePrice managePrice
+managePrice manageRoute
+managePrice executeOrder
+managePrice manageFood
+managePrice managePayment
+managePrice distributeSeat
+managePrice securityInfoCheck
+managePrice manageAccout
+managePrice manageAssurance
+managePrice manageStation
+managePrice manageUser
+managePrice manageSecurityConfig
+managePrice manageContacts
+managePrice manageConfig
+managePrice manageTrain
+managePrice manageOrder
+managePrice manageTravel
+manageRoute manageSeat
+manageRoute managePrice
+manageRoute manageRoute
+manageRoute executeOrder
+manageRoute manageFood
+manageRoute managePayment
+manageRoute distributeSeat
+manageRoute securityInfoCheck
+manageRoute manageAccout
+manageRoute manageAssurance
+manageRoute manageStation
+manageRoute manageUser
+manageRoute manageSecurityConfig
+manageRoute manageContacts
+manageRoute manageConfig
+manageRoute manageTrain
+manageRoute manageOrder
+manageRoute manageTravel
+executeOrder manageSeat
+executeOrder managePrice
+executeOrder manageRoute
+executeOrder executeOrder
+executeOrder manageFood
+executeOrder managePayment
+executeOrder distributeSeat
+executeOrder securityInfoCheck
+executeOrder manageAccout
+executeOrder manageAssurance
+executeOrder manageStation
+executeOrder manageUser
+executeOrder manageSecurityConfig
+executeOrder manageContacts
+executeOrder manageConfig
+executeOrder manageTrain
+executeOrder manageOrder
+executeOrder manageTravel
+manageFood manageSeat
+manageFood managePrice
+manageFood manageRoute
+manageFood executeOrder
+manageFood manageFood
+manageFood managePayment
+manageFood distributeSeat
+manageFood securityInfoCheck
+manageFood manageAccout
+manageFood manageAssurance
+manageFood manageStation
+manageFood manageUser
+manageFood manageSecurityConfig
+manageFood manageContacts
+manageFood manageConfig
+manageFood manageTrain
+manageFood manageOrder
+manageFood manageTravel
+managePayment manageSeat
+managePayment managePrice
+managePayment manageRoute
+managePayment executeOrder
+managePayment manageFood
+managePayment managePayment
+managePayment distributeSeat
+managePayment securityInfoCheck
+managePayment manageAccout
+managePayment manageAssurance
+managePayment manageStation
+managePayment manageUser
+managePayment manageSecurityConfig
+managePayment manageContacts
+managePayment manageConfig
+managePayment manageTrain
+managePayment manageOrder
+managePayment manageTravel
+distributeSeat manageSeat
+distributeSeat managePrice
+distributeSeat manageRoute
+distributeSeat executeOrder
+distributeSeat manageFood
+distributeSeat managePayment
+distributeSeat distributeSeat
+distributeSeat securityInfoCheck
+distributeSeat manageAccout
+distributeSeat manageAssurance
+distributeSeat manageStation
+distributeSeat manageUser
+distributeSeat manageSecurityConfig
+distributeSeat manageContacts
+distributeSeat manageConfig
+distributeSeat manageTrain
+distributeSeat manageOrder
+distributeSeat manageTravel
+securityInfoCheck manageSeat
+securityInfoCheck managePrice
+securityInfoCheck manageRoute
+securityInfoCheck executeOrder
+securityInfoCheck manageFood
+securityInfoCheck managePayment
+securityInfoCheck distributeSeat
+securityInfoCheck securityInfoCheck
+securityInfoCheck manageAccout
+securityInfoCheck manageAssurance
+securityInfoCheck manageStation
+securityInfoCheck manageUser
+securityInfoCheck manageSecurityConfig
+securityInfoCheck manageContacts
+securityInfoCheck manageConfig
+securityInfoCheck manageTrain
+securityInfoCheck manageOrder
+securityInfoCheck manageTravel
+manageAccout manageSeat
+manageAccout managePrice
+manageAccout manageRoute
+manageAccout executeOrder
+manageAccout manageFood
+manageAccout managePayment
+manageAccout distributeSeat
+manageAccout securityInfoCheck
+manageAccout manageAccout
+manageAccout manageAssurance
+manageAccout manageStation
+manageAccout manageUser
+manageAccout manageSecurityConfig
+manageAccout manageContacts
+manageAccout manageConfig
+manageAccout manageTrain
+manageAccout manageOrder
+manageAccout manageTravel
+manageAssurance manageSeat
+manageAssurance managePrice
+manageAssurance manageRoute
+manageAssurance executeOrder
+manageAssurance manageFood
+manageAssurance managePayment
+manageAssurance distributeSeat
+manageAssurance securityInfoCheck
+manageAssurance manageAccout
+manageAssurance manageAssurance
+manageAssurance manageStation
+manageAssurance manageUser
+manageAssurance manageSecurityConfig
+manageAssurance manageContacts
+manageAssurance manageConfig
+manageAssurance manageTrain
+manageAssurance manageOrder
+manageAssurance manageTravel
+manageStation manageSeat
+manageStation managePrice
+manageStation manageRoute
+manageStation executeOrder
+manageStation manageFood
+manageStation managePayment
+manageStation distributeSeat
+manageStation securityInfoCheck
+manageStation manageAccout
+manageStation manageAssurance
+manageStation manageStation
+manageStation manageUser
+manageStation manageSecurityConfig
+manageStation manageContacts
+manageStation manageConfig
+manageStation manageTrain
+manageStation manageOrder
+manageStation manageTravel
+manageUser manageSeat
+manageUser managePrice
+manageUser manageRoute
+manageUser executeOrder
+manageUser manageFood
+manageUser managePayment
+manageUser distributeSeat
+manageUser securityInfoCheck
+manageUser manageAccout
+manageUser manageAssurance
+manageUser manageStation
+manageUser manageUser
+manageUser manageSecurityConfig
+manageUser manageContacts
+manageUser manageConfig
+manageUser manageTrain
+manageUser manageOrder
+manageUser manageTravel
+manageSecurityConfig manageSeat
+manageSecurityConfig managePrice
+manageSecurityConfig manageRoute
+manageSecurityConfig executeOrder
+manageSecurityConfig manageFood
+manageSecurityConfig managePayment
+manageSecurityConfig distributeSeat
+manageSecurityConfig securityInfoCheck
+manageSecurityConfig manageAccout
+manageSecurityConfig manageAssurance
+manageSecurityConfig manageStation
+manageSecurityConfig manageUser
+manageSecurityConfig manageSecurityConfig
+manageSecurityConfig manageContacts
+manageSecurityConfig manageConfig
+manageSecurityConfig manageTrain
+manageSecurityConfig manageOrder
+manageSecurityConfig manageTravel
+manageContacts manageSeat
+manageContacts managePrice
+manageContacts manageRoute
+manageContacts executeOrder
+manageContacts manageFood
+manageContacts managePayment
+manageContacts distributeSeat
+manageContacts securityInfoCheck
+manageContacts manageAccout
+manageContacts manageAssurance
+manageContacts manageStation
+manageContacts manageUser
+manageContacts manageSecurityConfig
+manageContacts manageContacts
+manageContacts manageConfig
+manageContacts manageTrain
+manageContacts manageOrder
+manageContacts manageTravel
+manageConfig manageSeat
+manageConfig managePrice
+manageConfig manageRoute
+manageConfig executeOrder
+manageConfig manageFood
+manageConfig managePayment
+manageConfig distributeSeat
+manageConfig securityInfoCheck
+manageConfig manageAccout
+manageConfig manageAssurance
+manageConfig manageStation
+manageConfig manageUser
+manageConfig manageSecurityConfig
+manageConfig manageContacts
+manageConfig manageConfig
+manageConfig manageTrain
+manageConfig manageOrder
+manageConfig manageTravel
+manageTrain manageSeat
+manageTrain managePrice
+manageTrain manageRoute
+manageTrain executeOrder
+manageTrain manageFood
+manageTrain managePayment
+manageTrain distributeSeat
+manageTrain securityInfoCheck
+manageTrain manageAccout
+manageTrain manageAssurance
+manageTrain manageStation
+manageTrain manageUser
+manageTrain manageSecurityConfig
+manageTrain manageContacts
+manageTrain manageConfig
+manageTrain manageTrain
+manageTrain manageOrder
+manageTrain manageTravel
+manageOrder manageSeat
+manageOrder managePrice
+manageOrder manageRoute
+manageOrder executeOrder
+manageOrder manageFood
+manageOrder managePayment
+manageOrder distributeSeat
+manageOrder securityInfoCheck
+manageOrder manageAccout
+manageOrder manageAssurance
+manageOrder manageStation
+manageOrder manageUser
+manageOrder manageSecurityConfig
+manageOrder manageContacts
+manageOrder manageConfig
+manageOrder manageTrain
+manageOrder manageOrder
+manageOrder manageTravel
+manageTravel manageSeat
+manageTravel managePrice
+manageTravel manageRoute
+manageTravel executeOrder
+manageTravel manageFood
+manageTravel managePayment
+manageTravel distributeSeat
+manageTravel securityInfoCheck
+manageTravel manageAccout
+manageTravel manageAssurance
+manageTravel manageStation
+manageTravel manageUser
+manageTravel manageSecurityConfig
+manageTravel manageContacts
+manageTravel manageConfig
+manageTravel manageTrain
+manageTravel manageOrder
+manageTravel manageTravel
+		Train : Train Association
+Train
+		Route : Route Association
+Route
+		Info : PriceInfo* Association
+PriceInfo
+		Train : Train Association
+Train
+		Route : Route Association
+Route
+		AssurancetoAssuranceTypeBean : AssuranceTypeBean* Association
+AssuranceTypeBean
+		AssurancetoPlainAssurance : PlainAssurance* Association
+PlainAssurance
+		BelongedToUser : User Association
+User
+		Own : Assurance* Association
+Assurance
+		BelongedUser : User Association
+User
+		BelongedUser : User Association
+User
+		BelongedUser : User Association
+User
+		Accout : Accout Association
+Accout
+		Accout : Accout Association
+Accout
+		Order : Order Association
+Order
+		AlterInfo : OrderAlterInfo* Association
+OrderAlterInfo
+		OrderInfo : OrderInfo Association
+OrderInfo
+		NewOrderInfo : Order Association
+Order
+		Order : Order Association
+Order
+		Balances : Balance* Association
+Balance
+		Consigns : Consign* Association
+Consign
+		Price : ConsignPrice Association
+ConsignPrice
+		Record : ConsignRecord* Association
+ConsignRecord
+		Consign : Consign Association
+Consign
+		ConsignRecord : ConsignRecord Association
+ConsignRecord
+		Info : DeliveryInfo* Association
+DeliveryInfo
+		Delivery : Delivery Association
+Delivery
+		Food : Food* Association
+Food
+		Food : Food* Association
+Food
+		Accout : Accout* Association
+Accout
+		PaymentInfo : OutsidePaymentInfo* Association
+OutsidePaymentInfo
+		Info : PaymentInfo* Association
+PaymentInfo
+		Payment : Payment Association
+Payment
+		Info : RouteInfo* Association
+RouteInfo
+		Food : Food* Association
+Food
+		Stations : Station* Association
+Station
+		Trip : Trip Association
+Trip
+		TripId : TripId Association
+TripId
+		Train : Train Association
+Train
+		Route : Route Association
+Route
+		Trip : Trip Association
+Trip
+		Train : Train Association
+Train
+		TripResponse : TripResponse Association
+TripResponse
+		Trip : Trip Association
+Trip
+		TripId : TripId Association
+TripId
+		Trip : Trip Association
+Trip
+		Train : Train Association
+Train
+		Station : Station* Association
+Station
+		Seat : Seat* Association
+Seat
+		TripResponse : TripResponse* Association
+TripResponse
+		Accout : Accout Association
+Accout
+		Train : Train Association
+Train
+		Seat : Seat Association
+Seat
+		Trip : Trip Association
+Trip
+		Accout : Accout Association
+Accout
+		Seat : Seat Association
+Seat
+order_create_success order_create_success
+order_create_success order_cancel_success
+order_create_success order_changed_success
+order_create_success preserve_success
+order_cancel_success order_create_success
+order_cancel_success order_cancel_success
+order_cancel_success order_changed_success
+order_cancel_success preserve_success
+order_changed_success order_create_success
+order_changed_success order_cancel_success
+order_changed_success order_changed_success
+order_changed_success preserve_success
+preserve_success order_create_success
+preserve_success order_cancel_success
+preserve_success order_changed_success
+preserve_success preserve_success
+getLeftTicketOfInterval getLeftTicketOfInterval
+getLeftTicketOfInterval cancelTicket
+getLeftTicketOfInterval getQuickestRoutes
+getLeftTicketOfInterval drawBack
+getLeftTicketOfInterval getCheapestRoutes
+getLeftTicketOfInterval getTransferResult
+getLeftTicketOfInterval pay
+getLeftTicketOfInterval addMoney
+getLeftTicketOfInterval executeTicket
+getLeftTicketOfInterval preserve
+getLeftTicketOfInterval queryForTravel
+getLeftTicketOfInterval getByCheapestTravel
+getLeftTicketOfInterval payDifference
+getLeftTicketOfInterval createAccout
+getLeftTicketOfInterval getByMinStation
+getLeftTicketOfInterval getByQuickestTravel
+getLeftTicketOfInterval rebook
+getLeftTicketOfInterval getPriceByWeightAndRegion
+getLeftTicketOfInterval getFoodStores
+getLeftTicketOfInterval getTrainFood
+getLeftTicketOfInterval getMinStopStations
+cancelTicket getLeftTicketOfInterval
+cancelTicket cancelTicket
+cancelTicket getQuickestRoutes
+cancelTicket drawBack
+cancelTicket getCheapestRoutes
+cancelTicket getTransferResult
+cancelTicket pay
+cancelTicket addMoney
+cancelTicket executeTicket
+cancelTicket preserve
+cancelTicket queryForTravel
+cancelTicket getByCheapestTravel
+cancelTicket payDifference
+cancelTicket createAccout
+cancelTicket getByMinStation
+cancelTicket getByQuickestTravel
+cancelTicket rebook
+cancelTicket getPriceByWeightAndRegion
+cancelTicket getFoodStores
+cancelTicket getTrainFood
+cancelTicket getMinStopStations
+getQuickestRoutes getLeftTicketOfInterval
+getQuickestRoutes cancelTicket
+getQuickestRoutes getQuickestRoutes
+getQuickestRoutes drawBack
+getQuickestRoutes getCheapestRoutes
+getQuickestRoutes getTransferResult
+getQuickestRoutes pay
+getQuickestRoutes addMoney
+getQuickestRoutes executeTicket
+getQuickestRoutes preserve
+getQuickestRoutes queryForTravel
+getQuickestRoutes getByCheapestTravel
+getQuickestRoutes payDifference
+getQuickestRoutes createAccout
+getQuickestRoutes getByMinStation
+getQuickestRoutes getByQuickestTravel
+getQuickestRoutes rebook
+getQuickestRoutes getPriceByWeightAndRegion
+getQuickestRoutes getFoodStores
+getQuickestRoutes getTrainFood
+getQuickestRoutes getMinStopStations
+drawBack getLeftTicketOfInterval
+drawBack cancelTicket
+drawBack getQuickestRoutes
+drawBack drawBack
+drawBack getCheapestRoutes
+drawBack getTransferResult
+drawBack pay
+drawBack addMoney
+drawBack executeTicket
+drawBack preserve
+drawBack queryForTravel
+drawBack getByCheapestTravel
+drawBack payDifference
+drawBack createAccout
+drawBack getByMinStation
+drawBack getByQuickestTravel
+drawBack rebook
+drawBack getPriceByWeightAndRegion
+drawBack getFoodStores
+drawBack getTrainFood
+drawBack getMinStopStations
+getCheapestRoutes getLeftTicketOfInterval
+getCheapestRoutes cancelTicket
+getCheapestRoutes getQuickestRoutes
+getCheapestRoutes drawBack
+getCheapestRoutes getCheapestRoutes
+getCheapestRoutes getTransferResult
+getCheapestRoutes pay
+getCheapestRoutes addMoney
+getCheapestRoutes executeTicket
+getCheapestRoutes preserve
+getCheapestRoutes queryForTravel
+getCheapestRoutes getByCheapestTravel
+getCheapestRoutes payDifference
+getCheapestRoutes createAccout
+getCheapestRoutes getByMinStation
+getCheapestRoutes getByQuickestTravel
+getCheapestRoutes rebook
+getCheapestRoutes getPriceByWeightAndRegion
+getCheapestRoutes getFoodStores
+getCheapestRoutes getTrainFood
+getCheapestRoutes getMinStopStations
+getTransferResult getLeftTicketOfInterval
+getTransferResult cancelTicket
+getTransferResult getQuickestRoutes
+getTransferResult drawBack
+getTransferResult getCheapestRoutes
+getTransferResult getTransferResult
+getTransferResult pay
+getTransferResult addMoney
+getTransferResult executeTicket
+getTransferResult preserve
+getTransferResult queryForTravel
+getTransferResult getByCheapestTravel
+getTransferResult payDifference
+getTransferResult createAccout
+getTransferResult getByMinStation
+getTransferResult getByQuickestTravel
+getTransferResult rebook
+getTransferResult getPriceByWeightAndRegion
+getTransferResult getFoodStores
+getTransferResult getTrainFood
+getTransferResult getMinStopStations
+pay getLeftTicketOfInterval
+pay cancelTicket
+pay getQuickestRoutes
+pay drawBack
+pay getCheapestRoutes
+pay getTransferResult
+pay pay
+pay addMoney
+pay executeTicket
+pay preserve
+pay queryForTravel
+pay getByCheapestTravel
+pay payDifference
+pay createAccout
+pay getByMinStation
+pay getByQuickestTravel
+pay rebook
+pay getPriceByWeightAndRegion
+pay getFoodStores
+pay getTrainFood
+pay getMinStopStations
+addMoney getLeftTicketOfInterval
+addMoney cancelTicket
+addMoney getQuickestRoutes
+addMoney drawBack
+addMoney getCheapestRoutes
+addMoney getTransferResult
+addMoney pay
+addMoney addMoney
+addMoney executeTicket
+addMoney preserve
+addMoney queryForTravel
+addMoney getByCheapestTravel
+addMoney payDifference
+addMoney createAccout
+addMoney getByMinStation
+addMoney getByQuickestTravel
+addMoney rebook
+addMoney getPriceByWeightAndRegion
+addMoney getFoodStores
+addMoney getTrainFood
+addMoney getMinStopStations
+executeTicket getLeftTicketOfInterval
+executeTicket cancelTicket
+executeTicket getQuickestRoutes
+executeTicket drawBack
+executeTicket getCheapestRoutes
+executeTicket getTransferResult
+executeTicket pay
+executeTicket addMoney
+executeTicket executeTicket
+executeTicket preserve
+executeTicket queryForTravel
+executeTicket getByCheapestTravel
+executeTicket payDifference
+executeTicket createAccout
+executeTicket getByMinStation
+executeTicket getByQuickestTravel
+executeTicket rebook
+executeTicket getPriceByWeightAndRegion
+executeTicket getFoodStores
+executeTicket getTrainFood
+executeTicket getMinStopStations
+preserve getLeftTicketOfInterval
+preserve cancelTicket
+preserve getQuickestRoutes
+preserve drawBack
+preserve getCheapestRoutes
+preserve getTransferResult
+preserve pay
+preserve addMoney
+preserve executeTicket
+preserve preserve
+preserve queryForTravel
+preserve getByCheapestTravel
+preserve payDifference
+preserve createAccout
+preserve getByMinStation
+preserve getByQuickestTravel
+preserve rebook
+preserve getPriceByWeightAndRegion
+preserve getFoodStores
+preserve getTrainFood
+preserve getMinStopStations
+queryForTravel getLeftTicketOfInterval
+queryForTravel cancelTicket
+queryForTravel getQuickestRoutes
+queryForTravel drawBack
+queryForTravel getCheapestRoutes
+queryForTravel getTransferResult
+queryForTravel pay
+queryForTravel addMoney
+queryForTravel executeTicket
+queryForTravel preserve
+queryForTravel queryForTravel
+queryForTravel getByCheapestTravel
+queryForTravel payDifference
+queryForTravel createAccout
+queryForTravel getByMinStation
+queryForTravel getByQuickestTravel
+queryForTravel rebook
+queryForTravel getPriceByWeightAndRegion
+queryForTravel getFoodStores
+queryForTravel getTrainFood
+queryForTravel getMinStopStations
+getByCheapestTravel getLeftTicketOfInterval
+getByCheapestTravel cancelTicket
+getByCheapestTravel getQuickestRoutes
+getByCheapestTravel drawBack
+getByCheapestTravel getCheapestRoutes
+getByCheapestTravel getTransferResult
+getByCheapestTravel pay
+getByCheapestTravel addMoney
+getByCheapestTravel executeTicket
+getByCheapestTravel preserve
+getByCheapestTravel queryForTravel
+getByCheapestTravel getByCheapestTravel
+getByCheapestTravel payDifference
+getByCheapestTravel createAccout
+getByCheapestTravel getByMinStation
+getByCheapestTravel getByQuickestTravel
+getByCheapestTravel rebook
+getByCheapestTravel getPriceByWeightAndRegion
+getByCheapestTravel getFoodStores
+getByCheapestTravel getTrainFood
+getByCheapestTravel getMinStopStations
+payDifference getLeftTicketOfInterval
+payDifference cancelTicket
+payDifference getQuickestRoutes
+payDifference drawBack
+payDifference getCheapestRoutes
+payDifference getTransferResult
+payDifference pay
+payDifference addMoney
+payDifference executeTicket
+payDifference preserve
+payDifference queryForTravel
+payDifference getByCheapestTravel
+payDifference payDifference
+payDifference createAccout
+payDifference getByMinStation
+payDifference getByQuickestTravel
+payDifference rebook
+payDifference getPriceByWeightAndRegion
+payDifference getFoodStores
+payDifference getTrainFood
+payDifference getMinStopStations
+createAccout getLeftTicketOfInterval
+createAccout cancelTicket
+createAccout getQuickestRoutes
+createAccout drawBack
+createAccout getCheapestRoutes
+createAccout getTransferResult
+createAccout pay
+createAccout addMoney
+createAccout executeTicket
+createAccout preserve
+createAccout queryForTravel
+createAccout getByCheapestTravel
+createAccout payDifference
+createAccout createAccout
+createAccout getByMinStation
+createAccout getByQuickestTravel
+createAccout rebook
+createAccout getPriceByWeightAndRegion
+createAccout getFoodStores
+createAccout getTrainFood
+createAccout getMinStopStations
+getByMinStation getLeftTicketOfInterval
+getByMinStation cancelTicket
+getByMinStation getQuickestRoutes
+getByMinStation drawBack
+getByMinStation getCheapestRoutes
+getByMinStation getTransferResult
+getByMinStation pay
+getByMinStation addMoney
+getByMinStation executeTicket
+getByMinStation preserve
+getByMinStation queryForTravel
+getByMinStation getByCheapestTravel
+getByMinStation payDifference
+getByMinStation createAccout
+getByMinStation getByMinStation
+getByMinStation getByQuickestTravel
+getByMinStation rebook
+getByMinStation getPriceByWeightAndRegion
+getByMinStation getFoodStores
+getByMinStation getTrainFood
+getByMinStation getMinStopStations
+getByQuickestTravel getLeftTicketOfInterval
+getByQuickestTravel cancelTicket
+getByQuickestTravel getQuickestRoutes
+getByQuickestTravel drawBack
+getByQuickestTravel getCheapestRoutes
+getByQuickestTravel getTransferResult
+getByQuickestTravel pay
+getByQuickestTravel addMoney
+getByQuickestTravel executeTicket
+getByQuickestTravel preserve
+getByQuickestTravel queryForTravel
+getByQuickestTravel getByCheapestTravel
+getByQuickestTravel payDifference
+getByQuickestTravel createAccout
+getByQuickestTravel getByMinStation
+getByQuickestTravel getByQuickestTravel
+getByQuickestTravel rebook
+getByQuickestTravel getPriceByWeightAndRegion
+getByQuickestTravel getFoodStores
+getByQuickestTravel getTrainFood
+getByQuickestTravel getMinStopStations
+rebook getLeftTicketOfInterval
+rebook cancelTicket
+rebook getQuickestRoutes
+rebook drawBack
+rebook getCheapestRoutes
+rebook getTransferResult
+rebook pay
+rebook addMoney
+rebook executeTicket
+rebook preserve
+rebook queryForTravel
+rebook getByCheapestTravel
+rebook payDifference
+rebook createAccout
+rebook getByMinStation
+rebook getByQuickestTravel
+rebook rebook
+rebook getPriceByWeightAndRegion
+rebook getFoodStores
+rebook getTrainFood
+rebook getMinStopStations
+getPriceByWeightAndRegion getLeftTicketOfInterval
+getPriceByWeightAndRegion cancelTicket
+getPriceByWeightAndRegion getQuickestRoutes
+getPriceByWeightAndRegion drawBack
+getPriceByWeightAndRegion getCheapestRoutes
+getPriceByWeightAndRegion getTransferResult
+getPriceByWeightAndRegion pay
+getPriceByWeightAndRegion addMoney
+getPriceByWeightAndRegion executeTicket
+getPriceByWeightAndRegion preserve
+getPriceByWeightAndRegion queryForTravel
+getPriceByWeightAndRegion getByCheapestTravel
+getPriceByWeightAndRegion payDifference
+getPriceByWeightAndRegion createAccout
+getPriceByWeightAndRegion getByMinStation
+getPriceByWeightAndRegion getByQuickestTravel
+getPriceByWeightAndRegion rebook
+getPriceByWeightAndRegion getPriceByWeightAndRegion
+getPriceByWeightAndRegion getFoodStores
+getPriceByWeightAndRegion getTrainFood
+getPriceByWeightAndRegion getMinStopStations
+getFoodStores getLeftTicketOfInterval
+getFoodStores cancelTicket
+getFoodStores getQuickestRoutes
+getFoodStores drawBack
+getFoodStores getCheapestRoutes
+getFoodStores getTransferResult
+getFoodStores pay
+getFoodStores addMoney
+getFoodStores executeTicket
+getFoodStores preserve
+getFoodStores queryForTravel
+getFoodStores getByCheapestTravel
+getFoodStores payDifference
+getFoodStores createAccout
+getFoodStores getByMinStation
+getFoodStores getByQuickestTravel
+getFoodStores rebook
+getFoodStores getPriceByWeightAndRegion
+getFoodStores getFoodStores
+getFoodStores getTrainFood
+getFoodStores getMinStopStations
+getTrainFood getLeftTicketOfInterval
+getTrainFood cancelTicket
+getTrainFood getQuickestRoutes
+getTrainFood drawBack
+getTrainFood getCheapestRoutes
+getTrainFood getTransferResult
+getTrainFood pay
+getTrainFood addMoney
+getTrainFood executeTicket
+getTrainFood preserve
+getTrainFood queryForTravel
+getTrainFood getByCheapestTravel
+getTrainFood payDifference
+getTrainFood createAccout
+getTrainFood getByMinStation
+getTrainFood getByQuickestTravel
+getTrainFood rebook
+getTrainFood getPriceByWeightAndRegion
+getTrainFood getFoodStores
+getTrainFood getTrainFood
+getTrainFood getMinStopStations
+getMinStopStations getLeftTicketOfInterval
+getMinStopStations cancelTicket
+getMinStopStations getQuickestRoutes
+getMinStopStations drawBack
+getMinStopStations getCheapestRoutes
+getMinStopStations getTransferResult
+getMinStopStations pay
+getMinStopStations addMoney
+getMinStopStations executeTicket
+getMinStopStations preserve
+getMinStopStations queryForTravel
+getMinStopStations getByCheapestTravel
+getMinStopStations payDifference
+getMinStopStations createAccout
+getMinStopStations getByMinStation
+getMinStopStations getByQuickestTravel
+getMinStopStations rebook
+getMinStopStations getPriceByWeightAndRegion
+getMinStopStations getFoodStores
+getMinStopStations getTrainFood
+getMinStopStations getMinStopStations
+updateTripId updateTripId
+updateTripId updateSeatNo
+updateTripId updateDeliveryTime
+updateTripId manageWaitListOrders
+updateTripId manageFoodDelivery
+updateSeatNo updateTripId
+updateSeatNo updateSeatNo
+updateSeatNo updateDeliveryTime
+updateSeatNo manageWaitListOrders
+updateSeatNo manageFoodDelivery
+updateDeliveryTime updateTripId
+updateDeliveryTime updateSeatNo
+updateDeliveryTime updateDeliveryTime
+updateDeliveryTime manageWaitListOrders
+updateDeliveryTime manageFoodDelivery
+manageWaitListOrders updateTripId
+manageWaitListOrders updateSeatNo
+manageWaitListOrders updateDeliveryTime
+manageWaitListOrders manageWaitListOrders
+manageWaitListOrders manageFoodDelivery
+manageFoodDelivery updateTripId
+manageFoodDelivery updateSeatNo
+manageFoodDelivery updateDeliveryTime
+manageFoodDelivery manageWaitListOrders
+manageFoodDelivery manageFoodDelivery
+manageConsignPrice manageConsignPrice
+manageConsignPrice manageConsign
+manageConsign manageConsignPrice
+manageConsign manageConsign
+manageSeat manageSeat
+manageSeat managePrice
+manageSeat manageRoute
+manageSeat executeOrder
+manageSeat manageFood
+manageSeat managePayment
+manageSeat distributeSeat
+manageSeat securityInfoCheck
+manageSeat manageAccout
+manageSeat manageAssurance
+manageSeat manageStation
+manageSeat manageUser
+manageSeat manageSecurityConfig
+manageSeat manageContacts
+manageSeat manageConfig
+manageSeat manageTrain
+manageSeat manageOrder
+manageSeat manageTravel
+managePrice manageSeat
+managePrice managePrice
+managePrice manageRoute
+managePrice executeOrder
+managePrice manageFood
+managePrice managePayment
+managePrice distributeSeat
+managePrice securityInfoCheck
+managePrice manageAccout
+managePrice manageAssurance
+managePrice manageStation
+managePrice manageUser
+managePrice manageSecurityConfig
+managePrice manageContacts
+managePrice manageConfig
+managePrice manageTrain
+managePrice manageOrder
+managePrice manageTravel
+manageRoute manageSeat
+manageRoute managePrice
+manageRoute manageRoute
+manageRoute executeOrder
+manageRoute manageFood
+manageRoute managePayment
+manageRoute distributeSeat
+manageRoute securityInfoCheck
+manageRoute manageAccout
+manageRoute manageAssurance
+manageRoute manageStation
+manageRoute manageUser
+manageRoute manageSecurityConfig
+manageRoute manageContacts
+manageRoute manageConfig
+manageRoute manageTrain
+manageRoute manageOrder
+manageRoute manageTravel
+executeOrder manageSeat
+executeOrder managePrice
+executeOrder manageRoute
+executeOrder executeOrder
+executeOrder manageFood
+executeOrder managePayment
+executeOrder distributeSeat
+executeOrder securityInfoCheck
+executeOrder manageAccout
+executeOrder manageAssurance
+executeOrder manageStation
+executeOrder manageUser
+executeOrder manageSecurityConfig
+executeOrder manageContacts
+executeOrder manageConfig
+executeOrder manageTrain
+executeOrder manageOrder
+executeOrder manageTravel
+manageFood manageSeat
+manageFood managePrice
+manageFood manageRoute
+manageFood executeOrder
+manageFood manageFood
+manageFood managePayment
+manageFood distributeSeat
+manageFood securityInfoCheck
+manageFood manageAccout
+manageFood manageAssurance
+manageFood manageStation
+manageFood manageUser
+manageFood manageSecurityConfig
+manageFood manageContacts
+manageFood manageConfig
+manageFood manageTrain
+manageFood manageOrder
+manageFood manageTravel
+managePayment manageSeat
+managePayment managePrice
+managePayment manageRoute
+managePayment executeOrder
+managePayment manageFood
+managePayment managePayment
+managePayment distributeSeat
+managePayment securityInfoCheck
+managePayment manageAccout
+managePayment manageAssurance
+managePayment manageStation
+managePayment manageUser
+managePayment manageSecurityConfig
+managePayment manageContacts
+managePayment manageConfig
+managePayment manageTrain
+managePayment manageOrder
+managePayment manageTravel
+distributeSeat manageSeat
+distributeSeat managePrice
+distributeSeat manageRoute
+distributeSeat executeOrder
+distributeSeat manageFood
+distributeSeat managePayment
+distributeSeat distributeSeat
+distributeSeat securityInfoCheck
+distributeSeat manageAccout
+distributeSeat manageAssurance
+distributeSeat manageStation
+distributeSeat manageUser
+distributeSeat manageSecurityConfig
+distributeSeat manageContacts
+distributeSeat manageConfig
+distributeSeat manageTrain
+distributeSeat manageOrder
+distributeSeat manageTravel
+securityInfoCheck manageSeat
+securityInfoCheck managePrice
+securityInfoCheck manageRoute
+securityInfoCheck executeOrder
+securityInfoCheck manageFood
+securityInfoCheck managePayment
+securityInfoCheck distributeSeat
+securityInfoCheck securityInfoCheck
+securityInfoCheck manageAccout
+securityInfoCheck manageAssurance
+securityInfoCheck manageStation
+securityInfoCheck manageUser
+securityInfoCheck manageSecurityConfig
+securityInfoCheck manageContacts
+securityInfoCheck manageConfig
+securityInfoCheck manageTrain
+securityInfoCheck manageOrder
+securityInfoCheck manageTravel
+manageAccout manageSeat
+manageAccout managePrice
+manageAccout manageRoute
+manageAccout executeOrder
+manageAccout manageFood
+manageAccout managePayment
+manageAccout distributeSeat
+manageAccout securityInfoCheck
+manageAccout manageAccout
+manageAccout manageAssurance
+manageAccout manageStation
+manageAccout manageUser
+manageAccout manageSecurityConfig
+manageAccout manageContacts
+manageAccout manageConfig
+manageAccout manageTrain
+manageAccout manageOrder
+manageAccout manageTravel
+manageAssurance manageSeat
+manageAssurance managePrice
+manageAssurance manageRoute
+manageAssurance executeOrder
+manageAssurance manageFood
+manageAssurance managePayment
+manageAssurance distributeSeat
+manageAssurance securityInfoCheck
+manageAssurance manageAccout
+manageAssurance manageAssurance
+manageAssurance manageStation
+manageAssurance manageUser
+manageAssurance manageSecurityConfig
+manageAssurance manageContacts
+manageAssurance manageConfig
+manageAssurance manageTrain
+manageAssurance manageOrder
+manageAssurance manageTravel
+manageStation manageSeat
+manageStation managePrice
+manageStation manageRoute
+manageStation executeOrder
+manageStation manageFood
+manageStation managePayment
+manageStation distributeSeat
+manageStation securityInfoCheck
+manageStation manageAccout
+manageStation manageAssurance
+manageStation manageStation
+manageStation manageUser
+manageStation manageSecurityConfig
+manageStation manageContacts
+manageStation manageConfig
+manageStation manageTrain
+manageStation manageOrder
+manageStation manageTravel
+manageUser manageSeat
+manageUser managePrice
+manageUser manageRoute
+manageUser executeOrder
+manageUser manageFood
+manageUser managePayment
+manageUser distributeSeat
+manageUser securityInfoCheck
+manageUser manageAccout
+manageUser manageAssurance
+manageUser manageStation
+manageUser manageUser
+manageUser manageSecurityConfig
+manageUser manageContacts
+manageUser manageConfig
+manageUser manageTrain
+manageUser manageOrder
+manageUser manageTravel
+manageSecurityConfig manageSeat
+manageSecurityConfig managePrice
+manageSecurityConfig manageRoute
+manageSecurityConfig executeOrder
+manageSecurityConfig manageFood
+manageSecurityConfig managePayment
+manageSecurityConfig distributeSeat
+manageSecurityConfig securityInfoCheck
+manageSecurityConfig manageAccout
+manageSecurityConfig manageAssurance
+manageSecurityConfig manageStation
+manageSecurityConfig manageUser
+manageSecurityConfig manageSecurityConfig
+manageSecurityConfig manageContacts
+manageSecurityConfig manageConfig
+manageSecurityConfig manageTrain
+manageSecurityConfig manageOrder
+manageSecurityConfig manageTravel
+manageContacts manageSeat
+manageContacts managePrice
+manageContacts manageRoute
+manageContacts executeOrder
+manageContacts manageFood
+manageContacts managePayment
+manageContacts distributeSeat
+manageContacts securityInfoCheck
+manageContacts manageAccout
+manageContacts manageAssurance
+manageContacts manageStation
+manageContacts manageUser
+manageContacts manageSecurityConfig
+manageContacts manageContacts
+manageContacts manageConfig
+manageContacts manageTrain
+manageContacts manageOrder
+manageContacts manageTravel
+manageConfig manageSeat
+manageConfig managePrice
+manageConfig manageRoute
+manageConfig executeOrder
+manageConfig manageFood
+manageConfig managePayment
+manageConfig distributeSeat
+manageConfig securityInfoCheck
+manageConfig manageAccout
+manageConfig manageAssurance
+manageConfig manageStation
+manageConfig manageUser
+manageConfig manageSecurityConfig
+manageConfig manageContacts
+manageConfig manageConfig
+manageConfig manageTrain
+manageConfig manageOrder
+manageConfig manageTravel
+manageTrain manageSeat
+manageTrain managePrice
+manageTrain manageRoute
+manageTrain executeOrder
+manageTrain manageFood
+manageTrain managePayment
+manageTrain distributeSeat
+manageTrain securityInfoCheck
+manageTrain manageAccout
+manageTrain manageAssurance
+manageTrain manageStation
+manageTrain manageUser
+manageTrain manageSecurityConfig
+manageTrain manageContacts
+manageTrain manageConfig
+manageTrain manageTrain
+manageTrain manageOrder
+manageTrain manageTravel
+manageOrder manageSeat
+manageOrder managePrice
+manageOrder manageRoute
+manageOrder executeOrder
+manageOrder manageFood
+manageOrder managePayment
+manageOrder distributeSeat
+manageOrder securityInfoCheck
+manageOrder manageAccout
+manageOrder manageAssurance
+manageOrder manageStation
+manageOrder manageUser
+manageOrder manageSecurityConfig
+manageOrder manageContacts
+manageOrder manageConfig
+manageOrder manageTrain
+manageOrder manageOrder
+manageOrder manageTravel
+manageTravel manageSeat
+manageTravel managePrice
+manageTravel manageRoute
+manageTravel executeOrder
+manageTravel manageFood
+manageTravel managePayment
+manageTravel distributeSeat
+manageTravel securityInfoCheck
+manageTravel manageAccout
+manageTravel manageAssurance
+manageTravel manageStation
+manageTravel manageUser
+manageTravel manageSecurityConfig
+manageTravel manageContacts
+manageTravel manageConfig
+manageTravel manageTrain
+manageTravel manageOrder
+manageTravel manageTravel
+without-entities seed=101 metrics=[6.1111, 0.0111, 0.0042, 0.3766, 0.1218]

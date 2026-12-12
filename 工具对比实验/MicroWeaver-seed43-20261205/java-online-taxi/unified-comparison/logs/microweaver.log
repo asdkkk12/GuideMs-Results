@@ -1,0 +1,102 @@
+PartitionConfig initialized with alpha=5.0, beta=1.0, gamma=3.0, beta_struct=1.0, beta_sem=2.0, beta_fused=1.0, size_lower=[5, 5, 5, 5], size_upper=[50, 50, 50, 50], pair_threshold=0.95, time_limit_sec=180.0, max_iterations=1.0, num_cpu=4.0, enable_agent_optimization=False
+Warning: SKIP_MODEL_TRAINING= is invalid, using default False
+training forward 20/40
+training forward 40/40
+✓ Best model saved: /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/java-online-taxi/unified-comparison/work/data/inputs/java-online-taxi/model/structural_encoder.pt  | best_loss=3.911680
+
+[FullEncoder] Structural pre-trained model detected: /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/java-online-taxi/unified-comparison/work/data/inputs/java-online-taxi/model/structural_encoder.pt
+✓ Loaded pretrained structural encoder: /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/java-online-taxi/unified-comparison/work/data/inputs/java-online-taxi/model/structural_encoder.pt
+✓ Structural encoder initialized with structural_best.pt
+
+[FullEncoder] Parameter statistics:
+  - Total parameters: 573,080,179
+  - Trainable parameters: 2,890,753 (fusion module only)
+  - Frozen parameters: 570,189,426 (structural + semantic encoders)
+training forward 1/5
+training forward 2/5
+training forward 3/5
+training forward 4/5
+training forward 5/5
+✓ Best full encoder model saved: /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/java-online-taxi/unified-comparison/work/data/inputs/java-online-taxi/model/full_encoder.pt  | best_loss=4.746511
+
+================================================================================
+[Debug 1] Fused vector similarity statistics grouped by graph structure distance:
+================================================================================
+  Directly connected (1-hop):
+    Node pairs: 239
+    Mean similarity: 0.730079
+    Variance: 0.010960
+    Std dev: 0.104689
+
+  Two-hop connected:
+    Node pairs: 2581
+    Mean similarity: 0.731960
+    Variance: 0.006203
+    Std dev: 0.078756
+
+  Others (3+ hops or disconnected):
+    Node pairs: 5055
+    Mean similarity: 0.640329
+    Variance: 0.008642
+    Std dev: 0.092962
+
+================================================================================
+[Debug 2] Fused vector similarity statistics grouped by semantic similarity:
+================================================================================
+  Semantic similarity >= 0.7:
+    Node pairs: 2160
+    Fused vector mean similarity: 0.789291
+    Variance: 0.002875
+    Std dev: 0.053618
+
+  Semantic similarity [0.5, 0.7):
+    Node pairs: 4824
+    Fused vector mean similarity: 0.648732
+    Variance: 0.003610
+    Std dev: 0.060087
+
+  Semantic similarity [0.3, 0.5):
+    Node pairs: 891
+    Fused vector mean similarity: 0.523219
+    Variance: 0.002012
+    Std dev: 0.044851
+
+  Semantic similarity < 0.3:
+    Node pairs: 0
+    Fused vector mean similarity: 0.000000
+    Variance: 0.000000
+    Std dev: 0.000000
+
+================================================================================
+Starting iterative optimization: max_iterations=1, enable_agent_optimization=False
+
+============================================================
+Iteration 1/1
+============================================================
+[Iteration 1] Executing constraint solving...
+Sparsification threshold: 0.95
+Sparsification: total pairs 7875 -> kept 394, compression ratio 5.00% (quantile threshold=0.95)
+
+[Debug] Objective function components (approximate calculation based on assignments)
+------------------------------------------------------------
+  Number of nodes N     : 126
+  alpha (structural cohesion weight): 5.0
+  beta  (semantic cohesion weight)  : 1.0
+  gamma (cross-service penalty weight): 3.0
+------------------------------------------------------------
+  Structural cohesion raw     : 195.000000
+  Structural cohesion weighted: 975.000000
+  Semantic cohesion raw       : 2149.893274
+  Semantic cohesion weighted  : 2149.893274
+  Cross-service penalty raw   : 44.000000
+  Cross-service penalty weighted: -132.000000
+------------------------------------------------------------
+  Approximate total objective (weighted sum): 2992.893274
+
+[Iteration 1] Constraint solving completed
+  - Objective value: 1128.8660
+  - Solver status: FEASIBLE
+[Iteration 1] Result saved to /Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/java-online-taxi/unified-comparison/work/results/splits/java-online-taxi/microweaver/result_iter_1.json
+
+Optimization completed (iteration 1/1)
+{"seed": 43, "service_count": 4, "structural_epochs": 40, "fusion_epochs": 5, "agent": false, "dynamic": false, "device": "cpu", "precision": "FP32", "input_classes": 126, "description": "existing JavaDoc; no LLM-generated descriptions", "status": "success", "qualified_names": true, "app": "java-online-taxi", "min_size": 5, "max_size": 50, "time_limit_sec": 180, "class_info": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/java-online-taxi/class-info.json", "reused_weights": false, "checkpoint": "/Volumes/PPLE/UnifyMs/MicroWeaver/experiments/seed43-20261205/java-online-taxi/unified-comparison/work/data/inputs/java-online-taxi/model/full_encoder.pt", "solver_random_seed": 43, "solver_workers": 4, "solver_deterministic": false, "python_hash_seed": "43", "solver_status": "FEASIBLE", "objective": 1128.866, "service_sizes": {"0": 8, "1": 43, "2": 50, "3": 25}}

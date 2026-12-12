@@ -1,0 +1,142 @@
+[
+  {
+    "arm": "full",
+    "reason": "Candidate must be object",
+    "count": 30
+  },
+  {
+    "arm": "full",
+    "reason": "Duplicate/base partition",
+    "count": 102
+  },
+  {
+    "arm": "full",
+    "reason": "Expected integer existing service for entity:51",
+    "count": 1
+  },
+  {
+    "arm": "full",
+    "reason": "Expected integer existing service for entity:53",
+    "count": 1
+  },
+  {
+    "arm": "full",
+    "reason": "Expected integer existing service for uc:20",
+    "count": 1
+  },
+  {
+    "arm": "full",
+    "reason": "Expected integer existing service for uc:49",
+    "count": 1
+  },
+  {
+    "arm": "full",
+    "reason": "Invalid candidate schema/base/id",
+    "count": 7
+  },
+  {
+    "arm": "full",
+    "reason": "Invalid service assignment",
+    "count": 24
+  },
+  {
+    "arm": "full",
+    "reason": "Missing/extra element IDs",
+    "count": 10
+  },
+  {
+    "arm": "full",
+    "reason": "Service count changed/empty service",
+    "count": 8
+  },
+  {
+    "arm": "full",
+    "reason": "TARGET_NOT_STRICTLY_IMPROVED_AT_STORED_PRECISION",
+    "count": 180
+  },
+  {
+    "arm": "without-offline",
+    "reason": "Candidate must be object",
+    "count": 41
+  },
+  {
+    "arm": "without-offline",
+    "reason": "Duplicate/base partition",
+    "count": 101
+  },
+  {
+    "arm": "without-offline",
+    "reason": "Expected integer existing service for entity:51",
+    "count": 2
+  },
+  {
+    "arm": "without-offline",
+    "reason": "Expected integer existing service for uc:2",
+    "count": 1
+  },
+  {
+    "arm": "without-offline",
+    "reason": "Invalid candidate schema/base/id",
+    "count": 6
+  },
+  {
+    "arm": "without-offline",
+    "reason": "Invalid service assignment",
+    "count": 46
+  },
+  {
+    "arm": "without-offline",
+    "reason": "Missing/extra element IDs",
+    "count": 17
+  },
+  {
+    "arm": "without-offline",
+    "reason": "Service count changed/empty service",
+    "count": 6
+  },
+  {
+    "arm": "without-offline",
+    "reason": "TARGET_NOT_STRICTLY_IMPROVED_AT_STORED_PRECISION",
+    "count": 177
+  },
+  {
+    "arm": "without-probability",
+    "reason": "Candidate must be object",
+    "count": 27
+  },
+  {
+    "arm": "without-probability",
+    "reason": "Duplicate/base partition",
+    "count": 87
+  },
+  {
+    "arm": "without-probability",
+    "reason": "Expected integer existing service for entity:51",
+    "count": 3
+  },
+  {
+    "arm": "without-probability",
+    "reason": "Invalid candidate schema/base/id",
+    "count": 8
+  },
+  {
+    "arm": "without-probability",
+    "reason": "Invalid service assignment",
+    "count": 18
+  },
+  {
+    "arm": "without-probability",
+    "reason": "Missing/extra element IDs",
+    "count": 15
+  },
+  {
+    "arm": "without-probability",
+    "reason": "Service count changed/empty service",
+    "count": 9
+  },
+  {
+    "arm": "without-probability",
+    "reason": "TARGET_NOT_STRICTLY_IMPROVED_AT_STORED_PRECISION",
+    "count": 176
+  }
+]

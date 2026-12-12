@@ -1,0 +1,857 @@
+{
+  "case": "light-reading",
+  "input_file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/light-reading/input/light-reading.remodel",
+  "input_sha256": "ea351f34e84f80608396be88552199eaadf18e39a5778f1738b8adbd4cc49530",
+  "native_generation_input_sha256": "ea351f34e84f80608396be88552199eaadf18e39a5778f1738b8adbd4cc49530",
+  "generation_inputs_identical": true,
+  "source_snapshot": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/light-reading/unifyms/model-snapshot.json",
+  "source_snapshot_sha256": "9570fd41857ba222dd2c51653e4296495d21267ee5abe7866663a06eea2a3d5e",
+  "entities": {
+    "User": {
+      "attributes": [
+        "createTime",
+        "headImgUrl",
+        "id",
+        "loginName",
+        "nickName",
+        "phoneNumber",
+        "updateTime",
+        "userPwd",
+        "uuid"
+      ],
+      "own_attributes": [
+        "createTime",
+        "headImgUrl",
+        "id",
+        "loginName",
+        "nickName",
+        "phoneNumber",
+        "updateTime",
+        "userPwd",
+        "uuid"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "UserBookshelf": {
+      "attributes": [
+        "bookId",
+        "createTime",
+        "id",
+        "lastChapterId",
+        "lastReadTime",
+        "userId"
+      ],
+      "own_attributes": [
+        "bookId",
+        "createTime",
+        "id",
+        "lastChapterId",
+        "lastReadTime",
+        "userId"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "UserLikeSee": {
+      "attributes": [
+        "bookId",
+        "createTime",
+        "id",
+        "userId"
+      ],
+      "own_attributes": [
+        "bookId",
+        "createTime",
+        "id",
+        "userId"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "Book": {
+      "attributes": [
+        "authorId",
+        "authorName",
+        "bookId",
+        "bookName",
+        "bookScore",
+        "createTime",
+        "creater",
+        "dicCategory",
+        "dicChannel",
+        "dicSerialStatus",
+        "id",
+        "imgUrl",
+        "introduction",
+        "isbn",
+        "keyWord",
+        "onlineStatus",
+        "updateTime",
+        "updater",
+        "wordCount"
+      ],
+      "own_attributes": [
+        "authorId",
+        "authorName",
+        "bookId",
+        "bookName",
+        "bookScore",
+        "createTime",
+        "creater",
+        "dicCategory",
+        "dicChannel",
+        "dicSerialStatus",
+        "id",
+        "imgUrl",
+        "introduction",
+        "isbn",
+        "keyWord",
+        "onlineStatus",
+        "updateTime",
+        "updater",
+        "wordCount"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "BookAuthor": {
+      "attributes": [
+        "createTime",
+        "creater",
+        "headImgUrl",
+        "id",
+        "introduction",
+        "name",
+        "updateTime",
+        "updater"
+      ],
+      "own_attributes": [
+        "createTime",
+        "creater",
+        "headImgUrl",
+        "id",
+        "introduction",
+        "name",
+        "updateTime",
+        "updater"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "BookChapter": {
+      "attributes": [
+        "bookId",
+        "content",
+        "createTime",
+        "id",
+        "lockStatus",
+        "name",
+        "sortNumber",
+        "updateTime"
+      ],
+      "own_attributes": [
+        "bookId",
+        "content",
+        "createTime",
+        "id",
+        "lockStatus",
+        "name",
+        "sortNumber",
+        "updateTime"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "DataDictionary": {
+      "attributes": [
+        "code",
+        "dicType",
+        "dicTypeName",
+        "id",
+        "name",
+        "sortNumber"
+      ],
+      "own_attributes": [
+        "code",
+        "dicType",
+        "dicTypeName",
+        "id",
+        "name",
+        "sortNumber"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "IndexBanner": {
+      "attributes": [
+        "createTime",
+        "creater",
+        "id",
+        "name",
+        "updateTime",
+        "updater"
+      ],
+      "own_attributes": [
+        "createTime",
+        "creater",
+        "id",
+        "name",
+        "updateTime",
+        "updater"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "IndexBannerItem": {
+      "attributes": [
+        "bannerId",
+        "createTime",
+        "creater",
+        "id",
+        "imgUrl",
+        "name",
+        "sortNumber",
+        "updateTime",
+        "updater",
+        "url"
+      ],
+      "own_attributes": [
+        "bannerId",
+        "createTime",
+        "creater",
+        "id",
+        "imgUrl",
+        "name",
+        "sortNumber",
+        "updateTime",
+        "updater",
+        "url"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "IndexBooklist": {
+      "attributes": [
+        "bookIds",
+        "createTime",
+        "creater",
+        "endDate",
+        "id",
+        "moreType",
+        "moreUrl",
+        "name",
+        "showLikeCount",
+        "showNumber",
+        "startDate",
+        "style",
+        "updateTime",
+        "updater"
+      ],
+      "own_attributes": [
+        "bookIds",
+        "createTime",
+        "creater",
+        "endDate",
+        "id",
+        "moreType",
+        "moreUrl",
+        "name",
+        "showLikeCount",
+        "showNumber",
+        "startDate",
+        "style",
+        "updateTime",
+        "updater"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "IndexBooklistItem": {
+      "attributes": [
+        "bookId",
+        "booklistId",
+        "createTime",
+        "creater",
+        "id",
+        "sortNumber",
+        "updateTime",
+        "updater"
+      ],
+      "own_attributes": [
+        "bookId",
+        "booklistId",
+        "createTime",
+        "creater",
+        "id",
+        "sortNumber",
+        "updateTime",
+        "updater"
+      ],
+      "parent": null,
+      "references": []
+    },
+    "IndexPageConfig": {
+      "attributes": [
+        "createTime",
+        "creater",
+        "endDate",
+        "id",
+        "itemId",
+        "itemType",
+        "pageType",
+        "sortNumber",
+        "startDate",
+        "updateTime",
+        "updater"
+      ],
+      "own_attributes": [
+        "createTime",
+        "creater",
+        "endDate",
+        "id",
+        "itemId",
+        "itemType",
+        "pageType",
+        "sortNumber",
+        "startDate",
+        "updateTime",
+        "updater"
+      ],
+      "parent": null,
+      "references": []
+    }
+  },
+  "use_cases": {
+    "ReadingCloudAccountUserBookshelfServiceImpl": {
+      "entities": [
+        "Book",
+        "UserBookshelf"
+      ],
+      "operation_ids": [
+        "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplGetUserBookshelf",
+        "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplSyncUserBookshelf",
+        "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplUserBookshelfExistBook"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudAccountUserBookshelfServiceImplGetUserBookshelf",
+        "ReadingCloudAccountUserBookshelfServiceImplUserBookshelfExistBook",
+        "ReadingCloudAccountUserBookshelfServiceImplSyncUserBookshelf"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudAccountRole"
+      ]
+    },
+    "ReadingCloudAccountUserLikeSeeServiceImpl": {
+      "entities": [
+        "Book",
+        "UserLikeSee"
+      ],
+      "operation_ids": [
+        "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplGetBookLikesCount",
+        "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplGetUserLikeBookList",
+        "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplLikeSeeClick",
+        "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplUserLikeThisBook"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudAccountUserLikeSeeServiceImplLikeSeeClick",
+        "ReadingCloudAccountUserLikeSeeServiceImplGetUserLikeBookList",
+        "ReadingCloudAccountUserLikeSeeServiceImplUserLikeThisBook",
+        "ReadingCloudAccountUserLikeSeeServiceImplGetBookLikesCount"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudAccountRole"
+      ]
+    },
+    "ReadingCloudAccountUserServiceImpl": {
+      "entities": [
+        "User"
+      ],
+      "operation_ids": [
+        "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplLogin",
+        "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplLogout",
+        "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplRegister",
+        "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplUpdate",
+        "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplUpdatePassword"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudAccountUserServiceImplLogout",
+        "ReadingCloudAccountUserServiceImplUpdate",
+        "ReadingCloudAccountUserServiceImplLogin",
+        "ReadingCloudAccountUserServiceImplUpdatePassword",
+        "ReadingCloudAccountUserServiceImplRegister"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudAccountRole"
+      ]
+    },
+    "ReadingCloudBookBookChapterServiceImpl": {
+      "entities": [
+        "Book",
+        "BookChapter"
+      ],
+      "operation_ids": [
+        "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplGetBookChapterListByBookId",
+        "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplGetChapterById",
+        "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplReadChapter"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudBookBookChapterServiceImplGetBookChapterListByBookId",
+        "ReadingCloudBookBookChapterServiceImplReadChapter",
+        "ReadingCloudBookBookChapterServiceImplGetChapterById"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudBookRole"
+      ]
+    },
+    "ReadingCloudBookBookServiceImpl": {
+      "entities": [
+        "Book"
+      ],
+      "operation_ids": [
+        "ReadingCloudBookBookServiceImpl::ReadingCloudBookBookServiceImplGetBookById",
+        "ReadingCloudBookBookServiceImpl::ReadingCloudBookBookServiceImplGetBookDetails"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudBookBookServiceImplGetBookById",
+        "ReadingCloudBookBookServiceImplGetBookDetails"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudBookRole"
+      ]
+    },
+    "ReadingCloudBookDataDictionaryServiceImpl": {
+      "entities": [
+        "DataDictionary"
+      ],
+      "operation_ids": [
+        "ReadingCloudBookDataDictionaryServiceImpl::ReadingCloudBookDataDictionaryServiceImplGetDictionarys"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudBookDataDictionaryServiceImplGetDictionarys"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudBookRole"
+      ]
+    },
+    "ReadingCloudHomepageBookCenterServiceImpl": {
+      "entities": [
+        "Book"
+      ],
+      "operation_ids": [
+        "ReadingCloudHomepageBookCenterServiceImpl::ReadingCloudHomepageBookCenterServiceImplGetBookById"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudHomepageBookCenterServiceImplGetBookById"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudHomepageRole"
+      ]
+    },
+    "ReadingCloudHomepageIndexBannerServiceImpl": {
+      "entities": [
+        "IndexBanner",
+        "IndexBannerItem"
+      ],
+      "operation_ids": [
+        "ReadingCloudHomepageIndexBannerServiceImpl::ReadingCloudHomepageIndexBannerServiceImplGetBannerVO"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudHomepageIndexBannerServiceImplGetBannerVO"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudHomepageRole"
+      ]
+    },
+    "ReadingCloudHomepageIndexBooklistItemServiceImpl": {
+      "entities": [
+        "Book",
+        "IndexBooklist",
+        "IndexBooklistItem",
+        "UserLikeSee"
+      ],
+      "operation_ids": [
+        "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistExchange",
+        "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistOrderBooks",
+        "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistPagingBooks",
+        "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistRandomBooks"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistRandomBooks",
+        "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistExchange",
+        "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistPagingBooks",
+        "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistOrderBooks"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudHomepageRole"
+      ]
+    },
+    "ReadingCloudHomepageIndexBooklistServiceImpl": {
+      "entities": [
+        "Book",
+        "IndexBooklist",
+        "UserLikeSee"
+      ],
+      "operation_ids": [
+        "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistById",
+        "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistVO",
+        "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetRandomIndexBooklistVO"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistVO",
+        "ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistById",
+        "ReadingCloudHomepageIndexBooklistServiceImplGetRandomIndexBooklistVO"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudHomepageRole"
+      ]
+    },
+    "ReadingCloudHomepageIndexPageConfigServiceImpl": {
+      "entities": [
+        "Book",
+        "IndexBanner",
+        "IndexBannerItem",
+        "IndexBooklist",
+        "IndexPageConfig",
+        "UserLikeSee"
+      ],
+      "operation_ids": [
+        "ReadingCloudHomepageIndexPageConfigServiceImpl::ReadingCloudHomepageIndexPageConfigServiceImplGetIndexPageByType"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudHomepageIndexPageConfigServiceImplGetIndexPageByType"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudHomepageRole"
+      ]
+    },
+    "ReadingCloudHomepageSearchServiceImpl": {
+      "entities": [],
+      "operation_ids": [
+        "ReadingCloudHomepageSearchServiceImpl::ReadingCloudHomepageSearchServiceImplGetHotSearchWordList",
+        "ReadingCloudHomepageSearchServiceImpl::ReadingCloudHomepageSearchServiceImplGetSearchResultBooks"
+      ],
+      "observed_operation_names": [
+        "ReadingCloudHomepageSearchServiceImplGetHotSearchWordList",
+        "ReadingCloudHomepageSearchServiceImplGetSearchResultBooks"
+      ],
+      "access_issues": [],
+      "related_service": null,
+      "actors": [
+        "ReadingCloudHomepageRole"
+      ]
+    }
+  },
+  "operations": {
+    "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplGetUserBookshelf": {
+      "service": "ReadingCloudAccountUserBookshelfServiceImpl",
+      "name": "ReadingCloudAccountUserBookshelfServiceImplGetUserBookshelf",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "UserBookshelf"
+      ]
+    },
+    "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplSyncUserBookshelf": {
+      "service": "ReadingCloudAccountUserBookshelfServiceImpl",
+      "name": "ReadingCloudAccountUserBookshelfServiceImplSyncUserBookshelf",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "UserBookshelf"
+      ]
+    },
+    "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplUserBookshelfExistBook": {
+      "service": "ReadingCloudAccountUserBookshelfServiceImpl",
+      "name": "ReadingCloudAccountUserBookshelfServiceImplUserBookshelfExistBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "UserBookshelf"
+      ]
+    },
+    "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplGetBookLikesCount": {
+      "service": "ReadingCloudAccountUserLikeSeeServiceImpl",
+      "name": "ReadingCloudAccountUserLikeSeeServiceImplGetBookLikesCount",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplGetUserLikeBookList": {
+      "service": "ReadingCloudAccountUserLikeSeeServiceImpl",
+      "name": "ReadingCloudAccountUserLikeSeeServiceImplGetUserLikeBookList",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplLikeSeeClick": {
+      "service": "ReadingCloudAccountUserLikeSeeServiceImpl",
+      "name": "ReadingCloudAccountUserLikeSeeServiceImplLikeSeeClick",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplUserLikeThisBook": {
+      "service": "ReadingCloudAccountUserLikeSeeServiceImpl",
+      "name": "ReadingCloudAccountUserLikeSeeServiceImplUserLikeThisBook",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplLogin": {
+      "service": "ReadingCloudAccountUserServiceImpl",
+      "name": "ReadingCloudAccountUserServiceImplLogin",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "User"
+      ]
+    },
+    "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplLogout": {
+      "service": "ReadingCloudAccountUserServiceImpl",
+      "name": "ReadingCloudAccountUserServiceImplLogout",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplRegister": {
+      "service": "ReadingCloudAccountUserServiceImpl",
+      "name": "ReadingCloudAccountUserServiceImplRegister",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "User"
+      ]
+    },
+    "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplUpdate": {
+      "service": "ReadingCloudAccountUserServiceImpl",
+      "name": "ReadingCloudAccountUserServiceImplUpdate",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplUpdatePassword": {
+      "service": "ReadingCloudAccountUserServiceImpl",
+      "name": "ReadingCloudAccountUserServiceImplUpdatePassword",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplGetBookChapterListByBookId": {
+      "service": "ReadingCloudBookBookChapterServiceImpl",
+      "name": "ReadingCloudBookBookChapterServiceImplGetBookChapterListByBookId",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "BookChapter"
+      ]
+    },
+    "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplGetChapterById": {
+      "service": "ReadingCloudBookBookChapterServiceImpl",
+      "name": "ReadingCloudBookBookChapterServiceImplGetChapterById",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "BookChapter"
+      ]
+    },
+    "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplReadChapter": {
+      "service": "ReadingCloudBookBookChapterServiceImpl",
+      "name": "ReadingCloudBookBookChapterServiceImplReadChapter",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "BookChapter"
+      ]
+    },
+    "ReadingCloudBookBookServiceImpl::ReadingCloudBookBookServiceImplGetBookById": {
+      "service": "ReadingCloudBookBookServiceImpl",
+      "name": "ReadingCloudBookBookServiceImplGetBookById",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "ReadingCloudBookBookServiceImpl::ReadingCloudBookBookServiceImplGetBookDetails": {
+      "service": "ReadingCloudBookBookServiceImpl",
+      "name": "ReadingCloudBookBookServiceImplGetBookDetails",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "ReadingCloudBookDataDictionaryServiceImpl::ReadingCloudBookDataDictionaryServiceImplGetDictionarys": {
+      "service": "ReadingCloudBookDataDictionaryServiceImpl",
+      "name": "ReadingCloudBookDataDictionaryServiceImplGetDictionarys",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "DataDictionary"
+      ]
+    },
+    "ReadingCloudHomepageBookCenterServiceImpl::ReadingCloudHomepageBookCenterServiceImplGetBookById": {
+      "service": "ReadingCloudHomepageBookCenterServiceImpl",
+      "name": "ReadingCloudHomepageBookCenterServiceImplGetBookById",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book"
+      ]
+    },
+    "ReadingCloudHomepageIndexBannerServiceImpl::ReadingCloudHomepageIndexBannerServiceImplGetBannerVO": {
+      "service": "ReadingCloudHomepageIndexBannerServiceImpl",
+      "name": "ReadingCloudHomepageIndexBannerServiceImplGetBannerVO",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "IndexBanner",
+        "IndexBannerItem"
+      ]
+    },
+    "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistExchange": {
+      "service": "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+      "name": "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistExchange",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "IndexBooklist",
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistOrderBooks": {
+      "service": "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+      "name": "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistOrderBooks",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistPagingBooks": {
+      "service": "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+      "name": "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistPagingBooks",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "IndexBooklistItem"
+      ]
+    },
+    "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistRandomBooks": {
+      "service": "ReadingCloudHomepageIndexBooklistItemServiceImpl",
+      "name": "ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistRandomBooks",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistById": {
+      "service": "ReadingCloudHomepageIndexBooklistServiceImpl",
+      "name": "ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistById",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "IndexBooklist"
+      ]
+    },
+    "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistVO": {
+      "service": "ReadingCloudHomepageIndexBooklistServiceImpl",
+      "name": "ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistVO",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "IndexBooklist",
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetRandomIndexBooklistVO": {
+      "service": "ReadingCloudHomepageIndexBooklistServiceImpl",
+      "name": "ReadingCloudHomepageIndexBooklistServiceImplGetRandomIndexBooklistVO",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "IndexBooklist",
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudHomepageIndexPageConfigServiceImpl::ReadingCloudHomepageIndexPageConfigServiceImplGetIndexPageByType": {
+      "service": "ReadingCloudHomepageIndexPageConfigServiceImpl",
+      "name": "ReadingCloudHomepageIndexPageConfigServiceImplGetIndexPageByType",
+      "declared": true,
+      "has_contract": true,
+      "entities": [
+        "Book",
+        "IndexBanner",
+        "IndexBannerItem",
+        "IndexBooklist",
+        "IndexPageConfig",
+        "UserLikeSee"
+      ]
+    },
+    "ReadingCloudHomepageSearchServiceImpl::ReadingCloudHomepageSearchServiceImplGetHotSearchWordList": {
+      "service": "ReadingCloudHomepageSearchServiceImpl",
+      "name": "ReadingCloudHomepageSearchServiceImplGetHotSearchWordList",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    },
+    "ReadingCloudHomepageSearchServiceImpl::ReadingCloudHomepageSearchServiceImplGetSearchResultBooks": {
+      "service": "ReadingCloudHomepageSearchServiceImpl",
+      "name": "ReadingCloudHomepageSearchServiceImplGetSearchResultBooks",
+      "declared": true,
+      "has_contract": true,
+      "entities": []
+    }
+  },
+  "scenario_relations": [],
+  "unsupported_scenario_relations": [],
+  "counts": {
+    "entities": 12,
+    "use_cases": 12,
+    "operations": 30,
+    "declared_operations": 30,
+    "contract_operations": 30
+  }
+}

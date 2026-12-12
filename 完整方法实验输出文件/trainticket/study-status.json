@@ -1,0 +1,261 @@
+{
+  "status": "success",
+  "started": "2026-12-03T18:41:42.553136+08:00",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "arms": [
+    "jev"
+  ],
+  "lossTolerance": 0.5,
+  "workers": 4,
+  "stages": [
+    {
+      "name": "calibrate",
+      "status": "success",
+      "seconds": 60.946721042,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/calibrate.log"
+    },
+    {
+      "name": "select",
+      "status": "success",
+      "seconds": 2.2473819169999985,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/select.log"
+    },
+    {
+      "name": "run-109-jev",
+      "status": "success",
+      "seconds": 1534.811363125,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-109-jev.log"
+    },
+    {
+      "name": "run-101-jev",
+      "status": "success",
+      "seconds": 1596.665786709,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-101-jev.log"
+    },
+    {
+      "name": "run-103-jev",
+      "status": "success",
+      "seconds": 1751.1900599580001,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-103-jev.log"
+    },
+    {
+      "name": "run-127-jev",
+      "status": "success",
+      "seconds": 1859.480155416,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-127-jev.log"
+    },
+    {
+      "name": "run-113-jev",
+      "status": "success",
+      "seconds": 2121.0688323329996,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-113-jev.log"
+    },
+    {
+      "name": "run-107-jev",
+      "status": "success",
+      "seconds": 3720.419184417,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-107-jev.log"
+    },
+    {
+      "name": "run-131-jev",
+      "status": "success",
+      "seconds": 2060.2103767920003,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-131-jev.log"
+    },
+    {
+      "name": "run-139-jev",
+      "status": "success",
+      "seconds": 1311.527735792,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-139-jev.log"
+    },
+    {
+      "name": "run-149-jev",
+      "status": "success",
+      "seconds": 1486.0429719999997,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-149-jev.log"
+    },
+    {
+      "name": "run-137-jev",
+      "status": "success",
+      "seconds": 1778.7287035839995,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/run-137-jev.log"
+    },
+    {
+      "name": "report",
+      "status": "success",
+      "seconds": 2.970350958000381,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/report.log"
+    },
+    {
+      "name": "ten-run-summary",
+      "status": "success",
+      "seconds": 6.746370208000371,
+      "log": "/Users/yuanyaowu/Desktop/新实验/trainticket/logs/ten-run-summary.log"
+    }
+  ],
+  "runs": [
+    {
+      "seed": 109,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-109.json",
+      "hv": 0.27328777429051865,
+      "metrics": [
+        4.4545,
+        0.0263,
+        0.069,
+        0.3258,
+        0.119
+      ],
+      "evaluations": 240417,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 101,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-101.json",
+      "hv": 0.3088984293178706,
+      "metrics": [
+        4.75,
+        0.0525,
+        0.0562,
+        0.4159,
+        0.1036
+      ],
+      "evaluations": 240410,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 103,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-103.json",
+      "hv": 0.30498083079410604,
+      "metrics": [
+        5.4444,
+        0.0961,
+        0.0253,
+        0.3604,
+        0.1087
+      ],
+      "evaluations": 240421,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 127,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-127.json",
+      "hv": 0.30360418283999846,
+      "metrics": [
+        6.9167,
+        0.1251,
+        0.0237,
+        0.422,
+        0.0619
+      ],
+      "evaluations": 240423,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 113,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-113.json",
+      "hv": 0.29787984965484876,
+      "metrics": [
+        5.2222,
+        0.0689,
+        0.0488,
+        0.4105,
+        0.1005
+      ],
+      "evaluations": 240420,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 107,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-107.json",
+      "hv": 0.32544811888647984,
+      "metrics": [
+        4.3043,
+        0.0498,
+        0.0841,
+        0.4468,
+        0.1437
+      ],
+      "evaluations": 240430,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 131,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-131.json",
+      "hv": 0.3059465445422568,
+      "metrics": [
+        9.2857,
+        0.1872,
+        0.0352,
+        0.4734,
+        0.0101
+      ],
+      "evaluations": 240424,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 139,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-139.json",
+      "hv": 0.33386986698793,
+      "metrics": [
+        4.8421,
+        0.067,
+        0.0359,
+        0.3699,
+        0.0939
+      ],
+      "evaluations": 240427,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 149,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-149.json",
+      "hv": 0.30788861265687784,
+      "metrics": [
+        4.2174,
+        0.0423,
+        0.0777,
+        0.2877,
+        0.0895
+      ],
+      "evaluations": 240424,
+      "completedGenerations": 200
+    },
+    {
+      "seed": 137,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/trainticket/experiment/Trainticket/online-jev/guidance-jev/run-jev-137.json",
+      "hv": 0.2822303515073322,
+      "metrics": [
+        4.16,
+        0.0547,
+        0.061,
+        0.3788,
+        0.0972
+      ],
+      "evaluations": 240431,
+      "completedGenerations": 200
+    }
+  ],
+  "report": "/Users/yuanyaowu/Desktop/新实验/trainticket/report/analysis.md",
+  "finished": "2026-12-03T20:59:36.125301+08:00"
+}

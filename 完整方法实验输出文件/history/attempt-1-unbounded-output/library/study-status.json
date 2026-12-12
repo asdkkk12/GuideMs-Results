@@ -1,0 +1,37 @@
+{
+  "status": "failed",
+  "started": "2026-12-03T16:12:22.788050+08:00",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "arms": [
+    "jev"
+  ],
+  "lossTolerance": 0.5,
+  "workers": 2,
+  "stages": [
+    {
+      "name": "calibrate",
+      "status": "success",
+      "seconds": 10.551034625,
+      "log": "/Users/yuanyaowu/Desktop/新实验/library/logs/calibrate.log"
+    },
+    {
+      "name": "select",
+      "status": "failed",
+      "seconds": 0.769811292,
+      "log": "/Users/yuanyaowu/Desktop/新实验/library/logs/select.log"
+    }
+  ],
+  "runs": [],
+  "error": "RuntimeError: select failed: /Users/yuanyaowu/Desktop/新实验/library/logs/select.log"
+}

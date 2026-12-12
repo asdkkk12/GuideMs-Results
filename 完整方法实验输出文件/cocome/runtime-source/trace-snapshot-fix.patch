@@ -1,0 +1,44 @@
+--- executed/SearchRunner.java
++++ fixed/SearchRunner.java
+@@ -56,7 +56,7 @@
+         while(cfg.evaluationBudget==0 ? completed<cfg.generations :
+               evaluations+5L*cfg.populationSize<=cfg.evaluationBudget) {
+             if(online!=null)online.observe(parent,child,completed);
+-            Population previousParent=parent;
++            List<RunResult.SolutionRecord> previousParent=trace==null?null:RuntimeTrace.capture(parent);
+             parent=ga.getChildFromCombinedPopulation(prepare(ga,Service.combinePopulation(parent,child)));
+             if(trace!=null){long traceStart=System.nanoTime();trace.record(completed,previousParent,child,parent,injectedGuides,evaluations);online.monitoringMillis+=(System.nanoTime()-traceStart)/1e6;}
+             if(guidance!=null)guidance.recordRetention(completed,parent);
+@@ -75,8 +75,9 @@
+             completed++;
+         }
+         if(online!=null)online.observe(parent,child,completed);
++        List<RunResult.SolutionRecord> finalParent=trace==null?null:RuntimeTrace.capture(parent);
+         Population elite=ga.getChildFromCombinedPopulation(prepare(ga,Service.combinePopulation(parent,child)));
+-        if(trace!=null){long traceStart=System.nanoTime();trace.record(completed,parent,child,elite,injectedGuides,evaluations);online.monitoringMillis+=(System.nanoTime()-traceStart)/1e6;}
++        if(trace!=null){long traceStart=System.nanoTime();trace.record(completed,finalParent,child,elite,injectedGuides,evaluations);online.monitoringMillis+=(System.nanoTime()-traceStart)/1e6;}
+         if(guidance!=null)guidance.recordRetention(completed,elite);
+         RunResult result=new RunResult(); result.config=cfg; result.evaluations=evaluations;
+         result.populationSizing=cfg.populationSizingEvidence;
+--- executed/RuntimeTrace.java
++++ fixed/RuntimeTrace.java
+@@ -17,7 +17,7 @@
+         normalization=n;Files.createDirectories(directory);file=directory.resolve("runtime-populations.jsonl");
+         Files.createFile(file);
+     }
+-    private static List<SolutionRecord> copies(Population p) {
++    public static List<SolutionRecord> capture(Population p) {
+         List<SolutionRecord> out=new ArrayList<>();
+         for(Chromosome c:p.getPopulace()) {
+             SolutionRecord r=new SolutionRecord();r.chromosome=SearchRunner.canonical(SearchRunner.genes(c));r.objectives=new double[5];r.metrics=new double[5];
+@@ -49,8 +49,8 @@
+         for(SolutionRecord r:rows){JSONObject a=new JSONObject();a.put("chromosome",r.chromosome);a.put("metrics",r.metrics);a.put("objectives",r.objectives);a.put("normalizedLoss",normalization.normalize(r.objectives));a.put("serviceCount",r.serviceCount);a.put("nonDominated",frontPoints.contains(Arrays.toString(r.objectives)));values.add(a);unique.add(Arrays.toString(r.chromosome));}
+         s.put("size",rows.size());s.put("uniqueGenotypes",unique.size());s.put("nonDominatedObjectivePoints",frontPoints.size());s.put("members",values);return s;
+     }
+-    public void record(int generation,Population parent,Population child,Population selected,List<int[]> guides,long evaluations)throws Exception {
+-        List<SolutionRecord> p=copies(parent),q=copies(child),s=copies(selected);
++    public void record(int generation,List<SolutionRecord> parent,Population child,Population selected,List<int[]> guides,long evaluations)throws Exception {
++        List<SolutionRecord> p=parent,q=capture(child),s=capture(selected);
+         JSONObject row=account(p,q,s,guides,normalization);row.put("generation",generation);row.put("timestampUtc",Instant.now().toString());row.put("elapsedMillis",(System.nanoTime()-started)/1e6);row.put("evaluations",evaluations);
+         row.put("metricOrder",GuidanceEvidence.METRICS);row.put("normalization",normalization);row.put("parent",snapshot(p));row.put("offspring",snapshot(q));row.put("selected",snapshot(s));
+         Files.write(file,(JSON.toJSONString(row)+"\n").getBytes(StandardCharsets.UTF_8),StandardOpenOption.APPEND);

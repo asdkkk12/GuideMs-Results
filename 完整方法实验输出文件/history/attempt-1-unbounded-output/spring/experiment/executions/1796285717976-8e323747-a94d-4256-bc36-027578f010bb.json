@@ -1,0 +1,22 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"37490cfb257c25e16eb5f48dc4b0cba0ff905436a54228c18022cb60c8edb78a",
+	"systems":[
+		{
+			"system":"Spring",
+			"status":"failed",
+			"error":"java.io.IOException: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/selection-jev.json",
+			"elapsedMillis":768.293167
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"Spring",
+			"status":"failed",
+			"elapsedMillis":763.906667
+		}
+	],
+	"endToEndMillis":768.305708
+}

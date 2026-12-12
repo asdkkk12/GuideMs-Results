@@ -1,0 +1,1846 @@
+{
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.domain.RequestQuery": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.domain.RequestQuery",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/domain/RequestQuery.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "ES 请求查询体\n\n@author: zealon\n@since: 2020/5/29\n",
+    "methods": [
+      "public String toString()"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBannerVO": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBannerVO",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/vo/IndexBannerVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "Banner VO\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexPageConfig": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexPageConfig",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexPageConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "主页配置\n\n@author: zealon\n@since: 2020/4/5\n",
+    "methods": []
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBannerItemMapper": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBannerItemMapper",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/dao/IndexBannerItemMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBannerItem"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "Banner项\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      " abstract IndexBannerItem selectById(Integer id)",
+      " abstract List<IndexBannerItem> findPageWithResult(Integer bannerId)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistItemService": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistItemService",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/IndexBooklistItemService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "书单图书服务\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      " abstract Result getBooklistPagingBooks(Integer booklistId, Integer page, Integer limit)",
+      " abstract Result getBooklistExchange(Integer booklistId, Integer clientRandomNumber)",
+      " abstract List<BooklistBookVO> getBooklistRandomBooks(Integer booklistId, String bookIds, Integer showNumber, Integer clientRandomNumber, Boolean showLikeCount)",
+      " abstract List<BooklistBookVO> getBooklistOrderBooks(Integer booklistId, String bookIds, Integer showNumber, Boolean showLikeCount)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.dao.BookChapterMapper": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.dao.BookChapterMapper",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/dao/BookChapterMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookChapter"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书章节\n\n@author: zealon\n@since: 2020/3/18\n",
+    "methods": [
+      " abstract BookChapter selectById(@Param(\"id\") Integer id)",
+      " abstract List<BookChapter> findPageWithResult(@Param(\"bookId\") Integer bookId)",
+      " abstract int findPageWithCount(@Param(\"bookId\") Integer bookId)",
+      " abstract Integer selectPreChapterId(@Param(\"bookId\") Integer bookId, @Param(\"currentSortNumber\") Integer currentSortNumber)",
+      " abstract Integer selectNextChapterId(@Param(\"bookId\") Integer bookId, @Param(\"currentSortNumber\") Integer currentSortNumber)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserBookshelf": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserBookshelf",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/account/UserBookshelf.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "用户书架\n\n@author: zealon\n@since: 2020/4/10\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.enums.BooklistMoreTypeEnum": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.enums.BooklistMoreTypeEnum",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/enums/BooklistMoreTypeEnum.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "书单更多枚举\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      "public int getValue()",
+      "public String getName()"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.common.config.MybatisConfig": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.common.config.MybatisConfig",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/common/config/MybatisConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "MyBatis配置\n\n@author: zealon\n@since: 2020/4/2\n",
+    "methods": [
+      "public SqlSessionFactory sqlSessionFactoryBean(@Qualifier(\"accountCenterDataSource\") DataSource dataSource) throws Exception",
+      "public SqlSessionTemplate setSqlSessionTemplate(SqlSessionFactory sqlSessionFactory)",
+      "private PageHelper getPageHelper()"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.controller.IndexBooklistItemController": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.controller.IndexBooklistItemController",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/controller/IndexBooklistItemController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistItemService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.BookVO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "书单图书接口\n\n@author: zealon\n@since: 2020/4/8\n",
+    "methods": [
+      "public Result getBooklistPagingBooks(Integer booklistId, Integer page, Integer limit)",
+      "public Result getBooklistExchange(Integer booklistId, Integer clientRandomNumber)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisAccountKey": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisAccountKey",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/cache/RedisAccountKey.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "账户中心缓存Key\n\n@author: zealon\n@since: 2020/4/15\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/result/ResultUtil.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.HttpCodeEnum",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "返回结果工具类\n",
+    "methods": [
+      "public static Result success()",
+      "public static Result successAndNoMsg()",
+      "public static Result success(Object data)",
+      "public static Result successAndNoMsg(Object data)",
+      "public static Result fail()",
+      "public static Result fail(Object data)",
+      "public static Result error()",
+      "public static Result error(Object data)",
+      "public static Result paramError()",
+      "public static Result paramError(Object data)",
+      "public static Result authExpired()",
+      "public static Result unAuthorized()",
+      "public static Result unAuthorized(Object data)",
+      "public static Result forbidden()",
+      "public static Result forbidden(Object data)",
+      "public static Result notFound()",
+      "public static Result notFound(Object data)",
+      "public static Result notAcceptable()",
+      "public static Result notAcceptable(Object data)",
+      "public static Result gone()",
+      "public static Result gone(Object data)",
+      "public static Result unprocesableEntity()",
+      "public static Result unprocesableEntity(Object data)",
+      "public static Result unKnowError()",
+      "public static Result unKnowError(Object data)",
+      "public static Result verificationFailed()",
+      "public static Result verificationFailed(Object data)",
+      "public static Result custom(HttpCodeEnum e)",
+      "public static Result custom(int code, String error)",
+      "public static Result custom(int code, String error, Object data)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexPageConfigServiceImpl": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexPageConfigServiceImpl",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexPageConfigServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisHomepageKey",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexPageConfig",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil",
+      "reading-cloud-common|cn.zealon.readingcloud.common.utils.CommonUtil",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexPageConfigMapper",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBannerService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexPageConfigService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexPageVO"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexPageConfigService"
+    ],
+    "javaDoc": "精品页服务\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      "public Result getIndexPageByType(Integer type, Integer page, Integer limit)",
+      "private List<IndexPageConfig> getIndexPageWithPaging(Integer type, Integer page, Integer limit)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserBookshelfServiceImpl",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserBookshelfServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBookshelfBO",
+      "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserBookshelfMapper",
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.UserBookshelfService",
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.task.UserBookshelfTask",
+      "reading-cloud-account|cn.zealon.readingcloud.account.vo.UserBookshelfVO",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserBookshelf",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil",
+      "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.client.BookClient"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.UserBookshelfService"
+    ],
+    "javaDoc": "书架服务\n\n@author: zealon\n@since: 2020/4/13\n",
+    "methods": [
+      "public Result syncUserBookshelf(Integer userId, UserBookshelfBO bookshelfBO)",
+      "public Result getUserBookshelf(Integer userId)",
+      "public Result<Integer> userBookshelfExistBook(Integer userId, String bookId)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisHomepageKey": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisHomepageKey",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/cache/RedisHomepageKey.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "精品页缓存Key\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      "public static final String getHomepageKey(Integer type)",
+      "public static final String getBannerVoKey(Integer bannerId)",
+      "public static final String getBooklistDbKey(Integer booklistId)",
+      "public static final String getBooklistVoKey(Integer booklistId)",
+      "public static final String getBooklistRandomVoKey(Integer booklistId)",
+      "public static final String getBooklistItemPagingKey(Integer booklistId)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.common.config.RedisConfig": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.common.config.RedisConfig",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/common/config/RedisConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "基础redis配置\n\n@author: zealon\n@since: 2020/4/2\n",
+    "methods": [
+      "public RedisTemplate redisTemplate(RedisConnectionFactory redisConnectionFactory)",
+      "public KeyGenerator keyGenerator()",
+      "public CacheManager cacheManager(RedisConnectionFactory redisConnectionFactory)",
+      "public void setSerializer(RedisTemplate redisTemplate)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookVO": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookVO",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/vo/BookVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书VO\n\n@author: zealon\n@since: 2020/4/9\n",
+    "methods": []
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.controller.LikeSeeController": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.controller.LikeSeeController",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/controller/LikeSeeController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.UserLikeSeeService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.request.RequestParams",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "喜欢看接口\n\n@author: zealon\n@since: 2020/4/14\n",
+    "methods": [
+      "public Result likeSeeClick(@RequestHeader(\"userId\") Integer userId, @RequestBody RequestParams params)",
+      "public Result<Integer> getBookLikesCount(String bookId)",
+      "public Result getUserLikeBookList(@RequestHeader(\"userId\") Integer userId, Integer page, Integer limit)",
+      "public Result<Integer> userLikeThisBook(@RequestHeader(\"userId\") Integer userId, String bookId)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.HomepageApplication": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.HomepageApplication",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/HomepageApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.HomepageSwaggerConfig": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.HomepageSwaggerConfig",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/common/config/HomepageSwaggerConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "swagger 配置类\nhttp://localhost:8080/swagger-ui.html\n\n@author zealon\n@since 2019-07-04\n",
+    "methods": [
+      "public Docket customDocket()",
+      "private ApiInfo apiInfo()"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBooklistMapper": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBooklistMapper",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/dao/IndexBooklistMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklist"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "书单配置\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      " abstract IndexBooklist selectById(Integer id)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.BookCenterServiceImpl": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.BookCenterServiceImpl",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/BookCenterServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisBookKey",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.client.BookClient",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.BookCenterService"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.BookCenterService"
+    ],
+    "javaDoc": "图书中心服务\n\n@author: zealon\n@since: 2019/7/4\n",
+    "methods": [
+      "public Book getBookById(String bookId)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.service.BookChapterService": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.service.BookChapterService",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/BookChapterService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书章节服务\n\n@author: tangyl\n@since: 2019/9/25\n",
+    "methods": [
+      " abstract Result getBookChapterListByBookId(String bookId)",
+      " abstract Result<BookChapter> getChapterById(String bookId, Integer chapterId)",
+      " abstract Result<BookChapterReadVO> readChapter(String bookId, Integer chapterId)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.controller.SearchController": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.controller.SearchController",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/controller/SearchController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.SearchService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书查询接口\n\n@author: zealon\n@since: 2020/5/29\n",
+    "methods": [
+      "public Result getSearchResultBooks(String keyword, Integer page, Integer limit)",
+      "public Result getHotSearchWordList(Integer size)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserBookshelfMapper": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserBookshelfMapper",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/dao/UserBookshelfMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserBookshelf"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "用户书架\n\n@author: zealon\n@since: 2020/4/10\n",
+    "methods": [
+      " abstract int deleteById(Integer id)",
+      " abstract int insert(UserBookshelf userBookshelf)",
+      " abstract int updateByUserIdAndBookId(UserBookshelf userBookshelf)",
+      " abstract int selectCountByUserAndBookId(@Param(\"userId\") Integer userId, @Param(\"bookId\") String bookId)",
+      " abstract UserBookshelf selectById(Integer id)",
+      " abstract List<UserBookshelf> findPageWithResult(@Param(\"userId\") Integer userId)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisBookKey": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisBookKey",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/cache/RedisBookKey.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书资源中心缓存Key\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      "public static final String getBookKey(String bookId)",
+      "public static final String getBookChapterKey(String bookId)",
+      "public static final String getBookChapterListKey(String bookId)",
+      "public static final String getBookChapterNodeKey(Integer bookId)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.controller.UserController": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.controller.UserController",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/controller/UserController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBO",
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.UserService",
+      "reading-cloud-account|cn.zealon.readingcloud.account.vo.AuthVO",
+      "reading-cloud-common|cn.zealon.readingcloud.common.request.RequestParams",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "用户接口\n\n@author: zealon\n@since: 2020/4/11\n",
+    "methods": [
+      "public Result register(@RequestBody UserBO userBO)",
+      "public Result<AuthVO> login(@RequestBody RequestParams params)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookAuthor": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookAuthor",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/book/BookAuthor.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书作者\n\n@author: tangyl\n@since: 2020/3/14\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.utils.MD5Util": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.utils.MD5Util",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/utils/MD5Util.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "MD5工具类\n\n@author: zealon\n@since: 2020/4/11\n",
+    "methods": [
+      "public static String MD5Encode(String origin, String charsetname)",
+      "public static String byteArrayToHexString(byte[] b)",
+      "public static String byteToHexString(byte b)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.User": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.User",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/account/User.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "用户\n\n@author: zealon\n@since: 2020/4/10\n",
+    "methods": []
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexPageConfigMapper": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexPageConfigMapper",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/dao/IndexPageConfigMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexPageConfig"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "主页配置\n\n@author: zealon\n@since: 2020/4/5\n",
+    "methods": [
+      " abstract IndexPageConfig selectById(Integer id)",
+      " abstract List<IndexPageConfig> findPageWithResult(Integer pageType)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.request.RequestParams": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.request.RequestParams",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/request/RequestParams.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "请求参数封装\n\n@author: zealon\n@since: 2020/5/6\n",
+    "methods": [
+      "public Integer getIntValue(String paramName)",
+      "public String getStringValue(String paramName)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.BookApplication": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.BookApplication",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/BookApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书资源中心\n\n@author zealon\n",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBookshelfBO": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBookshelfBO",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/bo/UserBookshelfBO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "用户书架上报数据 BO\n\n@author: zealon\n@since: 2020/4/13\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.DataDictionary": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.DataDictionary",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/book/DataDictionary.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "数据字典\n\n@author: tangyl\n@since: 2020/4/1\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.utils.CommonUtil": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.utils.CommonUtil",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/utils/CommonUtil.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "工具类\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      "public static boolean isEmpty(Collection<?> collection)",
+      "public static boolean isNotEmpty(Collection<?> collection)",
+      "public static String getUUID()"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.service.BookService": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.service.BookService",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/BookService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书服务\n\n@author: zealon\n@since: 2019/7/4\n",
+    "methods": [
+      " abstract Result getBookById(String bookId)",
+      " abstract Result<BookVO> getBookDetails(String bookId)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.vo.SimpleBookVO": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.vo.SimpleBookVO",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/vo/SimpleBookVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "简单图书VO\n\n@author: zealon\n@since: 2020/4/15\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.result.Result": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/result/Result.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "操作结果集封装\n\n@author zealon\n",
+    "methods": [
+      "public Result buildMessage(String msg)",
+      "public Result buildData(T obj)",
+      "public int getCode()",
+      "public void setCode(int code)",
+      "public String getMsg()",
+      "public void setMsg(String msg)",
+      "public T getData()",
+      "public void setData(T data)"
+    ]
+  },
+  "reading-cloud-gateway|cn.zealon.readingcloud.gateway.GatewayApplication": {
+    "qualifiedName": "reading-cloud-gateway|cn.zealon.readingcloud.gateway.GatewayApplication",
+    "filePath": "reading-cloud-gateway/src/main/java/cn/zealon/readingcloud/gateway/GatewayApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.HystrixCommandBookConfig": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.HystrixCommandBookConfig",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/common/config/HystrixCommandBookConfig.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.client.BookClient"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书资源中心 - 图书服务熔断配置\n\n@author: zealon\n@since: 2019/9/25\n",
+    "methods": [
+      "public Feign.Builder bookFeignHystrixBuilder()"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.controller.IndexPageConfigController": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.controller.IndexPageConfigController",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/controller/IndexPageConfigController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexPageConfigService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "精品页接口\n\n@author: zealon\n@since: 2020/4/8\n",
+    "methods": [
+      "public Result getIndexPageByType(Integer type, Integer page, Integer limit)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.service.UserService": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.service.UserService",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/UserService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBO",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "用户服务\n\n@author: zealon\n@since: 2020/4/11\n",
+    "methods": [
+      " abstract Result register(UserBO userBO)",
+      " abstract Result<AuthVO> login(String loginName, String password)",
+      " abstract Result logout(String loginName)",
+      " abstract Result update(UserBO userBO)",
+      " abstract Result updatePassword(UserBO userBO)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.common.config.ThreadPoolConfig": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.common.config.ThreadPoolConfig",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/common/config/ThreadPoolConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "公用线程池配置\n\n@author: zealon\n@since: 2020/4/17\n",
+    "methods": [
+      "public ExecutorService buildCommonQueueThreadPool()",
+      "public int getCorePoolSize()",
+      "public void setCorePoolSize(int corePoolSize)",
+      "public int getMaximumPoolSize()",
+      "public void setMaximumPoolSize(int maximumPoolSize)",
+      "public Long getKeepAliveTime()",
+      "public void setKeepAliveTime(Long keepAliveTime)",
+      "public int getQueueCapacity()",
+      "public void setQueueCapacity(int queueCapacity)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBannerServiceImpl": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBannerServiceImpl",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBannerServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisHomepageKey",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBanner",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBannerItem",
+      "reading-cloud-common|cn.zealon.readingcloud.common.utils.CommonUtil",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBannerItemMapper",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBannerMapper",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBannerService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.BannerItemVO",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBannerVO"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBannerService"
+    ],
+    "javaDoc": "Banner服务\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      "public IndexBannerVO getBannerVO(Integer bannerId)"
+    ]
+  },
+  "reading-cloud-feign-client/reading-cloud-account-feign-client|cn.zealon.readingcloud.account.feign.client.LikeSeeClient": {
+    "qualifiedName": "reading-cloud-feign-client/reading-cloud-account-feign-client|cn.zealon.readingcloud.account.feign.client.LikeSeeClient",
+    "filePath": "reading-cloud-feign-client/reading-cloud-account-feign-client/src/main/java/cn/zealon/readingcloud/account/feign/client/LikeSeeClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-feign-client/reading-cloud-account-feign-client|cn.zealon.readingcloud.account.feign.fallback.LikeSeeClientFallBack"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "喜欢看客户端feign接口\n\n@author: zealon\n@since: 2019/7/4\n",
+    "methods": [
+      " abstract Result<Integer> getBookLikesCount(@RequestParam(\"bookId\") String bookId)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexPageVO": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexPageVO",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/vo/IndexPageVO.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBannerVO",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBooklistVO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "精品页VO对象\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklistItem": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklistItem",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexBooklistItem.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "书单配置明细项\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": []
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.DataDictionaryServiceImpl": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.DataDictionaryServiceImpl",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/impl/DataDictionaryServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-book|cn.zealon.readingcloud.book.dao.DataDictionaryMapper",
+      "reading-cloud-book|cn.zealon.readingcloud.book.service.DataDictionaryService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.DataDictionary"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-book|cn.zealon.readingcloud.book.service.DataDictionaryService"
+    ],
+    "javaDoc": "字典服务\n\n@author: zealon\n@since: 2020/5/16\n",
+    "methods": [
+      "public Map<String, DataDictionary> getDictionarys(String dicType, String field)",
+      "private HashMap<String, DataDictionary> getMap(List<DataDictionary> dictionaries)"
+    ]
+  },
+  "reading-cloud-gateway|cn.zealon.readingcloud.gateway.common.config.SystemPropertiesConfig": {
+    "qualifiedName": "reading-cloud-gateway|cn.zealon.readingcloud.gateway.common.config.SystemPropertiesConfig",
+    "filePath": "reading-cloud-gateway/src/main/java/cn/zealon/readingcloud/gateway/common/config/SystemPropertiesConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "系统属性文件配置\n\n@author: zealon\n@since: 2020/6/5\n",
+    "methods": []
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.domain.BookPreviousAndNextChapterNode": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.domain.BookPreviousAndNextChapterNode",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/domain/BookPreviousAndNextChapterNode.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书前后章节节点\n<p>\n    图书章节数据结构，为了读取当前章时，能够方便的进入上一章、下一章，\n    这里每个章节节点数据划分分为当前章、上一章、下一章，形成一个基础的双向链表\n</p>\n\n@author: zealon\n@since: 2020/5/6\n",
+    "methods": []
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.AccountApplication": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.AccountApplication",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/AccountApplication.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.fallback.BookClientFallBack": {
+    "qualifiedName": "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.fallback.BookClientFallBack",
+    "filePath": "reading-cloud-feign-client/reading-cloud-book-feign-client/src/main/java/cn/zealon/readingcloud/book/feign/fallback/BookClientFallBack.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil",
+      "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.client.BookClient"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书客户端feign接口快速失败\n\n@author: zealon\n@since: 2019/7/4\n",
+    "methods": [
+      "public BookClient create(Throwable cause)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBannerService": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBannerService",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/IndexBannerService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBannerVO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "Banner服务\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      " abstract IndexBannerVO getBannerVO(Integer bannerId)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.enums.BookCategoryEnum": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.enums.BookCategoryEnum",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/enums/BookCategoryEnum.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书分类枚举\n\n@author: zealon\n@since: 2020/4/9\n",
+    "methods": [
+      "public Integer getValue()",
+      "public String getName()"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.dao.BookMapper": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.dao.BookMapper",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/dao/BookMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书\n\n@author: zealon\n@since: 2020/3/16\n",
+    "methods": [
+      " abstract Book selectById(Integer id)",
+      " abstract Book selectByBookId(String bookId)",
+      " abstract List<Book> findPageWithResult(@Param(\"dicCategory\") Integer dicCategory, @Param(\"dicChannel\") Integer dicChannel, @Param(\"dicSerialStatus\") Integer dicSerialStatus, @Param(\"onlineStatus\") Integer onlineStatus, @Param(\"authorId\") Integer authorId, @Param(\"bookId\") String bookId, @Param(\"bookName\") String bookName)",
+      " abstract Integer findPageWithCount(@Param(\"dicCategory\") Integer dicCategory, @Param(\"dicChannel\") Integer dicChannel, @Param(\"dicSerialStatus\") Integer dicSerialStatus, @Param(\"onlineStatus\") Integer onlineStatus, @Param(\"authorId\") Integer authorId, @Param(\"bookId\") String bookId, @Param(\"bookName\") String bookName)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.controller.UserBookshelfController": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.controller.UserBookshelfController",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/controller/UserBookshelfController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBookshelfBO",
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.UserBookshelfService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "书架接口\n\n@author: zealon\n@since: 2020/4/15\n",
+    "methods": [
+      "public Result syncUserBookshelf(@RequestHeader(\"userId\") Integer userId, @RequestBody UserBookshelfBO bookshelfBO)",
+      "public Result getUserBookshelf(@RequestHeader(\"userId\") Integer userId)",
+      "public Result<Integer> userBookshelfExistBook(@RequestHeader(\"userId\") Integer userId, String bookId)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.Test": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.Test",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/Test.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "\n@author: tangyl\n@since: 2019/8/14\n",
+    "methods": [
+      "public static void main(String[] args)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserMapper": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserMapper",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/dao/UserMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.User"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "用户\n\n@author: zealon\n@since: 2020/4/10\n",
+    "methods": [
+      " abstract int insert(User user)",
+      " abstract int updateByLoginName(User user)",
+      " abstract User selectByLoginName(String loginName)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.service.UserBookshelfService": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.service.UserBookshelfService",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/UserBookshelfService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBookshelfBO",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "书架服务\n\n@author: zealon\n@since: 2020/4/13\n",
+    "methods": [
+      " abstract Result syncUserBookshelf(Integer userId, UserBookshelfBO bookshelf)",
+      " abstract Result getUserBookshelf(Integer userId)",
+      " abstract Result userBookshelfExistBook(Integer userId, String bookId)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistItemServiceImpl",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBooklistItemServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisHomepageKey",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.constant.CategoryConstant",
+      "reading-cloud-common|cn.zealon.readingcloud.common.enums.BookSerialStatusEnum",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklist",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil",
+      "reading-cloud-common|cn.zealon.readingcloud.common.utils.CommonUtil",
+      "reading-cloud-feign-client/reading-cloud-account-feign-client|cn.zealon.readingcloud.account.feign.client.LikeSeeClient",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBooklistItemMapper",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.BookCenterService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistItemService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.BooklistBookVO",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBooklistVO"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistItemService"
+    ],
+    "javaDoc": "书单图书服务\n\n@author: zealon\n@since: 2020/4/7\n",
+    "methods": [
+      "public Result getBooklistPagingBooks(Integer booklistId, Integer page, Integer limit)",
+      "public Result getBooklistExchange(Integer booklistId, Integer clientRandomNumber)",
+      "public List<BooklistBookVO> getBooklistRandomBooks(Integer booklistId, String bookIds, Integer showNumber, Integer clientRandomNumber, Boolean showLikeCount)",
+      "public List<BooklistBookVO> getBooklistOrderBooks(Integer booklistId, String bookIds, Integer showNumber, Boolean showLikeCount)",
+      "private List<BooklistBookVO> getBooklistBookVOByBookIdArray(String[] bookIdArray, Integer showNumber, Boolean showLikeCount)",
+      "private BooklistBookVO getBookVO(String bookId)",
+      "private Set<String> getClientBookIds(Integer booklistId, Integer clientRandomNumber)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.datasource.BookCenterDataSourceConfig": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.datasource.BookCenterDataSourceConfig",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/common/datasource/BookCenterDataSourceConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书资源中心数据源配置\n\n@author: zealon\n@since: 2020/4/2\n",
+    "methods": [
+      "public DataSource bookCenterDataSource()",
+      "public DataSourceTransactionManager setTransactionManager(@Qualifier(\"bookCenterDataSource\") DataSource dataSource)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookChapter": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookChapter",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/book/BookChapter.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "章节\n\n@author: zealon\n@since: 2020/3/18\n",
+    "methods": []
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.BookCenterService": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.BookCenterService",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/BookCenterService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书中心服务\n\n@author: zealon\n@since: 2019/7/4\n",
+    "methods": [
+      " abstract Book getBookById(String bookId)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.SearchService": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.SearchService",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/SearchService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "搜索服务\n\n@author: zealon\n@since: 2020/5/29\n",
+    "methods": [
+      " abstract Result getHotSearchWordList(Integer size)",
+      " abstract Result getSearchResultBooks(String keyword, Integer from, Integer size)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBO": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBO",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/bo/UserBO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "用户业务对象\n\n@author: zealon\n@since: 2020/4/11\n",
+    "methods": []
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.controller.BookChapterController": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.controller.BookChapterController",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/controller/BookChapterController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-book|cn.zealon.readingcloud.book.service.BookChapterService",
+      "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterReadVO",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookChapter",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书章节接口\n\n@author: zealon\n@since: 2019/9/25\n",
+    "methods": [
+      "public Result getChapter(String bookId, Integer chapterId)",
+      "public Result getBookChapterList(String bookId)",
+      "public Result<BookChapterReadVO> readChapter(String bookId, Integer chapterId)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.HotSearchWordMapper": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.HotSearchWordMapper",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/dao/HotSearchWordMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "热搜词\n\n@author: zealon\n@since: 2020/5/29\n",
+    "methods": [
+      " abstract List<String> getHotSearchWordList(@Param(\"size\") int size)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.IndexBooklistServiceImpl",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/IndexBooklistServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisHomepageKey",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.enums.BooklistMoreTypeEnum",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklist",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.Const",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBooklistMapper",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistItemService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistService",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBooklistVO"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistService"
+    ],
+    "javaDoc": "书单服务\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      "public IndexBooklistVO getIndexBooklistVO(Integer booklistId, Integer clientRandomNumber)",
+      "public IndexBooklist getIndexBooklistById(Integer booklistId)",
+      "public IndexBooklistVO getRandomIndexBooklistVO(IndexBooklist booklist, Integer clientRandomNumber)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterReadVO": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterReadVO",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/vo/BookChapterReadVO.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterVO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "章节阅读VO\n\n@author: zealon\n@since: 2020/5/6\n",
+    "methods": []
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookChapterServiceImpl",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/impl/BookChapterServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-book|cn.zealon.readingcloud.book.dao.BookChapterMapper",
+      "reading-cloud-book|cn.zealon.readingcloud.book.domain.BookPreviousAndNextChapterNode",
+      "reading-cloud-book|cn.zealon.readingcloud.book.service.BookChapterService",
+      "reading-cloud-book|cn.zealon.readingcloud.book.service.BookService",
+      "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterListVO",
+      "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterReadVO",
+      "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterVO",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisBookKey",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.BookChapter",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-book|cn.zealon.readingcloud.book.service.BookChapterService"
+    ],
+    "javaDoc": "图书章节服务\n\n@author: zealon\n@since: 2019/9/25\n",
+    "methods": [
+      "public Result getBookChapterListByBookId(String bookId)",
+      "public Result<BookChapter> getChapterById(String bookId, Integer chapterId)",
+      "public Result<BookChapterReadVO> readChapter(String bookId, Integer chapterId)",
+      "private BookPreviousAndNextChapterNode getChapterNodeData(final Integer bookId, final String field)",
+      "private String getChapterContent(String bookId, Integer chapterId)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.constant.JwtConstant": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.constant.JwtConstant",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/constant/JwtConstant.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "JWT常量\n\n@author: zealon\n@since: 2020/4/14\n",
+    "methods": []
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.vo.UserVO": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.vo.UserVO",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/vo/UserVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "用户信息\n\n@author: zealon\n@since: 2020/4/11\n",
+    "methods": []
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.domain.SearchBookItem": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.domain.SearchBookItem",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/domain/SearchBookItem.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "Book搜索结果项\n\n@author: zealon\n@since: 2020/5/29\n",
+    "methods": []
+  },
+  "reading-cloud-gateway|cn.zealon.readingcloud.gateway.common.utils.JwtUtil": {
+    "qualifiedName": "reading-cloud-gateway|cn.zealon.readingcloud.gateway.common.utils.JwtUtil",
+    "filePath": "reading-cloud-gateway/src/main/java/cn/zealon/readingcloud/gateway/common/utils/JwtUtil.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.User",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "JWT工具类\n\n@author: zealon\n@since: 2020/4/14\n",
+    "methods": [
+      "public static Result<User> validationToken(String jwt)",
+      "public static void main(String[] args)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.BooklistBookVO": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.BooklistBookVO",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/vo/BooklistBookVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "书单图书VO\n\n@author: zealon\n@since: 2020/4/7\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/cache/RedisExpire.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "Redis 缓存有效时间(单位：秒)\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/cache/RedisService.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "cache 操作类\n\n@author zealon\n",
+    "methods": [
+      "private void inInit()",
+      "public Boolean removeCache(String key)",
+      "public Boolean removeCacheComm(String key)",
+      "public Long removeList(Set<String> keys)",
+      "public Set<String> getKeyRegualr(String keyRegular)",
+      "public void setExpire(final String key, Long time)",
+      "public Long getExpire(final String key)",
+      "public Boolean hasKey(String key)",
+      "public T getCache(String key, Class<T> c)",
+      "public List getCacheForList(String key, Class<T> c)",
+      "public Object getCache(String key, Type typeOff)",
+      "public String getCache(String key)",
+      "public void setCache(String key, String value)",
+      "public void setExpireCacheDefault(final String key, final String value)",
+      "public void setExpireCache(final String key, final String value, Long time)",
+      "public void setCache(String key, Object obj)",
+      "public void setExpireCacheDefault(final String key, final Object obj)",
+      "public void setExpireCache(final String key, final Object obj, Long time)",
+      "public void rightPushAll(String key, List list)",
+      "public void rightPushAllExpireDefault(String key, List list)",
+      "public void rightPushAllExpire(String key, List list, Long time)",
+      "public void leftPushAll(String key, List list)",
+      "public void leftPushAllExpireDefault(String key, List list)",
+      "public void leftPushAllExpire(String key, List list, Long time)",
+      "public List<T> getRedisList(String key, Class<T> c)",
+      "public T getHashVal(String key, String field, Class<T> c)",
+      "public T getHashObject(String key, String field, Class<T> c)",
+      "public List<T> getHashListVal(String key, String field, Class<T> c)",
+      "public void setHashValExpire(String key, String field, Object val, Long time)",
+      "public void setHashValsExpire(String key, HashMap val, Long time)",
+      "public boolean hashHasKey(String key, String field)",
+      "public void hashIncrement(String key, String field, Integer val)",
+      "public void zSetAddExpireDefault(String key, List list)",
+      "public List<T> zSetRange(String key, long start, long end, Class<T> c)",
+      "public Long zSetGetSize(String key)",
+      "public List<T> zSetRangeByPage(String key, Class<T> c, Integer pageNo, Integer pageSize)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.BannerItemVO": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.BannerItemVO",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/vo/BannerItemVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "Banner明细VO\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": []
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.HystrixConfig": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.HystrixConfig",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/common/config/HystrixConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "断路器配置\n\n@author: zealon\n@since: 2020/4/7\n",
+    "methods": [
+      "public ServletRegistrationBean getServlet()"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterListVO": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterListVO",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/vo/BookChapterListVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "章节目录列表VO\n\n@author: zealon\n@since: 2020/5/10\n",
+    "methods": []
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserLikeSeeServiceImpl",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserLikeSeeServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserLikeSeeMapper",
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.UserLikeSeeService",
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.task.LikeSeeClickTask",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisAccountKey",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserLikeSee",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil",
+      "reading-cloud-common|cn.zealon.readingcloud.common.vo.SimpleBookVO",
+      "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.client.BookClient"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.UserLikeSeeService"
+    ],
+    "javaDoc": "用户喜欢服务\n\n@author: zealon\n@since: 2020/4/15\n",
+    "methods": [
+      "public Result likeSeeClick(Integer userId, String bookId, Integer value)",
+      "public Result<Integer> getBookLikesCount(String bookId)",
+      "public Result getUserLikeBookList(Integer userId, Integer page, Integer limit)",
+      "public Result userLikeThisBook(Integer userId, String bookId)"
+    ]
+  },
+  "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.client.BookClient": {
+    "qualifiedName": "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.client.BookClient",
+    "filePath": "reading-cloud-feign-client/reading-cloud-book-feign-client/src/main/java/cn/zealon/readingcloud/book/feign/client/BookClient.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-feign-client/reading-cloud-book-feign-client|cn.zealon.readingcloud.book.feign.fallback.BookClientFallBack"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书客户端feign接口\n\n@author: zealon\n@since: 2019/7/4\n",
+    "methods": [
+      " abstract Result<Book> getBookById(@RequestParam(\"bookId\") String bookId)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.SearchServiceImpl": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.impl.SearchServiceImpl",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/impl/SearchServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.HotSearchWordMapper",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.domain.RequestQuery",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.domain.SearchBookItem",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.domain.SearchBookResult",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.SearchService"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.SearchService"
+    ],
+    "javaDoc": "图书查询服务\n\n@author: zealon\n@since: 2020/5/29\n",
+    "methods": [
+      "public Result getHotSearchWordList(Integer size)",
+      "public Result getSearchResultBooks(String keyword, Integer page, Integer limit)",
+      "private SearchBookResult getSearchResult(String query)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.domain.SearchBookResult": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.domain.SearchBookResult",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/domain/SearchBookResult.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "ES查询结果\n\n@author: zealon\n@since: 2020/5/29\n",
+    "methods": []
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.common.datasource.AccountCenterDataSourceConfig": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.common.datasource.AccountCenterDataSourceConfig",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/common/datasource/AccountCenterDataSourceConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "账户中心数据源配置\n\n@author: zealon\n@since: 2020/4/2\n",
+    "methods": [
+      "public DataSource accountCenterDataSource()",
+      "public DataSourceTransactionManager setTransactionManager(@Qualifier(\"accountCenterDataSource\") DataSource dataSource)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.common.config.MybatisConfig": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.common.config.MybatisConfig",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/common/config/MybatisConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "MyBatis配置\n\n@author: zealon\n@since: 2020/4/2\n",
+    "methods": [
+      "public SqlSessionFactory sqlSessionFactoryBean(@Qualifier(\"bookCenterDataSource\") DataSource dataSource) throws Exception",
+      "public SqlSessionTemplate setSqlSessionTemplate(SqlSessionFactory sqlSessionFactory)",
+      "private PageHelper getPageHelper()"
+    ]
+  },
+  "reading-cloud-feign-client/reading-cloud-account-feign-client|cn.zealon.readingcloud.account.feign.fallback.LikeSeeClientFallBack": {
+    "qualifiedName": "reading-cloud-feign-client/reading-cloud-account-feign-client|cn.zealon.readingcloud.account.feign.fallback.LikeSeeClientFallBack",
+    "filePath": "reading-cloud-feign-client/reading-cloud-account-feign-client/src/main/java/cn/zealon/readingcloud/account/feign/fallback/LikeSeeClientFallBack.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil",
+      "reading-cloud-feign-client/reading-cloud-account-feign-client|cn.zealon.readingcloud.account.feign.client.LikeSeeClient"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "喜欢看客户端feign接口快速失败\n\n@author: zealon\n@since: 2019/7/4\n",
+    "methods": [
+      "public LikeSeeClient create(Throwable cause)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.service.UserLikeSeeService": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.service.UserLikeSeeService",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/UserLikeSeeService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "喜欢看服务\n\n@author: zealon\n@since: 2020/4/15\n",
+    "methods": [
+      " abstract Result likeSeeClick(Integer userId, String bookId, Integer value)",
+      " abstract Result<Integer> getBookLikesCount(String bookId)",
+      " abstract Result getUserLikeBookList(Integer userId, Integer page, Integer limit)",
+      " abstract Result userLikeThisBook(Integer userId, String bookId)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklist": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklist",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexBooklist.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "主页书单配置\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": []
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.dao.DataDictionaryMapper": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.dao.DataDictionaryMapper",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/dao/DataDictionaryMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.DataDictionary"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "数据字典\n\n@author: tangyl\n@since: 2020/3/13\n",
+    "methods": [
+      " abstract DataDictionary selectById(Integer id)",
+      " abstract DataDictionary selectByDicTypeAndCode(@Param(\"dicType\") String dicType, @Param(\"code\") Integer code)",
+      " abstract List<DataDictionary> findPageWithResult(@Param(\"dicType\") String dicType)",
+      " abstract Integer findPageWithCount(@Param(\"dicType\") String dicType)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBanner": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBanner",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexBanner.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "Banner\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": []
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBannerMapper": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBannerMapper",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/dao/IndexBannerMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBanner"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "Banner\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      " abstract IndexBanner selectById(Integer id)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexPageConfigService": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexPageConfigService",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/IndexPageConfigService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "主页服务\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      " abstract Result getIndexPageByType(Integer type, Integer page, Integer limit)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.common.config.RedisConfig": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.common.config.RedisConfig",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/common/config/RedisConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "基础redis配置\n\n@author: zealon\n@since: 2020/4/2\n",
+    "methods": [
+      "public RedisTemplate redisTemplate(RedisConnectionFactory redisConnectionFactory)",
+      "public KeyGenerator keyGenerator()",
+      "public CacheManager cacheManager(RedisConnectionFactory redisConnectionFactory)",
+      "public void setSerializer(RedisTemplate redisTemplate)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.RedisConfig": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.RedisConfig",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/common/config/RedisConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "基础redis配置\n\n@author: zealon\n@since: 2020/4/2\n",
+    "methods": [
+      "public RedisTemplate redisTemplate(RedisConnectionFactory redisConnectionFactory)",
+      "public KeyGenerator keyGenerator()",
+      "public CacheManager cacheManager(RedisConnectionFactory redisConnectionFactory)",
+      "public void setSerializer(RedisTemplate redisTemplate)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.common.BookSwaggerConfig": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.common.BookSwaggerConfig",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/common/BookSwaggerConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "swagger 配置类\nhttp://localhost:8080/swagger-ui.html\n\n@author zealon\n@since 2019-07-04\n",
+    "methods": [
+      "public Docket bookDocket()",
+      "private ApiInfo apiInfo()"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.service.task.LikeSeeClickTask": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.service.task.LikeSeeClickTask",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/task/LikeSeeClickTask.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisAccountKey",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "喜欢看点击任务\n\n@author: zealon\n@since: 2020/4/17\n",
+    "methods": [
+      "public void run()"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.BookVO": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.BookVO",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/vo/BookVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书详情VO\n\n@author: tangyl\n@since: 2019/7/4\n",
+    "methods": []
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterVO": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookChapterVO",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/vo/BookChapterVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书章节信息\n\n@author: zealon\n@since: 2020/5/7\n",
+    "methods": []
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookServiceImpl": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.service.impl.BookServiceImpl",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/impl/BookServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-book|cn.zealon.readingcloud.book.dao.BookMapper",
+      "reading-cloud-book|cn.zealon.readingcloud.book.service.BookService",
+      "reading-cloud-book|cn.zealon.readingcloud.book.vo.BookVO",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisBookKey",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisExpire",
+      "reading-cloud-common|cn.zealon.readingcloud.common.cache.RedisService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.constant.CategoryConstant",
+      "reading-cloud-common|cn.zealon.readingcloud.common.enums.BookSerialStatusEnum",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-book|cn.zealon.readingcloud.book.service.BookService"
+    ],
+    "javaDoc": "图书服务\n\n@author: tangyl\n@since: 2019/7/4\n",
+    "methods": [
+      "public Result<Book> getBookById(String bookId)",
+      "public Result<BookVO> getBookDetails(String bookId)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.constant.CategoryConstant": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.constant.CategoryConstant",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/constant/CategoryConstant.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "分类\n\n@author: zealon\n@since: 2020/5/17\n",
+    "methods": []
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.service.impl.UserServiceImpl",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/impl/UserServiceImpl.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.bo.UserBO",
+      "reading-cloud-account|cn.zealon.readingcloud.account.common.utils.JwtUtil",
+      "reading-cloud-account|cn.zealon.readingcloud.account.common.utils.UserUtil",
+      "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserMapper",
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.UserService",
+      "reading-cloud-account|cn.zealon.readingcloud.account.vo.AuthVO",
+      "reading-cloud-account|cn.zealon.readingcloud.account.vo.UserVO",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.User",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil",
+      "reading-cloud-common|cn.zealon.readingcloud.common.utils.CommonUtil"
+    ],
+    "extendsAndImplements": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.service.UserService"
+    ],
+    "javaDoc": "账户服务\n\n@author: zealon\n@since: 2020/4/11\n",
+    "methods": [
+      "public Result register(UserBO userBO)",
+      "public Result<AuthVO> login(String loginName, String password)",
+      "public Result logout(String loginName)",
+      "public Result update(UserBO userBO)",
+      "public Result updatePassword(UserBO userBO)",
+      "private Date getLoginExpre()"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBooklistVO": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBooklistVO",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/vo/IndexBooklistVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "书单VO\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": []
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.vo.UserBookshelfVO": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.vo.UserBookshelfVO",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/vo/UserBookshelfVO.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "书架VO\n\n@author: zealon\n@since: 2020/4/15\n",
+    "methods": []
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.controller.BookController": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.controller.BookController",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/controller/BookController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-book|cn.zealon.readingcloud.book.service.BookService",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "图书接口\n\n@author: zealon\n@since: 2019/4/3\n",
+    "methods": [
+      "public Result<Book> getBookById(String bookId)",
+      "public Result<BookVO> getBookDetails(String bookId)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserLikeSee": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserLikeSee",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/account/UserLikeSee.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "用户喜欢\n\n@author: zealon\n@since: 2020/4/14\n",
+    "methods": []
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.Const": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.Const",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/common/Const.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "主页常量\n\n@author: zealon\n@since: 2020/4/7\n",
+    "methods": []
+  },
+  "reading-cloud-gateway|cn.zealon.readingcloud.gateway.common.config.RedisRateLimiterConfig": {
+    "qualifiedName": "reading-cloud-gateway|cn.zealon.readingcloud.gateway.common.config.RedisRateLimiterConfig",
+    "filePath": "reading-cloud-gateway/src/main/java/cn/zealon/readingcloud/gateway/common/config/RedisRateLimiterConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "限流配置\n\n@author: zealon\n@since: 2020/4/11\n",
+    "methods": [
+      "public KeyResolver ipKeyResolver()"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.common.config.BookshelfThreadPoolConfig": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.common.config.BookshelfThreadPoolConfig",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/common/config/BookshelfThreadPoolConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "书架线程池配置\n\n@author: zealon\n@since: 2020/4/1\n",
+    "methods": [
+      "public ExecutorService buildUserBookshelfQueueThreadPool()",
+      "public int getCorePoolSize()",
+      "public void setCorePoolSize(int corePoolSize)",
+      "public int getMaximumPoolSize()",
+      "public void setMaximumPoolSize(int maximumPoolSize)",
+      "public Long getKeepAliveTime()",
+      "public void setKeepAliveTime(Long keepAliveTime)",
+      "public int getQueueCapacity()",
+      "public void setQueueCapacity(int queueCapacity)"
+    ]
+  },
+  "reading-cloud-gateway|cn.zealon.readingcloud.gateway.filter.AuthFilter": {
+    "qualifiedName": "reading-cloud-gateway|cn.zealon.readingcloud.gateway.filter.AuthFilter",
+    "filePath": "reading-cloud-gateway/src/main/java/cn/zealon/readingcloud/gateway/filter/AuthFilter.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.User",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.HttpCodeEnum",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-gateway|cn.zealon.readingcloud.gateway.common.config.SystemPropertiesConfig",
+      "reading-cloud-gateway|cn.zealon.readingcloud.gateway.common.utils.JwtUtil"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "身份认证过滤器\n\n@author: zealon\n@since: 2020/4/12\n",
+    "methods": [
+      "public Mono<Void> filter(ServerWebExchange exchange, GatewayFilterChain chain)",
+      "public int getOrder()",
+      "private Set<String> getWhiteList()"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.controller.CategoryController": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.controller.CategoryController",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/controller/CategoryController.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "分类接口\n\n@author: zealon\n@since: 2019/4/3\n",
+    "methods": []
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.result.HttpCodeEnum": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.result.HttpCodeEnum",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/result/HttpCodeEnum.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "http 状态码\n----------------------------------------------------------------------------\n200 OK - [GET]：服务器成功返回用户请求的数据，该操作是幂等的（Idempotent）。\n400 INVALID REQUEST - [POST/PUT/PATCH]：用户发出的请求有错误，服务器没有进行新建或修改数据的操作，该操作是幂等的。\n401 Unauthorized - [*]：表示用户没有权限（令牌、用户名、密码错误）。\n403 Forbidden - [*] 表示用户得到授权（与401错误相对），但是访问是被禁止的。\n404 NOT FOUND - [*]：用户发出的请求针对的是不存在的记录，服务器没有进行操作，该操作是幂等的。\n406 Not Acceptable - [GET]：用户请求的格式不可得（比如用户请求JSON格式，但是只有XML格式）。\n410 Gone -[GET]：用户请求的资源被永久删除，且不会再得到的。\n422 Unprocesable entity - [POST/PUT/PATCH] 当创建一个对象时，发生一个验证错误。\n500 INTERNAL SERVER ERROR - [*]：服务器发生错误，用户将无法判断发出的请求是否成功。\n600 UN_KNOW_ERROR - 未知错误\n----------------------------------------------------------------------------\n",
+    "methods": [
+      "public String getMessage()",
+      "public int getCode()"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBannerItem": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBannerItem",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/index/IndexBannerItem.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "Banner项\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": []
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.common.utils.JwtUtil": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.common.utils.JwtUtil",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/common/utils/JwtUtil.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.vo.UserVO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "JWT工具\n\n@author: zealon\n@since: 2020/4/14\n",
+    "methods": [
+      "public static String buildJwt(Date expire, UserVO user)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.service.task.UserBookshelfTask": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.service.task.UserBookshelfTask",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/service/task/UserBookshelfTask.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserBookshelfMapper",
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserBookshelf"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "书架同步任务\n\n@author: zealon\n@since: 2020/4/15\n",
+    "methods": [
+      "public void run()"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistService": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.service.IndexBooklistService",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/service/IndexBooklistService.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.index.IndexBooklist",
+      "reading-cloud-homepage|cn.zealon.readingcloud.homepage.vo.IndexBooklistVO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "书单服务\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      " abstract IndexBooklistVO getIndexBooklistVO(Integer booklistId, Integer clientRandomNumber)",
+      " abstract IndexBooklist getIndexBooklistById(Integer booklistId)",
+      " abstract IndexBooklistVO getRandomIndexBooklistVO(IndexBooklist booklist, Integer clientRandomNumber)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.vo.AuthVO": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.vo.AuthVO",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/vo/AuthVO.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-account|cn.zealon.readingcloud.account.vo.UserVO"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "认证VO\n\n@author: zealon\n@since: 2020/4/14\n",
+    "methods": []
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserLikeSeeMapper": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.dao.UserLikeSeeMapper",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/dao/UserLikeSeeMapper.java",
+    "typeKind": "interface",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.pojo.account.UserLikeSee"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "用户喜欢\n\n@author: zealon\n@since: 2020/4/14\n",
+    "methods": [
+      " abstract int deleteByUserIdAndBookId(@Param(\"userId\") Integer userId, @Param(\"bookId\") String bookId)",
+      " abstract int insert(UserLikeSee userLikeSee)",
+      " abstract int selectCountByUserAndBookId(@Param(\"userId\") Integer userId, @Param(\"bookId\") String bookId)",
+      " abstract List<UserLikeSee> findPageWithResult(@Param(\"userId\") Integer userId)",
+      " abstract Integer findPageWithCount(@Param(\"bookId\") String bookId)"
+    ]
+  },
+  "reading-cloud-account|cn.zealon.readingcloud.account.common.utils.UserUtil": {
+    "qualifiedName": "reading-cloud-account|cn.zealon.readingcloud.account.common.utils.UserUtil",
+    "filePath": "reading-cloud-account/src/main/java/cn/zealon/readingcloud/account/common/utils/UserUtil.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.utils.MD5Util"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "用户工具类\n\n@author: zealon\n@since: 2020/4/11\n",
+    "methods": [
+      "public static String getUserSalt(String loginName)",
+      "public static String getUserEncryptPassword(String loginName, String password)",
+      "public static void main(String[] args)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.common.datasource.BookCenterDataSourceConfig": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.common.datasource.BookCenterDataSourceConfig",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/common/datasource/BookCenterDataSourceConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书资源中心数据源配置\n\n@author: zealon\n@since: 2020/4/2\n",
+    "methods": [
+      "public DataSource bookCenterDataSource()",
+      "public DataSourceTransactionManager setTransactionManager(@Qualifier(\"bookCenterDataSource\") DataSource dataSource)"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBooklistItemMapper": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.dao.IndexBooklistItemMapper",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/dao/IndexBooklistItemMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "书单配置 - book\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      " abstract List<IndexBooklistItem> findPageWithResult(Integer booklistId)"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.service.DataDictionaryService": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.service.DataDictionaryService",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/service/DataDictionaryService.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "字典服务\n\n@author: zealon\n@since: 2020/5/16\n",
+    "methods": [
+      " abstract Map<String, DataDictionary> getDictionarys(String dicType, String field)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.enums.BookSerialStatusEnum": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.enums.BookSerialStatusEnum",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/enums/BookSerialStatusEnum.java",
+    "typeKind": "enum",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书连载状态枚举\n\n@author: zealon\n@since: 2020/4/6\n",
+    "methods": [
+      "public Integer getValue()",
+      "public String getName()"
+    ]
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.MybatisConfig": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.MybatisConfig",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/common/config/MybatisConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "MyBatis配置\n\n@author: zealon\n@since: 2020/4/2\n",
+    "methods": [
+      "public SqlSessionFactory sqlSessionFactoryBean(@Qualifier(\"bookCenterDataSource\") DataSource dataSource) throws Exception",
+      "public SqlSessionTemplate setSqlSessionTemplate(SqlSessionFactory sqlSessionFactory)",
+      "private PageHelper getPageHelper()"
+    ]
+  },
+  "reading-cloud-book|cn.zealon.readingcloud.book.dao.BookAuthorMapper": {
+    "qualifiedName": "reading-cloud-book|cn.zealon.readingcloud.book.dao.BookAuthorMapper",
+    "filePath": "reading-cloud-book/src/main/java/cn/zealon/readingcloud/book/dao/BookAuthorMapper.java",
+    "typeKind": "interface",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书作者\n\n@author: tangyl\n@since: 2020/3/14\n",
+    "methods": [
+      " abstract List<BookAuthor> findPageWithResult(@Param(\"name\") String name)",
+      " abstract Integer findPageWithCount(String name)"
+    ]
+  },
+  "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book": {
+    "qualifiedName": "reading-cloud-common|cn.zealon.readingcloud.common.pojo.book.Book",
+    "filePath": "reading-cloud-common/src/main/java/cn/zealon/readingcloud/common/pojo/book/Book.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "图书\n",
+    "methods": []
+  },
+  "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.JestConfig": {
+    "qualifiedName": "reading-cloud-homepage|cn.zealon.readingcloud.homepage.common.config.JestConfig",
+    "filePath": "reading-cloud-homepage/src/main/java/cn/zealon/readingcloud/homepage/common/config/JestConfig.java",
+    "typeKind": "class",
+    "dependencies": [],
+    "extendsAndImplements": [],
+    "javaDoc": "ES 三方客户端配置\n\n@author: zealon\n@since: 2020/5/29\n",
+    "methods": [
+      "public JestClient jestClient()"
+    ]
+  },
+  "reading-cloud-gateway|cn.zealon.readingcloud.gateway.controller.FallbackController": {
+    "qualifiedName": "reading-cloud-gateway|cn.zealon.readingcloud.gateway.controller.FallbackController",
+    "filePath": "reading-cloud-gateway/src/main/java/cn/zealon/readingcloud/gateway/controller/FallbackController.java",
+    "typeKind": "class",
+    "dependencies": [
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.Result",
+      "reading-cloud-common|cn.zealon.readingcloud.common.result.ResultUtil"
+    ],
+    "extendsAndImplements": [],
+    "javaDoc": "快速失败接口\n\n@author: zealon\n@since: 2020/4/11\n",
+    "methods": [
+      "public Result fallback()"
+    ]
+  }
+}

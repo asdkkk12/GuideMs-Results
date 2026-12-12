@@ -1,0 +1,463 @@
+{
+  "bounds": {
+    "IFN": {
+      "min": 4.24,
+      "max": 12.0
+    },
+    "CHD": {
+      "min": 0.0238,
+      "max": 0.252
+    },
+    "Instability": {
+      "min": 0.2803,
+      "max": 0.6091
+    },
+    "UCM": {
+      "min": 0.0014,
+      "max": 0.1391
+    },
+    "CMQ": {
+      "min": 0.01,
+      "max": 0.0697
+    }
+  },
+  "ideal": [
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "order": [
+    "IFN",
+    "CHD",
+    "Instability",
+    "UCM",
+    "CMQ"
+  ],
+  "zeroSpan": "zero contribution",
+  "formula": "sqrt(sum((z-ideal)^2))",
+  "aggregation": "mean of per-run ED",
+  "runs": [
+    {
+      "arm": "full",
+      "seed": 1001,
+      "IFN": 6.0667,
+      "CHD": 0.0542,
+      "Instability": 0.393,
+      "UCM": 0.0578,
+      "CMQ": 0.0461,
+      "ED": 1.320434584553075
+    },
+    {
+      "arm": "full",
+      "seed": 1002,
+      "IFN": 6.75,
+      "CHD": 0.2038,
+      "Instability": 0.6091,
+      "UCM": 0.0014,
+      "CMQ": 0.0273,
+      "ED": 1.2859411484827605
+    },
+    {
+      "arm": "full",
+      "seed": 1003,
+      "IFN": 4.24,
+      "CHD": 0.0378,
+      "Instability": 0.3581,
+      "UCM": 0.1307,
+      "CMQ": 0.0294,
+      "ED": 1.3868018131911837
+    },
+    {
+      "arm": "full",
+      "seed": 1004,
+      "IFN": 7.5385,
+      "CHD": 0.1132,
+      "Instability": 0.4001,
+      "UCM": 0.0686,
+      "CMQ": 0.0331,
+      "ED": 1.262003656008362
+    },
+    {
+      "arm": "full",
+      "seed": 1006,
+      "IFN": 4.5238,
+      "CHD": 0.039,
+      "Instability": 0.3645,
+      "UCM": 0.0738,
+      "CMQ": 0.0492,
+      "ED": 1.3299499475423873
+    },
+    {
+      "arm": "full",
+      "seed": 1008,
+      "IFN": 7.6667,
+      "CHD": 0.131,
+      "Instability": 0.4968,
+      "UCM": 0.017,
+      "CMQ": 0.0256,
+      "ED": 1.387344344231731
+    },
+    {
+      "arm": "full",
+      "seed": 1009,
+      "IFN": 5.1667,
+      "CHD": 0.0602,
+      "Instability": 0.3593,
+      "UCM": 0.0911,
+      "CMQ": 0.0388,
+      "ED": 1.298956194827633
+    },
+    {
+      "arm": "full",
+      "seed": 1010,
+      "IFN": 4.4348,
+      "CHD": 0.0238,
+      "Instability": 0.3677,
+      "UCM": 0.1138,
+      "CMQ": 0.0316,
+      "ED": 1.4073745320609112
+    },
+    {
+      "arm": "full",
+      "seed": 1012,
+      "IFN": 4.8095,
+      "CHD": 0.0307,
+      "Instability": 0.3712,
+      "UCM": 0.076,
+      "CMQ": 0.0675,
+      "ED": 1.2964110188090243
+    },
+    {
+      "arm": "full",
+      "seed": 1013,
+      "IFN": 5.1053,
+      "CHD": 0.0686,
+      "Instability": 0.361,
+      "UCM": 0.0696,
+      "CMQ": 0.0288,
+      "ED": 1.3970665281991723
+    },
+    {
+      "arm": "without-offline",
+      "seed": 101,
+      "IFN": 11.25,
+      "CHD": 0.1603,
+      "Instability": 0.3377,
+      "UCM": 0.0239,
+      "CMQ": 0.0155,
+      "ED": 1.7840908751219533
+    },
+    {
+      "arm": "without-offline",
+      "seed": 103,
+      "IFN": 5.6667,
+      "CHD": 0.0514,
+      "Instability": 0.3317,
+      "UCM": 0.09,
+      "CMQ": 0.0232,
+      "ED": 1.5007141913075948
+    },
+    {
+      "arm": "without-offline",
+      "seed": 107,
+      "IFN": 4.9524,
+      "CHD": 0.0624,
+      "Instability": 0.3234,
+      "UCM": 0.0776,
+      "CMQ": 0.0362,
+      "ED": 1.4028921433452843
+    },
+    {
+      "arm": "without-offline",
+      "seed": 109,
+      "IFN": 5.4118,
+      "CHD": 0.0549,
+      "Instability": 0.3676,
+      "UCM": 0.0466,
+      "CMQ": 0.0292,
+      "ED": 1.4898812287273597
+    },
+    {
+      "arm": "without-offline",
+      "seed": 113,
+      "IFN": 5.3889,
+      "CHD": 0.0761,
+      "Instability": 0.3355,
+      "UCM": 0.0352,
+      "CMQ": 0.0497,
+      "ED": 1.4106926467287213
+    },
+    {
+      "arm": "without-offline",
+      "seed": 127,
+      "IFN": 7.8462,
+      "CHD": 0.0962,
+      "Instability": 0.3691,
+      "UCM": 0.0436,
+      "CMQ": 0.0182,
+      "ED": 1.5620606240048631
+    },
+    {
+      "arm": "without-offline",
+      "seed": 131,
+      "IFN": 5.0476,
+      "CHD": 0.0459,
+      "Instability": 0.3492,
+      "UCM": 0.0721,
+      "CMQ": 0.0332,
+      "ED": 1.4359231072383938
+    },
+    {
+      "arm": "without-offline",
+      "seed": 137,
+      "IFN": 5.5789,
+      "CHD": 0.0629,
+      "Instability": 0.3372,
+      "UCM": 0.0723,
+      "CMQ": 0.0142,
+      "ED": 1.5810964437152861
+    },
+    {
+      "arm": "without-offline",
+      "seed": 139,
+      "IFN": 6.2,
+      "CHD": 0.0944,
+      "Instability": 0.3234,
+      "UCM": 0.0179,
+      "CMQ": 0.0451,
+      "ED": 1.4967538598434416
+    },
+    {
+      "arm": "without-offline",
+      "seed": 149,
+      "IFN": 5.4444,
+      "CHD": 0.059,
+      "Instability": 0.3301,
+      "UCM": 0.0651,
+      "CMQ": 0.0453,
+      "ED": 1.383923497972047
+    },
+    {
+      "arm": "without-probability",
+      "seed": 101,
+      "IFN": 9.2222,
+      "CHD": 0.0799,
+      "Instability": 0.5161,
+      "UCM": 0.0327,
+      "CMQ": 0.0246,
+      "ED": 1.4928919376693137
+    },
+    {
+      "arm": "without-probability",
+      "seed": 103,
+      "IFN": 11.7143,
+      "CHD": 0.1915,
+      "Instability": 0.4853,
+      "UCM": 0.017,
+      "CMQ": 0.0124,
+      "ED": 1.6873784925312825
+    },
+    {
+      "arm": "without-probability",
+      "seed": 107,
+      "IFN": 5.15,
+      "CHD": 0.0509,
+      "Instability": 0.3476,
+      "UCM": 0.0876,
+      "CMQ": 0.0361,
+      "ED": 1.370951671514338
+    },
+    {
+      "arm": "without-probability",
+      "seed": 109,
+      "IFN": 4.8,
+      "CHD": 0.0521,
+      "Instability": 0.2803,
+      "UCM": 0.0825,
+      "CMQ": 0.0662,
+      "ED": 1.3946142528888472
+    },
+    {
+      "arm": "without-probability",
+      "seed": 113,
+      "IFN": 6.2941,
+      "CHD": 0.0636,
+      "Instability": 0.3339,
+      "UCM": 0.1091,
+      "CMQ": 0.0592,
+      "ED": 1.2371776930816318
+    },
+    {
+      "arm": "without-probability",
+      "seed": 127,
+      "IFN": 8.0833,
+      "CHD": 0.1343,
+      "Instability": 0.3173,
+      "UCM": 0.0445,
+      "CMQ": 0.0289,
+      "ED": 1.4959774961212682
+    },
+    {
+      "arm": "without-probability",
+      "seed": 131,
+      "IFN": 5.1905,
+      "CHD": 0.0251,
+      "Instability": 0.3063,
+      "UCM": 0.1391,
+      "CMQ": 0.0281,
+      "ED": 1.5288226255312922
+    },
+    {
+      "arm": "without-probability",
+      "seed": 137,
+      "IFN": 5.5789,
+      "CHD": 0.0249,
+      "Instability": 0.3913,
+      "UCM": 0.0508,
+      "CMQ": 0.0697,
+      "ED": 1.3675298611369118
+    },
+    {
+      "arm": "without-probability",
+      "seed": 139,
+      "IFN": 7.25,
+      "CHD": 0.252,
+      "Instability": 0.492,
+      "UCM": 0.004,
+      "CMQ": 0.01,
+      "ED": 1.4966253723264487
+    },
+    {
+      "arm": "without-probability",
+      "seed": 149,
+      "IFN": 8.875,
+      "CHD": 0.12,
+      "Instability": 0.5244,
+      "UCM": 0.0135,
+      "CMQ": 0.023,
+      "ED": 1.483777578870184
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 101,
+      "IFN": 9.2222,
+      "CHD": 0.0799,
+      "Instability": 0.5161,
+      "UCM": 0.0327,
+      "CMQ": 0.0246,
+      "ED": 1.4928919376693137
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 103,
+      "IFN": 5.0,
+      "CHD": 0.0681,
+      "Instability": 0.2866,
+      "UCM": 0.092,
+      "CMQ": 0.0277,
+      "ED": 1.4943230479208687
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 107,
+      "IFN": 5.15,
+      "CHD": 0.0509,
+      "Instability": 0.3476,
+      "UCM": 0.0876,
+      "CMQ": 0.0361,
+      "ED": 1.370951671514338
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 109,
+      "IFN": 4.6957,
+      "CHD": 0.0427,
+      "Instability": 0.3513,
+      "UCM": 0.1216,
+      "CMQ": 0.0304,
+      "ED": 1.381635996619486
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 113,
+      "IFN": 12.0,
+      "CHD": 0.201,
+      "Instability": 0.4236,
+      "UCM": 0.0252,
+      "CMQ": 0.0233,
+      "ED": 1.6298780255551164
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 127,
+      "IFN": 4.9048,
+      "CHD": 0.0661,
+      "Instability": 0.3682,
+      "UCM": 0.0965,
+      "CMQ": 0.022,
+      "ED": 1.3935100174724897
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 131,
+      "IFN": 5.1905,
+      "CHD": 0.0251,
+      "Instability": 0.3063,
+      "UCM": 0.1391,
+      "CMQ": 0.0281,
+      "ED": 1.5288226255312922
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 137,
+      "IFN": 5.5789,
+      "CHD": 0.0249,
+      "Instability": 0.3913,
+      "UCM": 0.0508,
+      "CMQ": 0.0697,
+      "ED": 1.3675298611369118
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 139,
+      "IFN": 7.25,
+      "CHD": 0.252,
+      "Instability": 0.492,
+      "UCM": 0.004,
+      "CMQ": 0.01,
+      "ED": 1.4966253723264487
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 149,
+      "IFN": 8.875,
+      "CHD": 0.12,
+      "Instability": 0.5244,
+      "UCM": 0.0135,
+      "CMQ": 0.023,
+      "ED": 1.483777578870184
+    }
+  ],
+  "batchUpdate": {
+    "date": "2026-12-02",
+    "fullSource": "arms/full/selected",
+    "fullSampling": "selected batch; not paired with the other arms; selection criterion not established by this report",
+    "edPolicy": "recomputed shared min-max across current 40 representatives",
+    "backup": "/Volumes/PPLE/UnifyMS实验结果/新方法消融实验/backups/before-seven-fixes-and-trainticket-20261202-223225/Trainticket-report",
+    "unknownCounters": "null means not reconstructed, never zero",
+    "newFullRunSha256": {
+      "arms/full/selected/seed-1001/run.json": "ea4800df5deac8715aa0525ba22a5bedf9350f47a1ee4c10b270bba4b04caab9",
+      "arms/full/selected/seed-1002/run.json": "df71807a0e9611b084c3aac6660c51db44a8f0b87114341c973d5951a43ed615",
+      "arms/full/selected/seed-1003/run.json": "3f797fc2badc5c00acc2f92425429a0cf201bd6f1a7b7d11f34080cf20b3766e",
+      "arms/full/selected/seed-1004/run.json": "4f47c014e7b23777adba2876f3386c5db117ab39f90d7fce70049b147f79aa35",
+      "arms/full/selected/seed-1006/run.json": "0172ae3b3e516e10e23d5ffc0f4e848225f0f668ad965c7cb2f33f9040a64965",
+      "arms/full/selected/seed-1008/run.json": "a45cf613a4116ddb94eb9f9495442b43243da167a791c87917d234db2e287e0c",
+      "arms/full/selected/seed-1009/run.json": "2c73cdc480791f078fbc33bb46951c4037e98389871d29a48b29049993de98b1",
+      "arms/full/selected/seed-1010/run.json": "99b866c49672e1ee7d150a58217e43f75013618dff6bbe75de0800147e3e5b16",
+      "arms/full/selected/seed-1012/run.json": "82897ca407294f0873a9df048ca3e6c234aef55fabdbb6d5de2d25dda46afbde",
+      "arms/full/selected/seed-1013/run.json": "8f01089272b26e93a06dfab4ef65cfbeb63c5a9573ef5d01be7869348acda024"
+    }
+  }
+}

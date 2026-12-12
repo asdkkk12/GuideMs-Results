@@ -1,0 +1,87 @@
+{
+  "version": "partition-aware-ucm-v1",
+  "updated_at": "2026-12-03T11:09:53.035707+08:00",
+  "definition": "mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE within services) - mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE across services); distinct unordered pairs; empty pair-set mean=0",
+  "model": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/input/java-online-taxi.remodel",
+  "model_sha256": "970acf9f42c1daed1596f693c35ee1ccaa0fd5cf0b0f7013309add7ac177e1c3",
+  "changes": {
+    "protocol/compute_airms_metrics.py": {
+      "previous_sha256": "9884cba3b79daef9a7a2f2aa9b2ab5abd4b3b8692aa9f65af8217258d57a7bff",
+      "sha256": "2bf230042f3bdbf0cd0f6f9bb57a10fc510f1de4dfa5c81f16a937f790d299c4"
+    },
+    "protocol/ucm_metrics.py": {
+      "previous_sha256": null,
+      "sha256": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f"
+    },
+    "microminer/metrics.json": {
+      "previous_sha256": "c2793295fef741bde5ba6c26c95ffd68eaf37372eea1fffb8549d46f07c74af5",
+      "sha256": "c2793295fef741bde5ba6c26c95ffd68eaf37372eea1fffb8549d46f07c74af5",
+      "superseded_corrected_sha256": "96d6312e015803580d1731745ac9f3db9b1cd9c0df536b4b28c4e72116f0bbb0",
+      "original_restored": true
+    },
+    "monoembed/metrics.json": {
+      "previous_sha256": "7fc51ff2c5a226d46b4aff8b5d0893239c5278fd4ef2a0df0871871a05d692bb",
+      "sha256": "7fc51ff2c5a226d46b4aff8b5d0893239c5278fd4ef2a0df0871871a05d692bb",
+      "superseded_corrected_sha256": "0b0d6cee1042b4e1f203244ee5886a5cfd6bdc8b6a15a1e40a390b31e53da480",
+      "original_restored": true
+    },
+    "servicecutter/metrics.json": {
+      "previous_sha256": "e07cfa3a91913966735634fab0b31c4040b2dc3b1d0188eb95933da9472964ae",
+      "sha256": "e07cfa3a91913966735634fab0b31c4040b2dc3b1d0188eb95933da9472964ae",
+      "superseded_corrected_sha256": "7e68a36290c2654a2feb94226902dedb54842e9e1d6de1b874c5b4260bda3aef",
+      "original_restored": true
+    },
+    "manifest.json": {
+      "previous_sha256": "99f82307773b30371ab46fb89a9eaba3200751763cc0b4ac4cc5db17198dc6ff",
+      "sha256": "5fcae6aaa5b4c42154a64b9692c6e5cd53b10ee0d897d8bd142c43f504c1c4d9"
+    },
+    "validation.json": {
+      "previous_sha256": "27cdaeed8bddf22adb704d1c8d61ccb5beb9bdc01c5a52f2301401b6197f8751",
+      "sha256": "d2268d9ff8b4245cf6a0da3b3d0ed1181994129613e3773aa530451fbf8ac3df"
+    }
+  },
+  "results": [
+    {
+      "case": "java-online-taxi",
+      "method": "microminer",
+      "previous_UCM": 0.037849462365591335,
+      "UCM": 0.037849462365591335,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 31,
+      "total_use_cases": 31,
+      "issues": {},
+      "diagnostic_corrected_UCM": -0.0542393985883002,
+      "diagnostic_status": "complete_model_projection"
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "monoembed",
+      "previous_UCM": 0.037849462365591335,
+      "UCM": 0.037849462365591335,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 31,
+      "total_use_cases": 31,
+      "issues": {},
+      "diagnostic_corrected_UCM": 0.11542510155205615,
+      "diagnostic_status": "complete_model_projection"
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "servicecutter",
+      "previous_UCM": 0.037849462365591335,
+      "UCM": 0.037849462365591335,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 31,
+      "total_use_cases": 31,
+      "issues": {},
+      "diagnostic_corrected_UCM": 0.14093784903478782,
+      "diagnostic_status": "complete_model_projection"
+    }
+  ],
+  "scope": "Corrected evaluator retained; all current baseline metrics restored byte-for-byte to the original experiment. No changes to UnifyMS, decompositions or Markdown.",
+  "no_api_calls": true,
+  "no_decomposition_changes": true,
+  "active_result_policy": "original_experiment_values_preserved",
+  "original_results_restored_at": "2026-12-03T11:17:31.147649+08:00",
+  "recomputed_results_role": "historical_diagnostic_only_not_active_results"
+}

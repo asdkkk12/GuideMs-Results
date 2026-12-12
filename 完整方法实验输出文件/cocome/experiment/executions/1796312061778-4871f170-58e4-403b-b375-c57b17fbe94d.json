@@ -1,0 +1,21 @@
+{
+	"command":"run",
+	"profile":"formal",
+	"binding":"e3b203ed4f0e60f32f42b0621136399c23916ff3e96a50a2f3a947e9906ae731",
+	"systems":[
+		{
+			"system":"CoCoME",
+			"status":"success",
+			"elapsedMillis":840312.997708
+		}
+	],
+	"events":[
+		{
+			"stage":"run",
+			"system":"CoCoME",
+			"status":"success",
+			"elapsedMillis":840311.176166
+		}
+	],
+	"endToEndMillis":840313.00775
+}

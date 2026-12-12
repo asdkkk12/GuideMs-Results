@@ -1,0 +1,24 @@
+{
+  "changes": [
+    "Bound generator output reservation with max_tokens=4096; truncated completions still rejected",
+    "Validate effective calibrated input-aware N instead of nominal configuration-table N"
+  ],
+  "verification": {
+    "javaGuidanceTests": {
+      "tests": 16,
+      "failures": 0,
+      "errors": 0
+    },
+    "pythonSingleSummaryTests": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    }
+  },
+  "files": {
+    "src/main/java/tuning/GuidanceOptions.java": "e936f7989ab5205ac5e8444c35dcd06a5b158869591ebaa0ce31aabb964c85b8",
+    "src/main/java/tuning/GuidanceClients.java": "f88e86c046d41447fa8a16b0d876a22fe66d748959f4e22017cb3e85a07945e6",
+    "scripts/summarize-guidance-single.py": "b2df0df668e01b5df498bf6d08851f1952598cd72db5cfb81695070577018ff1",
+    "scripts/test_guidance_single_summary.py": "0a4b488f374759033d5fff5db02c35ca9516817828bb586f5abc29ca3c5a50f6"
+  }
+}

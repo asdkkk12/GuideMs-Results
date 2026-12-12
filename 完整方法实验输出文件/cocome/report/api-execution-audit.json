@@ -1,0 +1,29 @@
+{
+  "case": "cocome",
+  "batchId": "cocome-runtime-rerun-20261203-232010",
+  "calls": {
+    "generator": {
+      "success": 455,
+      "records": 538,
+      "failed": 83
+    },
+    "selection": {
+      "success": 23,
+      "records": 23,
+      "failed": 0
+    }
+  },
+  "onlineControl": {
+    "requestCount": 190,
+    "fallbackCount": 0
+  },
+  "windows": 190,
+  "selected": 8,
+  "retained": 6,
+  "failures": {
+    "generator: 429 IOException: HTTP 429": 79,
+    "generator: None ExecutionException: java.net.SocketException: Unexpected end of file from server": 1,
+    "generator: None TimeoutException: null": 1,
+    "generator: 502 IOException: HTTP 502": 2
+  }
+}

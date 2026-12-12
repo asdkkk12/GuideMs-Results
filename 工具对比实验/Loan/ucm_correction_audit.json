@@ -1,0 +1,87 @@
+{
+  "version": "partition-aware-ucm-v1",
+  "updated_at": "2026-12-03T11:09:53.035707+08:00",
+  "definition": "mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE within services) - mean(0.2 CorrA + 0.3 CorrF + 0.5 CorrE across services); distinct unordered pairs; empty pair-set mean=0",
+  "model": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Loan/input/loan.remodel",
+  "model_sha256": "e666fbd5bb2b797d77a1bbdcc6731e1caf0dd99ed28dc3e29c5f79877ba563fa",
+  "changes": {
+    "protocol/compute_airms_metrics.py": {
+      "previous_sha256": "9884cba3b79daef9a7a2f2aa9b2ab5abd4b3b8692aa9f65af8217258d57a7bff",
+      "sha256": "2bf230042f3bdbf0cd0f6f9bb57a10fc510f1de4dfa5c81f16a937f790d299c4"
+    },
+    "protocol/ucm_metrics.py": {
+      "previous_sha256": null,
+      "sha256": "8ecf3a81b4abc8a1dc1234d6a845da17a96d57052fda59ab26cb2eeaea678f0f"
+    },
+    "microminer/metrics.json": {
+      "previous_sha256": "89bf22128c7cb1ab454983f703ba6fb0555e6557e49bd92a5c0209aeca155899",
+      "sha256": "89bf22128c7cb1ab454983f703ba6fb0555e6557e49bd92a5c0209aeca155899",
+      "superseded_corrected_sha256": "c4a892e4609742abdda9870fccd3ca1a85a07036588dd43f634d91d02b021e56",
+      "original_restored": true
+    },
+    "monoembed/metrics.json": {
+      "previous_sha256": "5ac6051ca593cbd819c4e09d1fe8edc19d7ae51ef0a46b965566bf40e4b82981",
+      "sha256": "5ac6051ca593cbd819c4e09d1fe8edc19d7ae51ef0a46b965566bf40e4b82981",
+      "superseded_corrected_sha256": "452c5db0e232d27236eaecb8f47e4159451240850d17431b1f2f91c480ce2717",
+      "original_restored": true
+    },
+    "servicecutter/metrics.json": {
+      "previous_sha256": "1819bc118024475a8409592612006ca53ba4ef721b02c5f9b2f1ed537e4da524",
+      "sha256": "1819bc118024475a8409592612006ca53ba4ef721b02c5f9b2f1ed537e4da524",
+      "superseded_corrected_sha256": "2ec97d6a8102a1795583df7ccdc42add6e733bfba5348134baad6c032e93e5ff",
+      "original_restored": true
+    },
+    "manifest.json": {
+      "previous_sha256": "db0323b0d99c54ddd1a7ddc72e0693eaf8d206314065c6546675c824eeb9a9f7",
+      "sha256": "153dc0efe1e739f54e1358bcc553afed9d4802e291a1771497f6f5db3e9e8826"
+    },
+    "validation.json": {
+      "previous_sha256": "80de37ed4f046091f521644af45aa25d89ed8e892b564a93c1cb328eeae15297",
+      "sha256": "671adb5f3d0c9a7e069a596633267965b984bb4a0b105a4698b8f1777c40d806"
+    }
+  },
+  "results": [
+    {
+      "case": "Loan",
+      "method": "microminer",
+      "previous_UCM": 0.1278822341862056,
+      "UCM": 0.1278822341862056,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 10,
+      "total_use_cases": 10,
+      "issues": {},
+      "diagnostic_corrected_UCM": 0.3663511565609092,
+      "diagnostic_status": "complete_model_projection"
+    },
+    {
+      "case": "Loan",
+      "method": "monoembed",
+      "previous_UCM": 0.1278822341862056,
+      "UCM": 0.1278822341862056,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 10,
+      "total_use_cases": 10,
+      "issues": {},
+      "diagnostic_corrected_UCM": 0.2913054851799615,
+      "diagnostic_status": "complete_model_projection"
+    },
+    {
+      "case": "Loan",
+      "method": "servicecutter",
+      "previous_UCM": 0.1278822341862056,
+      "UCM": 0.1278822341862056,
+      "status": "original_experiment_value_preserved",
+      "resolved_use_cases": 10,
+      "total_use_cases": 10,
+      "issues": {},
+      "diagnostic_corrected_UCM": 0.2105302654016625,
+      "diagnostic_status": "complete_model_projection"
+    }
+  ],
+  "scope": "Corrected evaluator retained; all current baseline metrics restored byte-for-byte to the original experiment. No changes to UnifyMS, decompositions or Markdown.",
+  "no_api_calls": true,
+  "no_decomposition_changes": true,
+  "active_result_policy": "original_experiment_values_preserved",
+  "original_results_restored_at": "2026-12-03T11:17:31.147649+08:00",
+  "recomputed_results_role": "historical_diagnostic_only_not_active_results"
+}

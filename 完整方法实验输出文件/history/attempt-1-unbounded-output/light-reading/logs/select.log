@@ -1,0 +1,5 @@
+LightReading: select (formal)
+LightReading: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/light-reading/experiment/LightReading/selection-jev.json
+Exception in thread "main" java.lang.IllegalStateException: Some systems failed; see /Users/yuanyaowu/Desktop/新实验/light-reading/experiment/executions/1796285744175-f0ee332f-7916-4efd-91bd-13c7568302ea.json
+	at tuning.TuningCli.execute(TuningCli.java:70)
+	at tuning.TuningCli.main(TuningCli.java:40)

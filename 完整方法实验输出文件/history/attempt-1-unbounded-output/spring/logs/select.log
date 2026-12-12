@@ -1,0 +1,5 @@
+Spring: select (formal)
+Spring: JEV selection failed; see /Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/selection-jev.json
+Exception in thread "main" java.lang.IllegalStateException: Some systems failed; see /Users/yuanyaowu/Desktop/新实验/spring/experiment/executions/1796285717976-8e323747-a94d-4256-bc36-027578f010bb.json
+	at tuning.TuningCli.execute(TuningCli.java:70)
+	at tuning.TuningCli.main(TuningCli.java:40)

@@ -1,0 +1,120 @@
+{
+  "method": "monoembed",
+  "run_id": "saved",
+  "service_count": 4,
+  "owners": {
+    "entities": {
+      "NotificationServiceRecipient": [
+        0
+      ],
+      "StatisticsServiceDataPoint": [
+        1
+      ],
+      "StatisticsServiceDataPointId": [
+        1
+      ],
+      "AccountServiceAccount": [
+        2
+      ],
+      "StatisticsServiceAccount": [
+        2
+      ],
+      "StatisticsServiceExchangeRatesContainer": [
+        2
+      ],
+      "AccountServiceItem": [
+        3
+      ],
+      "AccountServiceSaving": [
+        3
+      ],
+      "AccountServiceUser": [
+        3
+      ],
+      "NotificationServiceNotificationSettings": [
+        3
+      ],
+      "StatisticsServiceItem": [
+        3
+      ],
+      "StatisticsServiceSaving": [
+        3
+      ],
+      "StatisticsServiceItemMetric": [
+        3
+      ]
+    },
+    "use_cases": {
+      "AccountServiceAccountServiceImpl": [
+        1
+      ],
+      "NotificationServiceEmailServiceImpl": [
+        0
+      ],
+      "NotificationServiceNotificationServiceImpl": [
+        0
+      ],
+      "NotificationServiceRecipientServiceImpl": [
+        0
+      ],
+      "StatisticsServiceExchangeRatesServiceImpl": [
+        1
+      ],
+      "StatisticsServiceStatisticsServiceImpl": [
+        1
+      ]
+    },
+    "operations": {
+      "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplCreate": [
+        1
+      ],
+      "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplFindByName": [
+        1
+      ],
+      "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplSaveChanges": [
+        1
+      ],
+      "NotificationServiceEmailServiceImpl::NotificationServiceEmailServiceImplSend": [
+        0
+      ],
+      "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendBackupNotifications": [
+        0
+      ],
+      "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendRemindNotifications": [
+        0
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindByAccountName": [
+        0
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindReadyToNotify": [
+        0
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplMarkNotified": [
+        0
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplSave": [
+        0
+      ],
+      "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplConvert": [
+        1
+      ],
+      "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplGetCurrentRates": [
+        1
+      ],
+      "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplFindByAccountName": [
+        1
+      ],
+      "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplSave": [
+        1
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/monoembed/decomposition.json",
+    "sha256": "c47b362498d8c9a744ecd8a6c76ae4c981ce2370a0158249c2252ce19e1f6f2b",
+    "saved_partition_retained": true,
+    "no_entity_hardening_or_completion": true,
+    "operation_ownership": "explicit operation partition if present; otherwise saved source-service ownership",
+    "uc_ownership": "saved UC owner > explicit relatedService > unanimous observed operation ownership; no voting or fallback"
+  }
+}

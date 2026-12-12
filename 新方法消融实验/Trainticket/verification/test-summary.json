@@ -1,0 +1,30 @@
+[
+  {
+    "name": "tuning.OnlineControlTest",
+    "tests": "12",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "tuning.GuidanceTest",
+    "tests": "16",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "tuning.CompactGuidanceChoiceTest",
+    "tests": "5",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "1"
+  },
+  {
+    "name": "tuning.PaperMetricsTest",
+    "tests": "12",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0"
+  }
+]
